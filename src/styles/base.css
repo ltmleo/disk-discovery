@@ -38,8 +38,10 @@
   box-sizing: border-box;
 }
 
+/* Nothing may widen the page on phones (rotating rays, flying strip, confetti): clip, don't scroll. */
 html {
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
 }
 
 body {
@@ -53,6 +55,7 @@ body {
   font-family: var(--f-body);
   line-height: 1.55;
   overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* Halftone print in the corners of the page, like the collage frames. */

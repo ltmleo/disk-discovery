@@ -156,6 +156,9 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
     if (isNew) setPlayerProfile(collection.uniqueCount);
     const pack = stage.querySelector<HTMLElement>('.pack')!;
     motionOf(pack)?.destroy();
+    // On phones the tear button sits below the pack: bring the stage back into view for the reveal.
+    const box = stage.getBoundingClientRect();
+    if (box.top < 0 || box.bottom > innerHeight) stage.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'center' });
     pack.classList.add('is-torn');
     if (!prefersReducedMotion()) tearBits(pack);
     stage.dataset.rarity = rarity.id;

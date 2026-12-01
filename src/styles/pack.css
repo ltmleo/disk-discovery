@@ -18,7 +18,7 @@
   display: grid;
   place-items: center;
   width: 100%;
-  min-height: 500px;
+  min-height: 640px;
   margin: 28px 0 8px;
   isolation: isolate;
 }
@@ -52,14 +52,15 @@
 }
 
 /* ---------- Booster pack (collage art from ui/art.ts) ----------
- * Strip 800×218 overlaps the body 800×1564 by ~20px (its torn edge), so the pack is 800×1762:
- * strip = top 0 / 12.37% tall, body = top 11.24% / 88.76% tall (percentages of the pack height).
+ * Strip 800×171 overlaps the body 800×1229 by its torn edge (~14px), so the pack is 800×1386:
+ * strip = top 0 / 12.34% tall, body = top 11.3% / 88.7% tall (percentages of the pack height).
+ * The pack is a bit wider than the large card (min(330px, 78vw)), like a real booster.
  */
 .pack {
   --tear: 0;
   position: relative;
-  width: min(200px, 50vw);
-  aspect-ratio: 800 / 1762;
+  width: min(350px, 84vw);
+  aspect-ratio: 800 / 1386;
   perspective: 900px;
   animation: pack-float 3.4s ease-in-out infinite;
   filter: drop-shadow(0 18px 18px rgba(0, 0, 0, 0.35));
@@ -92,8 +93,8 @@
   position: absolute;
   left: 0;
   right: 0;
-  top: 11.24%;
-  height: 88.76%;
+  top: 11.3%;
+  height: 88.7%;
 }
 
 /* Foil sweep on the crimp and the gold rays, following the tilt; a slow pass when idle. */
@@ -114,14 +115,14 @@
 
 .pack__logo {
   position: absolute;
-  left: 9%;
+  left: 8%;
   top: 11.6%;
-  width: 82%;
+  width: 84%;
   height: 14.4%;
   display: grid;
   place-items: center;
   padding: 0 6%;
-  font-size: clamp(0.85rem, 4vw, 1.15rem);
+  font-size: clamp(1rem, 5vw, 1.45rem);
   text-align: center;
 }
 
@@ -162,7 +163,7 @@
   left: 0;
   right: 0;
   top: 0;
-  height: 12.37%;
+  height: 12.34%;
   cursor: grab;
   touch-action: none;
   z-index: 2;
@@ -331,7 +332,7 @@
   position: absolute;
   left: 50%;
   top: 50%;
-  width: min(760px, 160vw);
+  width: min(760px, 100%);
   aspect-ratio: 1;
   z-index: -1;
   border-radius: 50%;
@@ -381,9 +382,9 @@
 }
 
 @keyframes card-rise {
-  0% { transform: translateY(8%) scale(0.6); }
-  70% { transform: translateY(-52%) scale(0.6) rotate(-1.5deg); }
-  100% { transform: translateY(-49%) scale(0.6) rotate(0.5deg); }
+  0% { transform: translateY(10%) scale(0.86); }
+  70% { transform: translateY(-44%) scale(0.86) rotate(-1.5deg); }
+  100% { transform: translateY(-41%) scale(0.86) rotate(0.5deg); }
 }
 
 .reveal-slot.is-settling {
@@ -392,7 +393,7 @@
 }
 
 @keyframes card-settle {
-  from { transform: translateY(-49%) scale(0.6) rotate(0.5deg); }
+  from { transform: translateY(-41%) scale(0.86) rotate(0.5deg); }
   55% { transform: translateY(3%) scale(1.04) rotate(-1deg); }
   80% { transform: translateY(-1%) scale(0.99) rotate(0.3deg); }
   to { transform: none; }
@@ -634,7 +635,7 @@
 }
 
 @media (max-width: 520px) {
-  .stage { min-height: 470px; }
+  .stage { min-height: min(600px, 150vw); }
   .stamp { right: -6px; }
 }
 
