@@ -4,6 +4,7 @@ import { artCandidates, isDecoded, resolveArt } from '../cover';
 import type { Priority } from '../net/jsonp';
 import { h } from './dom';
 import { CardMotion, type MotionOptions } from './motion';
+import { BACK, FOIL, FOIL_BACK, FRAME } from './art';
 
 export interface CardOptions {
   /** Interactive spring tilt + holo tracking. `true` = pointer only. */
@@ -78,40 +79,40 @@ function coverArt(album: Album, size: 'sm' | 'md' | 'lg', priority: Priority, la
   return art;
 }
 
+/** Collage card back (same for every rarity). The gold ring and hairline catch the light. */
 export function cardBack(): HTMLElement {
   return h(
     'div',
     { class: 'card__back', 'aria-hidden': 'true' },
-    h('div', { class: 'back__disc' }, h('div', { class: 'back__label' }, 'DD')),
-    h('div', { class: 'back__brand' }, 'DISK DISCOVERY'),
+    h('img', { class: 'back__art', src: BACK, alt: '', decoding: 'async', draggable: 'false' }),
+    h('div', { class: 'card__foil back__foil', style: `--foil-mask:url("${FOIL_BACK}")` }),
   );
 }
 
 export function renderCard(album: Album, opts: CardOptions = {}): HTMLElement {
   const rarity = rarityForRank(album.rank);
+  const foil = FOIL[rarity.id];
+  // Layers: cover (in the window) < frame image (window is transparent) < text plate < foil/holo/glare.
   const front = h(
     'div',
     { class: 'card__front' },
-    h(
-      'header',
-      { class: 'card__head' },
-      h('span', { class: 'card__rank' }, `#${album.rank}`),
-      h('span', { class: 'card__stars', 'aria-label': `${rarity.stars} estrelas` }, stars(rarity.stars)),
-    ),
     coverArt(album, opts.size ?? 'md', opts.priority ?? (opts.lazy ? 'low' : 'high'), !!opts.lazy),
+    h('img', { class: 'card__frame', src: FRAME[rarity.id], alt: '', decoding: 'async', draggable: 'false' }),
     h(
       'div',
       { class: 'card__body' },
       h('h3', { class: 'card__title' }, album.title),
       h('p', { class: 'card__artist' }, `${album.artist} · ${album.year}`),
-      h('p', { class: 'card__tagline' }, album.tagline),
+      h(
+        'p',
+        { class: 'card__foot' },
+        h('span', { class: 'card__rarity' }, rarity.label),
+        h('span', { class: 'card__stars', 'aria-label': `${rarity.stars} estrelas` }, stars(rarity.stars)),
+        h('span', { class: 'card__genre' }, album.genre),
+      ),
     ),
-    h(
-      'footer',
-      { class: 'card__foot' },
-      h('span', { class: 'card__rarity' }, rarity.label),
-      h('span', { class: 'card__genre' }, album.genre),
-    ),
+    h('span', { class: 'card__rank' }, `#${album.rank}`),
+    foil ? h('div', { class: 'card__foil', 'aria-hidden': 'true', style: `--foil-mask:url("${foil}")` }) : null,
     h('div', { class: 'card__holo', 'aria-hidden': 'true' }),
     h('div', { class: 'card__glare', 'aria-hidden': 'true' }),
   );

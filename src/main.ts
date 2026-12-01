@@ -6,7 +6,7 @@ import { Collection } from './collection';
 import { ALBUMS, ALBUM_BY_ID } from './data/albums';
 import { href, startRouter, type Route } from './router';
 import { setPlayerProfile, track, yesNo } from './analytics';
-import { h, ransom } from './ui/dom';
+import { h, prefersReducedMotion, ransom } from './ui/dom';
 import { renderPackView } from './ui/pack';
 import { renderGallery } from './ui/gallery';
 import { renderRoadmap } from './ui/roadmap';
@@ -136,8 +136,13 @@ function render(route: Route) {
     if (a.dataset.route === active) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   }
-  main.replaceChildren(view);
-  window.scrollTo({ top: 0 });
+  const swap = () => {
+    main.replaceChildren(view);
+    window.scrollTo({ top: 0 });
+  };
+  // Animated page change where supported (base.css ::view-transition-*); the first paint is instant.
+  if (main.childElementCount && document.startViewTransition && !prefersReducedMotion()) document.startViewTransition(swap);
+  else swap();
 }
 
 updateCounter();

@@ -118,6 +118,12 @@ No navegador, a ordem é:
 
 O próximo disco é sorteado quando o pacote aparece na tela. A capa (baixada e decodificada) e a prévia começam a carregar com prioridade alta enquanto o usuário rasga o pacote. Na galeria, as capas só carregam quando entram na tela.
 
+## Arte das cartas e do pacote
+
+Molduras por raridade, verso, pacote e faixa vêm do kit de colagem do `disk-discovery-system` (`packages/assets`), exportados em tamanho de web por `scripts/export_web.py` para `src/assets/art/` (`src/ui/art.ts`). As molduras têm a janela da capa transparente e o mesmo layout em todas as raridades; título, artista e posição são texto HTML sobre a placa. As máscaras `foil-*.webp` (alfa = ouro/prata) limitam o brilho ao metal, e a escada de efeitos continua a mesma: comum fosco, incomum com aura, raro com holo na arte, épico com foil arco-íris e glitter, lendário com ouro animado.
+
+Animações novas: faixa do pacote que dá uma "espiada" sozinha, descola com mola, é arremessada girando e solta papel picado; o pacote balança e reflete a luz como as cartas; a carta sobe e assenta com overshoot; uma passada de brilho no foil na revelação (raro em diante); raios de retícula girando atrás do palco, tingidos pela raridade; cartas da galeria coladas uma a uma; troca de página com View Transitions. Tudo respeita "reduzir movimento".
+
 ## Arquitetura
 
 - `src/rarity.ts`, `src/draw.ts`: faixas de raridade e sorteio uniforme. Funções puras, testadas.

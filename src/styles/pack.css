@@ -51,13 +51,17 @@
   min-height: 52px;
 }
 
-/* ---------- Booster pack ---------- */
+/* ---------- Booster pack (collage art from ui/art.ts) ----------
+ * Strip 800×218 overlaps the body 800×1564 by ~20px (its torn edge), so the pack is 800×1762:
+ * strip = top 0 / 12.37% tall, body = top 11.24% / 88.76% tall (percentages of the pack height).
+ */
 .pack {
   --tear: 0;
   position: relative;
-  width: min(270px, 72vw);
-  aspect-ratio: 27 / 40;
-  animation: pack-float 3.2s ease-in-out infinite;
+  width: min(200px, 50vw);
+  aspect-ratio: 800 / 1762;
+  perspective: 900px;
+  animation: pack-float 3.4s ease-in-out infinite;
   filter: drop-shadow(0 18px 18px rgba(0, 0, 0, 0.35));
 }
 
@@ -66,130 +70,143 @@
   50% { transform: translateY(-10px) rotate(1deg); }
 }
 
-.pack__strip,
+/* Tilt from motion.ts (same vars as the cards). */
+.pack__tilt {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transform: rotateX(calc(var(--rx, 0deg) * 0.8)) rotateY(calc(var(--ry, 0deg) * 0.8));
+}
+
+.pack__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
 .pack__body {
   position: absolute;
   left: 0;
   right: 0;
-  background:
-    linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.55) 45%, transparent 60%) 0 0 / 250% 100%,
-    linear-gradient(160deg, #c8ccd6, #f6f7fb 30%, #9aa1b3 55%, #e9ebf2 75%, #a4aabb);
-  animation: foil 4s linear infinite;
+  top: 11.24%;
+  height: 88.76%;
 }
 
-@keyframes foil {
-  to { background-position: -250% 0, 0 0; }
+/* Foil sweep on the crimp and the gold rays, following the tilt; a slow pass when idle. */
+.pack__foil {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  -webkit-mask-image: var(--foil-mask);
+  mask-image: var(--foil-mask);
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  background: linear-gradient(115deg, rgba(60, 42, 10, 0.55) 8%, rgba(255, 255, 255, 1) 44%, rgba(255, 226, 150, 0.95) 54%, rgba(60, 42, 10, 0.55) 90%);
+  background-size: 260% 260%;
+  background-position: var(--mx, 50%) var(--my, 50%);
+  mix-blend-mode: overlay;
+  opacity: calc(0.45 + var(--hyp, 0) * 0.4);
 }
 
+.pack__logo {
+  position: absolute;
+  left: 9%;
+  top: 11.6%;
+  width: 82%;
+  height: 14.4%;
+  display: grid;
+  place-items: center;
+  padding: 0 6%;
+  font-size: clamp(0.85rem, 4vw, 1.15rem);
+  text-align: center;
+}
+
+.pack__logo .ransom {
+  justify-content: center;
+}
+
+.pack__sub {
+  position: absolute;
+  left: 50%;
+  top: 25.2%;
+  padding: 4px 10px;
+  background: var(--ink);
+  color: var(--paper-2);
+  font: 0.75rem var(--f-type);
+  white-space: nowrap;
+  transform: translateX(-50%) rotate(2deg);
+  box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.3);
+}
+
+.pack__odds {
+  position: absolute;
+  left: 50%;
+  bottom: 8.5%;
+  padding: 3px 10px;
+  background: var(--paper-2);
+  border: 2px solid var(--ink);
+  font: 0.9rem var(--f-marker);
+  color: var(--ink);
+  white-space: nowrap;
+  transform: translateX(-50%) rotate(-3deg);
+  box-shadow: 2px 3px 0 rgba(0, 0, 0, 0.25);
+}
+
+/* Strip: peels from the left corner as the drag progresses, springs back if let go. */
 .pack__strip {
+  position: absolute;
+  left: 0;
+  right: 0;
   top: 0;
-  height: 12%;
-  border-radius: 8px 8px 0 0;
+  height: 12.37%;
   cursor: grab;
   touch-action: none;
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 95% 85%, 90% 100%, 85% 85%, 80% 100%, 75% 85%, 70% 100%, 65% 85%, 60% 100%, 55% 85%, 50% 100%, 45% 85%, 40% 100%, 35% 85%, 30% 100%, 25% 85%, 20% 100%, 15% 85%, 10% 100%, 5% 85%, 0 100%);
-  /* peels from the left corner as the drag progresses */
-  transform: rotate(calc(var(--tear) * 14deg)) translate(calc(var(--tear) * 6px), calc(var(--tear) * -16px));
+  z-index: 2;
   transform-origin: 100% 100%;
-  transition: transform 0.12s;
+  transform:
+    translate(calc(var(--tear) * 8px), calc(var(--tear) * -24px))
+    rotate(calc(var(--tear) * 16deg))
+    skewX(calc(var(--tear) * -5deg));
+  filter: drop-shadow(0 calc(2px + var(--tear) * 10px) calc(2px + var(--tear) * 8px) rgba(0, 0, 0, calc(0.15 + var(--tear) * 0.25)));
+  transition: transform 0.5s cubic-bezier(0.3, 1.6, 0.5, 1), filter 0.3s;
+  /* an idle "peek" of the corner hints that it can be torn */
+  animation: strip-peek 3.8s 1.2s ease-in-out infinite;
 }
 
+@keyframes strip-peek {
+  0%, 70%, 100% { rotate: 0deg; translate: 0 0; }
+  78% { rotate: 3.5deg; translate: 2px -5px; }
+  86% { rotate: -0.5deg; translate: 0 0; }
+}
+
+.pack.is-gripped .pack__strip {
+  cursor: grabbing;
+  animation: none;
+  transition: transform 0.08s linear, filter 0.08s linear;
+}
+
+/* dashed "tear here" line just above the torn edge */
 .pack__strip::after {
   content: '';
   position: absolute;
-  left: 8%;
-  right: 8%;
+  left: 9%;
+  right: 6%;
   bottom: 30%;
-  border-bottom: 2px dashed rgba(0, 0, 0, 0.55);
+  border-bottom: 2px dashed rgba(24, 20, 18, 0.6);
 }
 
 .pack__scissors {
   position: absolute;
-  left: 2%;
-  bottom: 12%;
+  left: 1%;
+  bottom: 18%;
   font-size: 18px;
   line-height: 1;
-}
-
-.pack__body {
-  top: 11.5%;
-  bottom: 0;
-  border-radius: 0 0 8px 8px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: space-between;
-  padding: 26px 14px 18px;
-  overflow: hidden;
-  clip-path: polygon(0 1.5%, 5% 0, 10% 1.5%, 15% 0, 20% 1.5%, 25% 0, 30% 1.5%, 35% 0, 40% 1.5%, 45% 0, 50% 1.5%, 55% 0, 60% 1.5%, 65% 0, 70% 1.5%, 75% 0, 80% 1.5%, 85% 0, 90% 1.5%, 95% 0, 100% 1.5%, 100% 100%, 0 100%);
-}
-
-.pack__body::before {
-  /* collage poster pasted onto the foil */
-  content: '';
-  position: absolute;
-  inset: 16px 12px;
-  background:
-    radial-gradient(circle at 75% 70%, var(--yellow) 0 22%, transparent 23%),
-    linear-gradient(200deg, var(--red) 0 38%, transparent 38%),
-    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.08) 0 2px, transparent 2px 5px),
-    var(--paper-2);
-  transform: rotate(-2deg);
-  box-shadow: 2px 3px 0 rgba(0, 0, 0, 0.25);
-  z-index: 0;
-}
-
-.pack__body > * {
-  position: relative;
-  z-index: 1;
-}
-
-.pack__tape {
-  position: absolute !important;
-  width: 74px;
-  height: 22px;
-  background: var(--tape);
-  z-index: 2 !important;
-}
-
-.pack__tape--a { top: 8px; left: -10px; transform: rotate(-28deg); }
-.pack__tape--b { bottom: 10px; right: -12px; transform: rotate(-24deg); }
-
-.pack__logo {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
-  font-size: clamp(1.2rem, 5.6vw, 1.75rem);
-}
-
-.pack__sub {
-  padding: 4px 10px;
-  background: var(--ink);
-  color: var(--paper-2);
-  font: 0.8rem var(--f-type);
-  transform: rotate(2deg);
-}
-
-.pack__vinyl {
-  width: 44%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background:
-    radial-gradient(circle, var(--paper-2) 0 4%, var(--red) 4.5% 26%, transparent 26.5%),
-    repeating-radial-gradient(circle, #111 0 2px, #262626 2px 4px);
-  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
-  animation: spin 6s linear infinite;
-}
-
-@keyframes spin {
-  to { transform: rotate(360deg); }
-}
-
-.pack__odds {
-  font: 1rem var(--f-marker);
   color: var(--ink);
-  transform: rotate(-3deg);
+  text-shadow: 0 0 3px var(--paper-2), 0 0 3px var(--paper-2);
 }
 
 /* Gripped: the float stops and the pack squeezes slightly, like a hand holding it. */
@@ -203,7 +220,7 @@
   position: absolute;
   left: 6%;
   right: 6%;
-  top: 11%;
+  top: 11.5%;
   height: calc(3px + var(--tear) * 7px);
   border-radius: 50%;
   background: #fff;
@@ -211,7 +228,7 @@
     0 0 calc(10px + var(--tear) * 40px) calc(4px + var(--tear) * 18px) var(--leak),
     0 calc(var(--tear) * -24px) calc(var(--tear) * 50px) calc(var(--tear) * 10px) var(--leak);
   opacity: min(1, calc(var(--tear) * 1.8));
-  z-index: 2;
+  z-index: 3;
   pointer-events: none;
 }
 
@@ -226,10 +243,17 @@
   100% { transform: none; }
 }
 
+/* The strip is flung up and to the side, spins, then falls off-screen under gravity. */
 .pack.is-torn .pack__strip {
-  transition: transform 0.6s cubic-bezier(0.3, 0.6, 0.4, 1), opacity 0.6s;
-  transform: translate(160px, -190px) rotate(48deg);
-  opacity: 0;
+  animation: strip-fly 1.1s cubic-bezier(0.2, 0.6, 0.4, 1) forwards;
+  transition: none;
+  pointer-events: none;
+}
+
+@keyframes strip-fly {
+  0% { transform: translate(8px, -24px) rotate(16deg); }
+  35% { transform: translate(120px, -150px) rotate(58deg); opacity: 1; }
+  100% { transform: translate(230px, 420px) rotate(150deg); opacity: 0; }
 }
 
 /* The opening flares: a beam of the rarity colour shoots up out of the pack. */
@@ -263,6 +287,34 @@
   100% { transform: scaleY(1.2); opacity: 0; }
 }
 
+/* Paper bits shaken loose along the tear line. */
+.pack__bits {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 11.5%;
+  height: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.pack__bit {
+  position: absolute;
+  top: 0;
+  width: var(--w);
+  height: var(--h);
+  background: var(--c);
+  box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  animation: bit-fly 1.3s var(--d) cubic-bezier(0.2, 0.7, 0.5, 1) forwards;
+}
+
+@keyframes bit-fly {
+  0% { transform: translate(0, 0) rotate(0); opacity: 1; }
+  30% { transform: translate(calc(var(--dx) * 0.5), var(--up)) rotate(calc(var(--rot) * 0.4)); opacity: 1; }
+  100% { transform: translate(var(--dx), 240px) rotate(var(--rot)); opacity: 0; }
+}
+
 .pack.is-dropping {
   animation: pack-drop 0.6s cubic-bezier(0.5, 0, 0.75, 0.3) forwards;
 }
@@ -272,6 +324,38 @@
   20% { transform: translateY(-6px) rotate(-1deg); }
   100% { transform: translateY(115%) rotate(7deg); opacity: 0; }
 }
+
+/* Halftone sunburst behind the stage (the collage rays), turning slowly; tinted by rarity on reveal. */
+.stage::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(760px, 160vw);
+  aspect-ratio: 1;
+  z-index: -1;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, var(--rays-dots) 0 1.3px, transparent 1.7px) 0 0 / 9px 9px,
+    repeating-conic-gradient(var(--rays) 0 7deg, transparent 7deg 18deg);
+  -webkit-mask: radial-gradient(circle, #000 18%, transparent 68%);
+  mask: radial-gradient(circle, #000 18%, transparent 68%);
+  opacity: 0.55;
+  transform: translate(-50%, -50%);
+  animation: rays-turn 90s linear infinite;
+  transition: opacity 0.6s;
+  pointer-events: none;
+}
+
+@keyframes rays-turn {
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+.stage { --rays: rgba(222, 175, 55, 0.55); --rays-dots: rgba(24, 20, 18, 0.12); }
+.stage[data-phase='revealed'][data-rarity='rare'] { --rays: rgba(150, 156, 168, 0.6); }
+.stage[data-phase='revealed'][data-rarity='epic'] { --rays: rgba(200, 120, 255, 0.45); }
+.stage[data-phase='revealed'][data-rarity='legendary'] { --rays: rgba(176, 133, 40, 0.75); }
+.stage[data-phase='revealed']::before { opacity: 0.8; }
 
 /* ---------- Card reveal ---------- */
 .reveal-slot {
@@ -297,8 +381,9 @@
 }
 
 @keyframes card-rise {
-  from { transform: translateY(10%) scale(0.74); }
-  to { transform: translateY(-46%) scale(0.74); }
+  0% { transform: translateY(8%) scale(0.6); }
+  70% { transform: translateY(-52%) scale(0.6) rotate(-1.5deg); }
+  100% { transform: translateY(-49%) scale(0.6) rotate(0.5deg); }
 }
 
 .reveal-slot.is-settling {
@@ -307,8 +392,9 @@
 }
 
 @keyframes card-settle {
-  from { transform: translateY(-46%) scale(0.74); }
-  60% { transform: translateY(2%) scale(1.03); }
+  from { transform: translateY(-49%) scale(0.6) rotate(0.5deg); }
+  55% { transform: translateY(3%) scale(1.04) rotate(-1deg); }
+  80% { transform: translateY(-1%) scale(0.99) rotate(0.3deg); }
   to { transform: none; }
 }
 
@@ -548,7 +634,7 @@
 }
 
 @media (max-width: 520px) {
-  .stage { min-height: 440px; }
+  .stage { min-height: 470px; }
   .stamp { right: -6px; }
 }
 
@@ -594,8 +680,8 @@
 
 /* Stamp on the wrapper when the pack draws from a restricted range. */
 .pack__pool {
-  position: absolute !important;
-  top: 34%;
+  position: absolute;
+  top: 30%;
   right: -6px;
   padding: 3px 8px;
   background: var(--yellow);
@@ -603,5 +689,5 @@
   font: 0.85rem/1 var(--f-display);
   letter-spacing: 0.04em;
   transform: rotate(8deg);
-  z-index: 3 !important;
+  z-index: 3;
 }

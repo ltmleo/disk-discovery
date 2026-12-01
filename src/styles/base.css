@@ -1,15 +1,24 @@
+/*
+ * Palette of the collage kit (card frames, pack, back): newsprint cream, ink, signal red,
+ * mustard, cyan, kraft, plus printed gold/silver. Token names are kept from the first version
+ * (--yellow is now mustard, --blue is now cyan) so every component follows without renames.
+ */
 :root {
-  --paper: #efe6d2;
-  --paper-2: #f7f1e3;
-  --newsprint: #e4dccb;
-  --ink: #141210;
-  --ink-soft: #3b3630;
-  --red: #e63b2e;
-  --yellow: #f5c400;
-  --blue: #1f4fd1;
+  --paper: #ede3cf;
+  --paper-2: #f7eee2;
+  --newsprint: #e6dcc8;
+  --ink: #181412;
+  --ink-soft: #463c34;
+  --red: #d73c32;
+  --yellow: #deaf37;
+  --blue: #2f8fb8;
+  --kraft: #be9669;
+  --gold: #b08528;
+  --silver: #969ca8;
   --pink: #ff7aa8;
   --green: #2aa876;
-  --tape: rgba(247, 236, 196, 0.78);
+  --tape: rgba(240, 226, 188, 0.72);
+  --halftone: radial-gradient(circle, rgba(24, 20, 18, 0.13) 0 1.2px, transparent 1.6px) 0 0 / 9px 9px;
 
   --f-display: 'Anton', 'Impact', sans-serif;
   --f-serif-display: 'Abril Fatface', Georgia, serif;
@@ -44,6 +53,44 @@ body {
   font-family: var(--f-body);
   line-height: 1.55;
   overflow-x: hidden;
+}
+
+/* Halftone print in the corners of the page, like the collage frames. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--halftone);
+  -webkit-mask: radial-gradient(ellipse at 0 100%, #000, transparent 32%), radial-gradient(ellipse at 100% 0, #000, transparent 26%);
+  mask: radial-gradient(ellipse at 0 100%, #000, transparent 32%), radial-gradient(ellipse at 100% 0, #000, transparent 26%);
+}
+
+/* Page changes (View Transitions, see main.ts): the old page lifts away, the new one is pasted in. */
+main {
+  view-transition-name: page;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+}
+
+::view-transition-old(page) {
+  animation: page-out 0.2s ease-in both;
+}
+
+::view-transition-new(page) {
+  animation: page-in 0.38s cubic-bezier(0.2, 0.8, 0.3, 1.1) both;
+}
+
+@keyframes page-out {
+  to { opacity: 0; transform: translateY(-10px) rotate(-0.4deg); }
+}
+
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(18px) rotate(0.5deg) scale(0.99); }
 }
 
 a {

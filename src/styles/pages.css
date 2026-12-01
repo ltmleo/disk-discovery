@@ -12,7 +12,7 @@
   background: var(--paper);
   background-image: var(--noise);
   border-bottom: 3px solid var(--ink);
-  box-shadow: 0 3px 0 var(--red);
+  box-shadow: 0 3px 0 var(--yellow), 0 6px 0 var(--red);
 }
 
 .masthead__logo {
@@ -79,6 +79,15 @@
 
 .gallery__item:nth-child(3n + 1) { transform: rotate(-1.4deg); }
 .gallery__item:nth-child(3n + 2) { transform: rotate(1deg); }
+
+/* Cards are pasted in one after the other (index set in gallery.ts, capped so the tail isn't late). */
+.gallery__item {
+  animation: paste-in 0.5s calc(var(--i, 0) * 32ms) cubic-bezier(0.2, 0.9, 0.3, 1.25) both;
+}
+
+@keyframes paste-in {
+  from { opacity: 0; translate: 0 16px; scale: 0.94; }
+}
 
 .gallery__link {
   display: block;

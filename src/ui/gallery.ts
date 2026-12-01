@@ -92,6 +92,8 @@ export function renderGallery(collection: Collection, initialSpy = false): HTMLE
 
   function rebuild() {
     items = sorted.map(buildItem);
+    // Entrance stagger (pages.css .gallery__item): only the first rows wait, the rest paste in together.
+    items.forEach((it, i) => it.li.style.setProperty('--i', String(Math.min(i, 24))));
     grid.replaceChildren(...items.map((i) => i.li));
     applyFilters();
   }

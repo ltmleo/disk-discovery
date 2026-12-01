@@ -3,7 +3,8 @@ import type { Collection } from '../collection';
 import { ALBUMS } from '../data/albums';
 import { drawAlbum } from '../draw';
 import { rarityForRank } from '../rarity';
-import { renderCard, attachMotion, stars } from './card';
+import { renderCard, attachMotion, motionOf, stars } from './card';
+import { FOIL_PACK, PACK_BODY, PACK_STRIP, SCRAP_COLORS, warmArt } from './art';
 import { enableGyro, recalibrateGyro } from './motion';
 import { h, prefersReducedMotion, ransom, wait } from './dom';
 import * as sfx from '../audio/sfx';
@@ -56,7 +57,6 @@ const FANFARE_MS: Record<string, number> = {
   legendary: 1600,
 };
 
-const SCRAP_COLORS = ['#e63b2e', '#f5c400', '#1f4fd1', '#111', '#f4ecd8', '#ff7aa8', '#2aa876'];
 
 export function renderPackView(collection: Collection, onChange: () => void): HTMLElement {
   const stage = h('div', { class: 'stage', 'data-phase': 'sealed' });
@@ -103,7 +103,10 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
     setPhase('sealed');
     void sfx.prepareRecord();
     prepareNext();
+    warmArt();
     stage.removeAttribute('data-rarity');
+    const old = stage.querySelector<HTMLElement>('.pack');
+    if (old) motionOf(old)?.destroy();
     stage.replaceChildren(
       buildPack({
         pool: pool === 'all' ? null : poolById(pool).label,
@@ -119,6 +122,8 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
         onTear: () => void tear(),
       }),
     );
+    // The pack sways and catches the light like the cards (foil on the crimp and gold rays).
+    if (!prefersReducedMotion()) attachMotion(stage.querySelector<HTMLElement>('.pack')!, { idle: true, range: 7 });
     status.textContent = 'Arraste pela linha pontilhada para rasgar o pacote.';
     actions.replaceChildren(
       h('button', { class: 'btn btn--primary', type: 'button', onclick: () => void tear() }, 'Rasgar pacote'),
@@ -150,7 +155,9 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
     }
     if (isNew) setPlayerProfile(collection.uniqueCount);
     const pack = stage.querySelector<HTMLElement>('.pack')!;
+    motionOf(pack)?.destroy();
     pack.classList.add('is-torn');
+    if (!prefersReducedMotion()) tearBits(pack);
     stage.dataset.rarity = rarity.id;
     status.textContent = 'Algo está saindo do pacote…';
 
@@ -235,6 +242,11 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
     card.classList.remove('is-flipping');
     // Shine sweep across the freshly revealed card, then idle sway / gyroscope.
     attachMotion(card, { idle: true, gyro: true, range: 18 }).sweep();
+    // One bright pass over the foil (the metal of the frame) on rare and up.
+    if (!prefersReducedMotion() && ['rare', 'epic', 'legendary'].includes(rarity.id)) {
+      card.classList.add('is-shining');
+      setTimeout(() => card.classList.remove('is-shining'), 1300);
+    }
 
     // Replace the button wrapper with a plain container so the revealed card isn't an inert button.
     const holder = h('div', { class: 'reveal-slot is-done' }, card);
@@ -317,27 +329,33 @@ interface PackHandlers {
 const TEAR_AT = 0.55;
 
 function buildPack({ pool, onGrip, onProgress, onScratch, onRelease, onTear }: PackHandlers): HTMLElement {
+  // Collage art (ui/art.ts): the strip has a foil crimp on top and a torn bottom edge that overlaps the body.
   const strip = h(
     'div',
     { class: 'pack__strip', 'aria-hidden': 'true' },
+    h('img', { class: 'pack__img', src: PACK_STRIP, alt: '', draggable: 'false' }),
     h('span', { class: 'pack__scissors' }, '✂'),
   );
   const pack = h(
     'div',
     { class: 'pack' },
-    // Light leaking through the gap as the strip peels off.
-    h('div', { class: 'pack__light', 'aria-hidden': 'true' }),
-    strip,
     h(
       'div',
-      { class: 'pack__body' },
-      h('span', { class: 'pack__tape pack__tape--a', 'aria-hidden': 'true' }),
-      h('span', { class: 'pack__tape pack__tape--b', 'aria-hidden': 'true' }),
-      h('div', { class: 'pack__logo' }, ransom('DISK'), ransom('DISCOVERY')),
-      h('div', { class: 'pack__sub' }, 'Booster · 1 disco'),
-      pool ? h('span', { class: 'pack__pool' }, pool) : null,
-      h('div', { class: 'pack__vinyl', 'aria-hidden': 'true' }),
-      h('div', { class: 'pack__odds' }, 'de ★ a ★★★★★'),
+      { class: 'pack__tilt' },
+      // Light leaking through the gap as the strip peels off.
+      h('div', { class: 'pack__light', 'aria-hidden': 'true' }),
+      h(
+        'div',
+        { class: 'pack__body' },
+        h('img', { class: 'pack__img', src: PACK_BODY, alt: '', draggable: 'false' }),
+        h('div', { class: 'pack__foil', 'aria-hidden': 'true', style: `--foil-mask:url("${FOIL_PACK}")` }),
+        // The printed plate on the wrapper is left blank for the logo.
+        h('div', { class: 'pack__logo' }, ransom('DISK DISCOVERY')),
+        h('div', { class: 'pack__sub' }, 'Booster · 1 disco'),
+        pool ? h('span', { class: 'pack__pool' }, pool) : null,
+        h('div', { class: 'pack__odds' }, 'de ★ a ★★★★★'),
+      ),
+      strip,
     ),
   );
 
@@ -385,6 +403,31 @@ function buildPack({ pool, onGrip, onProgress, onScratch, onRelease, onTear }: P
   strip.addEventListener('pointerup', cancel);
   strip.addEventListener('pointercancel', cancel);
   return pack;
+}
+
+/** Paper bits shaken loose along the tear line when the strip comes off. */
+function tearBits(pack: HTMLElement) {
+  const bits = h('div', { class: 'pack__bits', 'aria-hidden': 'true' });
+  for (let i = 0; i < 16; i++) {
+    const x = 6 + Math.random() * 88;
+    bits.append(
+      h('span', {
+        class: 'pack__bit',
+        style: [
+          `left:${x}%`,
+          `--dx:${(x - 50) * 2.2 + (Math.random() * 40 - 20)}px`,
+          `--up:${-40 - Math.random() * 70}px`,
+          `--rot:${Math.random() * 540 - 270}deg`,
+          `--c:${SCRAP_COLORS[i % SCRAP_COLORS.length]}`,
+          `--w:${5 + Math.random() * 9}px`,
+          `--h:${3 + Math.random() * 6}px`,
+          `--d:${Math.random() * 0.12}s`,
+        ].join(';'),
+      }),
+    );
+  }
+  pack.append(bits);
+  setTimeout(() => bits.remove(), 1600);
 }
 
 /** Sparks drawn in towards the face-down card while it charges (rare and up). */
