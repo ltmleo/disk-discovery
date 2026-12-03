@@ -458,3 +458,30 @@
     animation: none;
   }
 }
+
+/* Player's own score: a red paper sticker over the top-left corner of the frame (ratings.ts). */
+.card__score {
+  position: absolute;
+  left: 4%;
+  top: 3%;
+  z-index: 6;
+  min-width: 2.3em;
+  padding: 0.28em 0.38em 0.22em;
+  background: var(--red);
+  color: #fff;
+  font: 1.05em/1 var(--f-display);
+  letter-spacing: 0.02em;
+  text-align: center;
+  border: 0.12em solid var(--paper-2);
+  border-radius: 50%;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  box-shadow: 0.08em 0.12em 0 rgba(0, 0, 0, 0.35);
+  transform: rotate(-10deg) translate(calc(var(--dx) * 0.25em), calc(var(--dy) * 0.25em));
+  pointer-events: none;
+}
+
+.card--sm .card__score {
+  font-size: 0.95em;
+}

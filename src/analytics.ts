@@ -34,6 +34,14 @@ export interface Events {
   toggle_sound: { enabled: YesNo };
   /** Link shared. GA recommended event. */
   share: { method: 'web_share' | 'copy'; content_type: 'album' | 'site'; item_id: string };
+  /** Personal rating saved (settled after editing). Never the review text. */
+  rate_album: { content_id: string; rarity: RarityId; score_bucket: string; has_review: YesNo };
+  /** Browser install dialog answered (Chrome/Android). */
+  install_prompt: { outcome: 'accepted' | 'dismissed'; source: string };
+  app_installed: Record<string, never>;
+  /** Backup code exported / imported (counts only as coarse flags). */
+  backup_export: { method: 'copy' | 'share' | 'file' };
+  backup_import: { added_albums: YesNo; added_ratings: YesNo };
   /** Collection milestones and first card of each rarity. GA recommended event. */
   unlock_achievement: { achievement_id: string };
 }

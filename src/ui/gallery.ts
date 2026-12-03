@@ -11,21 +11,29 @@ import { prefetchContent } from '../data/content';
 import { loadPreviews } from '../data/media';
 import { prefetchPreview } from '../audio/preview';
 import { norm } from '../net/match';
+import { formatScore, type Ratings } from '../ratings';
 
-type Filter = RarityId | 'all';
+type Filter = RarityId | 'all' | 'rated';
+type Sort = 'rank' | 'score';
 
 /**
  * @param initialSpy spy mode shows every album, including ones not pulled yet.
  * It is read-only: it never touches the collection, and the state lives in the URL
  * (`/galeria?espiar`) so back/forward and the detail page keep it.
  */
-export function renderGallery(collection: Collection, initialSpy = false): HTMLElement {
+export function renderGallery(collection: Collection, ratings: Ratings, initialSpy = false): HTMLElement {
   let filter: Filter = 'all';
+  let sort: Sort = 'rank';
   let spy = initialSpy;
   let query = '';
   const grid = h('ul', { class: 'gallery', role: 'list' });
   const chips = h('div', { class: 'chips', role: 'toolbar', 'aria-label': 'Filtrar por raridade' });
-  const sorted = [...ALBUMS].sort((a, b) => a.rank - b.rank);
+  const byRank = [...ALBUMS].sort((a, b) => a.rank - b.rank);
+  // Rated albums first (best score first, ties by rank), then everything else by rank.
+  const ordered = (): Album[] =>
+    sort === 'rank'
+      ? byRank
+      : [...byRank].sort((a, b) => (ratings.get(b.id)?.score ?? -1) - (ratings.get(a.id)?.score ?? -1) || a.rank - b.rank);
 
   // Previews load in the background so a card opened from here can play right in the click.
   void loadPreviews().catch(() => undefined);
@@ -82,7 +90,7 @@ export function renderGallery(collection: Collection, initialSpy = false): HTMLE
         h(
           'a',
           { class: 'gallery__link', href: href.album(album.id), 'data-album': album.id, 'data-source': 'gallery' },
-          renderCard(album, { size: 'sm', motion: { range: 14 }, lazy: true }),
+          renderCard(album, { size: 'sm', motion: { range: 14 }, lazy: true, score: ratings.get(album.id)?.score }),
         ),
         entry.count > 1 ? h('span', { class: 'gallery__count' }, `×${entry.count}`) : null,
       );
@@ -91,7 +99,7 @@ export function renderGallery(collection: Collection, initialSpy = false): HTMLE
   }
 
   function rebuild() {
-    items = sorted.map(buildItem);
+    items = ordered().map(buildItem);
     // Entrance stagger (pages.css .gallery__item): only the first rows wait, the rest paste in together.
     items.forEach((it, i) => it.li.style.setProperty('--i', String(Math.min(i, 24))));
     grid.replaceChildren(...items.map((i) => i.li));
@@ -103,7 +111,7 @@ export function renderGallery(collection: Collection, initialSpy = false): HTMLE
     let shown = 0;
     let lockedMatches = 0;
     for (const it of items) {
-      const byRarity = filter === 'all' || it.rarity === filter;
+      const byRarity = filter === 'all' || (filter === 'rated' ? it.owned && !!ratings.get(it.album.id) : it.rarity === filter);
       const byQuery = terms.length === 0 || matches(it, terms);
       // Without spy mode a search must not reveal locked albums by name: count them instead.
       const spoiler = terms.length > 0 && !it.owned && !spy;
@@ -132,7 +140,11 @@ export function renderGallery(collection: Collection, initialSpy = false): HTMLE
       }
     }
     empty.hidden = shown > 0;
-    empty.textContent = terms.length ? 'Nenhum disco seu combina com essa busca.' : 'Nenhum disco nesta raridade ainda.';
+    empty.textContent = terms.length
+      ? 'Nenhum disco seu combina com essa busca.'
+      : filter === 'rated'
+        ? 'Você ainda não deu nota a nenhum disco. Abra um disco seu e arraste a nota.'
+        : 'Nenhum disco nesta raridade ainda.';
   }
 
   function setSpy(next: boolean) {
@@ -164,7 +176,18 @@ export function renderGallery(collection: Collection, initialSpy = false): HTMLE
       },
       label,
     );
-  chips.append(chip('all', 'Todos'), ...RARITIES.map((r) => chip(r.id, `${stars(r.stars)} ${r.label}`)), spyBtn);
+  const sortBtn = h('button', {
+    class: 'chip chip--sort',
+    type: 'button',
+    onclick: () => {
+      sort = sort === 'rank' ? 'score' : 'rank';
+      sortBtn.textContent = sort === 'rank' ? '↕ Ordem: posição' : '↕ Ordem: minha nota';
+      sortBtn.setAttribute('aria-pressed', String(sort === 'score'));
+      rebuild();
+    },
+    'aria-pressed': 'false',
+  }, '↕ Ordem: posição');
+  chips.append(chip('all', 'Todos'), ...RARITIES.map((r) => chip(r.id, `${stars(r.stars)} ${r.label}`)), chip('rated', '✎ Com nota'), sortBtn, spyBtn);
 
   /* ---------- Search ---------- */
   const input = h('input', {
@@ -236,6 +259,10 @@ export function renderGallery(collection: Collection, initialSpy = false): HTMLE
       { class: 'gallery__stats' },
       h('span', { class: 'clip clip--stat' }, h('b', {}, `${found}/${ALBUMS.length}`), ' descobertos'),
       h('span', { class: 'clip clip--stat clip--alt' }, h('b', {}, String(collection.pulls)), ' pacotes abertos'),
+      ratings.count
+        ? h('span', { class: 'clip clip--stat' }, h('b', {}, String(ratings.count)), ` com nota · média ${formatScore(Math.round(ratings.average! * 2) / 2)}`)
+        : null,
+      h('a', { class: 'clip clip--stat clip--link', href: href.app() }, '💾 App e backup'),
     ),
     search,
     resultLine,

@@ -26,8 +26,8 @@ const FEATURES: readonly Feature[] = [
   },
   {
     icon: '⭐',
-    title: 'Notas e comentários',
-    text: 'Dar nota aos discos que você tirou, comentar e ver o que os outros acharam.',
+    title: 'Notas da comunidade',
+    text: 'Sua nota e sua resenha já existem (abra um disco seu). Em breve: ver o que os outros acharam e a média de cada disco.',
   },
 ];
 
@@ -40,7 +40,9 @@ export function renderRoadmap(): HTMLElement {
       'div',
       { class: 'clip clip--note roadmap__preview' },
       h('strong', {}, 'Isto é uma prévia. '),
-      'O jogo já funciona, mas ainda está em construção: a sua coleção fica salva só neste navegador (limpar os dados ou trocar de aparelho começa do zero), os textos dos discos ainda estão sendo escritos e revisados, e o que você vê pode mudar.',
+      'O jogo já funciona, mas ainda está em construção: a sua coleção e as suas notas ficam salvas só neste navegador (para levar a outro aparelho, use ',
+      h('a', { href: href.app() }, 'App e backup'),
+      '), os textos dos discos ainda estão sendo escritos e revisados, e o que você vê pode mudar.',
     ),
     h('h2', { class: 'roadmap__subtitle' }, 'O que vem por aí'),
     h(

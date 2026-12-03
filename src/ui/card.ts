@@ -5,6 +5,7 @@ import type { Priority } from '../net/jsonp';
 import { h } from './dom';
 import { CardMotion, type MotionOptions } from './motion';
 import { BACK, FOIL, FOIL_BACK, FRAME } from './art';
+import { formatScore } from '../ratings';
 
 export interface CardOptions {
   /** Interactive spring tilt + holo tracking. `true` = pointer only. */
@@ -16,6 +17,8 @@ export interface CardOptions {
   priority?: Priority;
   /** Only fetch artwork once the card scrolls into view (gallery). */
   lazy?: boolean;
+  /** Player's own 0–10 score: shown as a sticker on the card. */
+  score?: number;
 }
 
 export function stars(n: number): string {
@@ -128,8 +131,26 @@ export function renderCard(album: Album, opts: CardOptions = {}): HTMLElement {
     h('div', { class: 'card__tilt' }, h('div', { class: 'card__inner' }, front, cardBack())),
   );
 
+  if (opts.score !== undefined) setCardScore(card, opts.score);
   if (opts.motion) attachMotion(card, opts.motion === true ? {} : opts.motion);
   return card;
+}
+
+/** Adds, updates or removes the player's score sticker on a card (live from the rating panel). */
+export function setCardScore(card: HTMLElement, score: number | undefined): void {
+  const front = card.querySelector('.card__front');
+  if (!front) return;
+  let tag = front.querySelector<HTMLElement>('.card__score');
+  if (score === undefined) {
+    tag?.remove();
+    return;
+  }
+  if (!tag) {
+    tag = h('span', { class: 'card__score' });
+    front.append(tag);
+  }
+  tag.textContent = formatScore(score);
+  tag.setAttribute('aria-label', `Sua nota: ${formatScore(score)} de 10`);
 }
 
 const motions = new WeakMap<HTMLElement, CardMotion>();

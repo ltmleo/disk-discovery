@@ -8,7 +8,8 @@
  * <title> replaced. Besides the preview, deep links now answer 200 instead of the 404.html
  * fallback, which some crawlers refuse.
  */
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { ALBUMS } from '../src/data/albums';
 import { rarityForRank } from '../src/rarity';
@@ -64,6 +65,14 @@ write({
 });
 
 write({
+  path: 'app/',
+  title: 'App e backup · Disk Discovery',
+  description: 'Instale o Disk Discovery no celular e guarde sua coleção e suas notas com um código de backup.',
+  image: 'og/site.jpg',
+  imageAlt: 'Pacote do Disk Discovery com um disco de vinil',
+});
+
+write({
   path: 'em-breve/',
   title: 'Em breve · Disk Discovery',
   description: 'O Disk Discovery é uma prévia. Vem aí: amigos, coleção dos amigos, novas figurinhas e notas e comentários.',
@@ -83,11 +92,28 @@ for (const a of ALBUMS) {
   });
 }
 // Sitemap for search engines (listed in the home's robots.txt, per the ltm-novo-site skill).
-const urls = ['', 'galeria/', 'em-breve/', ...ALBUMS.map((a) => `disco/${a.id}/`)];
+const urls = ['', 'galeria/', 'app/', 'em-breve/', ...ALBUMS.map((a) => `disco/${a.id}/`)];
 writeFileSync(
   `${DIST}sitemap.xml`,
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
     .map((u) => `  <url><loc>${SITE}${u}</loc></url>`)
     .join('\n')}\n</urlset>\n`,
 );
-console.log(`static pages: galeria, em-breve + ${ALBUMS.length} albums, sitemap with ${urls.length} urls`);
+/*
+ * Service worker (scripts/sw.template.js): precache the app shell and card art, i.e. everything in
+ * dist/assets except the 500 per-album story chunks (cached on first visit instead).
+ */
+const ids = new Set(ALBUMS.map((a) => a.id)); // slugs: [a-z0-9-]
+const isStoryChunk = (f: string) => /\.js$/.test(f) && ids.has(f.replace(/-[\w-]{8}\.js$/, ''));
+const assets = readdirSync(`${DIST}assets`).filter((f) => !isStoryChunk(f));
+const precache = [...assets.map((f) => `/disk-discovery/assets/${f}`), '/disk-discovery/manifest.webmanifest', '/disk-discovery/icons/icon-192.png'];
+const version = createHash('sha256').update(assets.join('|')).digest('hex').slice(0, 12);
+writeFileSync(
+  `${DIST}sw.js`,
+  readFileSync(new URL('./sw.template.js', import.meta.url), 'utf8')
+    .replace("'__VERSION__'", JSON.stringify(version))
+    .replace('__PRECACHE__', JSON.stringify(precache)),
+);
+console.log(`service worker ${version}: ${precache.length} files precached`);
+
+console.log(`static pages: galeria, app, em-breve + ${ALBUMS.length} albums, sitemap with ${urls.length} urls`);

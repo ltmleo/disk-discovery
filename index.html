@@ -19,11 +19,22 @@
     <meta name="twitter:card" content="summary_large_image" />
     <!--meta:end-->
     <meta name="theme-color" content="#ede3cf" />
+    <link rel="manifest" href="/disk-discovery/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/disk-discovery/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Disk Discovery" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <title>Disk Discovery</title>
     <script>
       // Old hash links (#/galeria, #/disco/<id>) → real paths, before GA records the page_view.
       if (location.hash.indexOf('#/') === 0) {
         history.replaceState(null, '', '/disk-discovery/' + location.hash.slice(2));
+      }
+      // Backup links (/app/#DD1…): move the code out of the URL before analytics can record it.
+      if (location.hash.indexOf('#DD1') === 0) {
+        try { sessionStorage.setItem('disk-discovery:import', decodeURIComponent(location.hash.slice(1))); } catch (e) {}
+        history.replaceState(null, '', location.pathname + location.search);
       }
     </script>
     <!-- Ecossistema ltmleo.github.io (skill ltm-novo-site): GA com content_group + barra compartilhada -->

@@ -55,6 +55,18 @@ export class Collection {
     return { isNew: !prev, entry };
   }
 
+  snapshot(): CollectionState {
+    return structuredClone(this.state);
+  }
+
+  /** Merges a (sanitized) backup in; returns how many albums are new to this device. */
+  merge(incoming: CollectionState): number {
+    const added = Object.keys(incoming.entries).filter((id) => !(id in this.state.entries)).length;
+    this.state = mergeCollections(this.state, incoming);
+    this.save();
+    return added;
+  }
+
   reset(): void {
     this.state = empty();
     this.save();
@@ -63,10 +75,7 @@ export class Collection {
   private load(): CollectionState {
     try {
       const raw = this.storage?.getItem(KEY);
-      if (!raw) return empty();
-      const parsed = JSON.parse(raw) as Partial<CollectionState>;
-      if (parsed.version !== 1 || typeof parsed.entries !== 'object' || !parsed.entries) return empty();
-      return { version: 1, pulls: Number(parsed.pulls) || 0, entries: parsed.entries };
+      return raw ? sanitizeCollection(JSON.parse(raw)) : empty();
     } catch {
       return empty();
     }
@@ -79,6 +88,37 @@ export class Collection {
       /* quota / disabled storage: keep in-memory state */
     }
   }
+}
+
+/** Validates untrusted data (storage, backups): drops malformed entries. */
+export function sanitizeCollection(raw: unknown): CollectionState {
+  const parsed = raw as Partial<CollectionState> | null;
+  if (!parsed || parsed.version !== 1 || typeof parsed.entries !== 'object' || !parsed.entries) return empty();
+  const entries: Record<string, Entry> = {};
+  for (const [id, e] of Object.entries(parsed.entries)) {
+    const count = Math.floor(Number((e as Entry)?.count));
+    const firstAt = (e as Entry)?.firstAt;
+    if (id.length > 120 || !(count >= 1) || typeof firstAt !== 'string' || Number.isNaN(Date.parse(firstAt))) continue;
+    entries[id] = { count, firstAt };
+  }
+  const total = Object.values(entries).reduce((s, e) => s + e.count, 0);
+  return { version: 1, pulls: Math.max(Math.floor(Number(parsed.pulls)) || 0, total), entries };
+}
+
+/**
+ * Union of two collections of the same player (e.g. Safari → installed app):
+ * per album the higher copy count and the earliest discovery date; pulls never go down.
+ */
+export function mergeCollections(a: CollectionState, b: CollectionState): CollectionState {
+  const entries: Record<string, Entry> = { ...a.entries };
+  for (const [id, e] of Object.entries(b.entries)) {
+    const mine = entries[id];
+    entries[id] = mine
+      ? { count: Math.max(mine.count, e.count), firstAt: Date.parse(e.firstAt) < Date.parse(mine.firstAt) ? e.firstAt : mine.firstAt }
+      : { ...e };
+  }
+  const total = Object.values(entries).reduce((s, e) => s + e.count, 0);
+  return { version: 1, pulls: Math.max(a.pulls, b.pulls, total), entries };
 }
 
 function safeStorage(): Storage | null {

@@ -11,10 +11,12 @@ import { loadContent } from '../data/content';
 import { href, takeSource } from '../router';
 import { track } from '../analytics';
 import { shareButton, SITE_URL } from './share';
+import type { Ratings } from '../ratings';
+import { ratingPanel, ratingShareLine } from './rating';
 
 const dateFmt = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'long' });
 
-export function renderDetail(id: string, collection: Collection, spy = false): HTMLElement {
+export function renderDetail(id: string, collection: Collection, ratings: Ratings, spy = false): HTMLElement {
   const album = ALBUM_BY_ID.get(id);
   const entry = album && collection.get(album.id);
 
@@ -31,6 +33,7 @@ export function renderDetail(id: string, collection: Collection, spy = false): H
 
   const rarity = rarityForRank(album.rank);
   track('select_content', { content_type: 'album', content_id: album.id, rarity: rarity.id, source: takeSource() ?? 'direct' });
+  const card = renderCard(album, { size: 'lg', motion: { idle: true, gyro: true, range: 18 }, score: entry ? ratings.get(album.id)?.score : undefined });
   return h(
     'section',
     { class: `view view--detail detail--${rarity.id}${entry ? '' : ' is-spied'}` },
@@ -44,7 +47,7 @@ export function renderDetail(id: string, collection: Collection, spy = false): H
       h(
         'aside',
         { class: 'detail__card' },
-        renderCard(album, { size: 'lg', motion: { idle: true, gyro: true, range: 18 } }),
+        card,
         h(
           'a',
           { class: 'btn btn--spotify', href: spotifyUrl(album), target: '_blank', rel: 'noopener noreferrer' },
@@ -53,7 +56,10 @@ export function renderDetail(id: string, collection: Collection, spy = false): H
         ),
         shareButton({
           title: `${album.title} · ${album.artist}`,
-          text: `Olha esse disco no Disk Discovery: ${album.title}, de ${album.artist} (${stars(rarity.stars)} ${rarity.label}, #${album.rank} dos 500)`,
+          // Read at click time, so a rating given on this page goes along.
+          get text() {
+            return `Olha esse disco no Disk Discovery: ${album.title}, de ${album.artist} (${stars(rarity.stars)} ${rarity.label}, #${album.rank} dos 500).${entry ? ratingShareLine(ratings, album.id) : ''}`;
+          },
           url: `${SITE_URL}disco/${album.id}/?espiar`,
           contentType: 'album',
           itemId: album.id,
@@ -79,6 +85,7 @@ export function renderDetail(id: string, collection: Collection, spy = false): H
         h('p', { class: 'kicker' }, [album.artist, album.year, album.genre].filter(Boolean).join(' · ')),
         h('h1', { class: 'detail__title' }, album.title),
         album.tagline ? h('p', { class: 'detail__dek' }, album.tagline) : null,
+        entry ? ratingPanel(album, ratings, card) : null,
         storyBody(album),
         h('p', { class: 'source' }, 'Ranking: Rolling Stone, “The 500 Greatest Albums of All Time” (2020). Capas: iTunes / Cover Art Archive.'),
       ),

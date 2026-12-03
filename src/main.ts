@@ -11,11 +11,16 @@ import { renderPackView } from './ui/pack';
 import { renderGallery } from './ui/gallery';
 import { renderRoadmap } from './ui/roadmap';
 import { renderDetail } from './ui/detail';
+import { renderAppPage } from './ui/app-page';
+import { Ratings } from './ratings';
+import { initPwa } from './pwa';
 import { isMuted, onMuteChange, setMuted } from './audio/settings';
 import { onPlayer, stopPreview } from './audio/preview';
 import { unlock } from './audio/sfx';
 
 const collection = new Collection();
+const ratings = new Ratings();
+initPwa();
 const app = document.getElementById('app')!;
 
 const counter = h('span', { class: 'nav__count' });
@@ -95,6 +100,8 @@ const footer = h(
   'footer',
   { class: 'site-footer' },
   // Same-tab link: it is another site of the same ecosystem (skill ltm-novo-site).
+  h('a', { href: href.app() }, 'App e backup'),
+  h('span', { 'aria-hidden': 'true' }, ' · '),
   h('a', { href: href.roadmap() }, 'Prévia · Em breve'),
   h('span', { 'aria-hidden': 'true' }, ' · '),
   h('a', { href: 'https://ltmleo.github.io/#sites' }, 'Mais de @ltmleo'),
@@ -108,6 +115,7 @@ const SITE = 'Disk Discovery';
 function titleFor(route: Route): string {
   if (route.name === 'gallery') return `Galeria · ${SITE}`;
   if (route.name === 'roadmap') return `Em breve · ${SITE}`;
+  if (route.name === 'app') return `App e backup · ${SITE}`;
   if (route.name === 'album') {
     const album = ALBUM_BY_ID.get(route.id);
     // Not-yet-pulled albums keep a neutral title (no spoilers in tabs/history) unless spying.
@@ -121,11 +129,14 @@ function render(route: Route) {
   let view: HTMLElement;
   let active = 'pack';
   if (route.name === 'gallery') {
-    view = renderGallery(collection, route.spy);
+    view = renderGallery(collection, ratings, route.spy);
     active = 'gallery';
   } else if (route.name === 'album') {
-    view = renderDetail(route.id, collection, route.spy);
+    view = renderDetail(route.id, collection, ratings, route.spy);
     active = 'gallery';
+  } else if (route.name === 'app') {
+    view = renderAppPage(collection, ratings, updateCounter);
+    active = 'app';
   } else if (route.name === 'roadmap') {
     view = renderRoadmap();
     active = 'roadmap';

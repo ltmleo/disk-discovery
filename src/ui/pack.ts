@@ -16,6 +16,7 @@ import { shareButton, SITE_URL } from './share';
 import { haptic } from './haptics';
 import { loadPool, POOLS, poolAlbums, poolById, poolHint, savePool, type PoolId } from '../pool';
 import { achievementsFor, setPlayerProfile, track, yesNo } from '../analytics';
+import { installState, promptInstall, requestPersistence } from '../pwa';
 
 type Phase = 'sealed' | 'tearing' | 'facedown' | 'revealed';
 
@@ -274,6 +275,8 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
       }),
       h('button', { class: 'btn', type: 'button', onclick: mountPack }, 'Abrir outro pacote'),
     );
+    const nudge = keepNudge(collection.pulls);
+    if (nudge) actions.after(nudge);
   }
 
   /*
@@ -313,6 +316,48 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
   renderPicker();
   mountPack();
   return view;
+}
+
+const NUDGE_KEY = 'disk-discovery:nudge-off';
+
+/**
+ * After the 3rd pull (then every 15), a note suggests installing the app or saving a backup,
+ * since the collection only lives in this browser. "Agora não" hides it for good.
+ */
+function keepNudge(pulls: number): HTMLElement | null {
+  let off = false;
+  try {
+    off = localStorage.getItem(NUDGE_KEY) === '1';
+  } catch {
+    /* storage blocked: show it */
+  }
+  const st = installState();
+  if (off || st === 'installed' || pulls < 3 || (pulls - 3) % 15 !== 0) return null;
+  void requestPersistence();
+  const note = h(
+    'div',
+    { class: 'clip clip--note nudge', role: 'note' },
+    h('p', {}, h('b', {}, 'Sua coleção fica só neste navegador. '), st === 'ios' ? 'Instale o app ou guarde um backup para não perder seus discos e suas notas.' : 'Instale o app ou guarde um backup para não perder nada.'),
+  );
+  const close = () => {
+    try {
+      localStorage.setItem(NUDGE_KEY, '1');
+    } catch {
+      /* ignore */
+    }
+    note.remove();
+  };
+  note.append(
+    h(
+      'div',
+      { class: 'nudge__actions' },
+      st === 'prompt'
+        ? h('button', { class: 'btn btn--primary', type: 'button', onclick: () => void promptInstall('nudge').then((ok) => ok && note.remove()) }, '📲 Instalar')
+        : h('a', { class: 'btn btn--primary', href: href.app() }, st === 'ios' ? '📲 Como instalar' : '💾 Guardar backup'),
+      h('button', { class: 'linklike', type: 'button', onclick: close }, 'Agora não'),
+    ),
+  );
+  return note;
 }
 
 interface PackHandlers {

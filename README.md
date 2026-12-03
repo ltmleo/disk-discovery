@@ -118,6 +118,18 @@ No navegador, a ordem é:
 
 O próximo disco é sorteado quando o pacote aparece na tela. A capa (baixada e decodificada) e a prévia começam a carregar com prioridade alta enquanto o usuário rasga o pacote. Na galeria, as capas só carregam quando entram na tela.
 
+## App instalável, dados e backup
+
+- **PWA:** `public/manifest.webmanifest`, ícones em `public/icons/` (gerados do verso da carta por `scripts/export_icons.py` no `disk-discovery-system`) e service worker gerado no build (`scripts/sw.template.js` → `dist/sw.js`, por `scripts/static-pages.ts`). O SW guarda o app e a arte (cerca de 1,9 MB) e abre offline; as histórias de cada disco entram no cache quando abertas; capas e prévias de áudio não são guardadas (respostas opacas custam muita cota).
+- **Instalar:** no Chrome/Android o botão usa `beforeinstallprompt`; no iPhone a página `/app/` explica Compartilhar → Adicionar à Tela de Início (`src/pwa.ts`).
+- **Dados:** coleção e notas ficam só no aparelho (`localStorage`). O app pede `navigator.storage.persist()` ao ser instalado e depois do 3º pacote.
+- **Backup** (`src/backup.ts`, página `/app/`): código `DD1z.<base64url(deflate(JSON))>` para copiar, compartilhar como link (`/app/#código`) ou baixar em arquivo. Importar sempre **mescla**: maior número de cópias, data de descoberta mais antiga e, para notas, a mais recente. O `index.html` tira o código da URL e o põe no `sessionStorage` antes de o Analytics carregar. No iPhone o app instalado tem armazenamento separado do Safari: é com o backup que a coleção passa de um para o outro.
+- Depois do 3º pacote (e a cada 15) um aviso sugere instalar ou guardar backup; "Agora não" esconde para sempre.
+
+## Notas pessoais
+
+Na página de um disco seu: nota de 0 a 10 com meio ponto (controle deslizante e botões −/+) e resenha de até 280 caracteres, salvas a cada mudança (`src/ratings.ts`, `src/ui/rating.ts`). A nota vira um selo na carta, a galeria filtra "Com nota", ordena por nota e mostra a média, e o compartilhamento do disco leva a nota e a resenha. Analytics: `rate_album` com faixa da nota e se tem resenha, nunca o texto. Também: `install_prompt`, `app_installed`, `backup_export`, `backup_import`.
+
 ## Arte das cartas e do pacote
 
 Molduras por raridade, verso, pacote e faixa vêm do kit de colagem do `disk-discovery-system` (`packages/assets`), exportados em tamanho de web por `scripts/export_web.py` para `src/assets/art/` (`src/ui/art.ts`). As molduras têm a janela da capa transparente e o mesmo layout em todas as raridades; título, artista e posição são texto HTML sobre a placa. As máscaras `foil-*.webp` (alfa = ouro/prata) limitam o brilho ao metal, e a escada de efeitos continua a mesma: comum fosco, incomum com aura, raro com holo na arte, épico com foil arco-íris e glitter, lendário com ouro animado.

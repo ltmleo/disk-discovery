@@ -854,3 +854,276 @@ html.is-inspecting .np {
   margin-top: 40px;
   font-family: var(--f-type);
 }
+
+/* ---------- Personal rating (ui/rating.ts) ---------- */
+.rate {
+  display: block;
+  margin: 18px 0 26px;
+  padding: 16px 18px 14px;
+  background: var(--paper-2);
+  transform: rotate(-0.4deg);
+  clip-path: none;
+  font-family: var(--f-type);
+}
+
+.rate .section-label {
+  margin-top: 0;
+}
+
+.rate__head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.rate__score {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2.2em;
+  padding: 0.08em 0.22em;
+  background: var(--red);
+  color: #fff;
+  font: 2.6rem/1 var(--f-display);
+  transform: rotate(-3deg);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.rate.is-unset .rate__score {
+  background: var(--paper);
+  color: var(--ink-soft);
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.25);
+}
+
+.rate__score.is-bump {
+  animation: rate-bump 0.32s cubic-bezier(0.3, 1.8, 0.5, 1);
+}
+
+@keyframes rate-bump {
+  from { transform: rotate(-3deg) scale(1.25); }
+}
+
+.rate__of {
+  font: 1.1rem var(--f-display);
+  color: var(--ink-soft);
+}
+
+.rate__verdict {
+  font: 1.2rem var(--f-marker);
+  transform: rotate(-2deg);
+}
+
+.rate__control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.rate__step {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--ink);
+  background: var(--paper);
+  font: 1.4rem/1 var(--f-heavy);
+  cursor: pointer;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.rate__step:active {
+  transform: translate(2px, 2px);
+  box-shadow: none;
+}
+
+.rate__range {
+  flex: 1;
+  min-width: 0;
+  height: 40px;
+  accent-color: var(--red);
+  cursor: pointer;
+}
+
+.rate.is-unset .rate__range {
+  opacity: 0.55;
+}
+
+.rate__ticks {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 52px 10px;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+
+.rate__review {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid var(--ink);
+  background: #fffdf6;
+  font: 0.95rem/1.45 var(--f-body);
+  resize: vertical;
+}
+
+.rate__review:disabled {
+  background: var(--paper);
+  cursor: not-allowed;
+}
+
+.rate__foot {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 6px;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+.rate__status {
+  opacity: 0;
+  color: var(--ink);
+  transition: opacity 0.3s;
+}
+
+.rate__status.is-on {
+  opacity: 1;
+}
+
+.rate__clear {
+  margin-left: auto;
+}
+
+/* ---------- App & backup page (ui/app-page.ts) ---------- */
+.view--app {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.app__card {
+  display: block;
+  margin: 0 0 22px;
+  padding: 16px 18px;
+  clip-path: none;
+  font-family: var(--f-body);
+}
+
+.app__card:nth-of-type(even) {
+  transform: rotate(0.5deg);
+}
+
+.app__card .section-label {
+  margin-top: 0;
+}
+
+.app__card p {
+  margin: 8px 0;
+}
+
+.app__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 14px 0 6px;
+}
+
+.app__code,
+.app__paste {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px 10px;
+  border: 2px solid var(--ink);
+  background: #fffdf6;
+  font: 0.78rem/1.35 var(--f-type);
+  word-break: break-all;
+}
+
+.app__steps {
+  margin: 8px 0;
+  padding-left: 1.3em;
+}
+
+.app__steps li {
+  margin: 4px 0;
+}
+
+.app__glyph {
+  display: inline-block;
+  padding: 0 6px;
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+
+.app__warn {
+  margin-top: 12px;
+  max-width: none;
+}
+
+.app__ok {
+  font-weight: 600;
+}
+
+.app__err {
+  color: var(--red);
+  font-weight: 600;
+}
+
+.app__msg:empty {
+  display: none;
+}
+
+.app__confirm {
+  max-width: none;
+  margin-top: 12px;
+}
+
+.app__fine,
+.app__persist {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+.app__stats {
+  font-family: var(--f-type);
+}
+
+.app__filebtn {
+  position: relative;
+  overflow: hidden;
+}
+
+.app__file {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* ---------- Install / backup nudge after a reveal ---------- */
+.nudge {
+  margin: 22px auto 0;
+  max-width: 460px;
+  text-align: left;
+  animation: paste-in 0.5s 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.25) both;
+}
+
+.nudge p {
+  margin: 0 0 10px;
+}
+
+.nudge__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* gallery extras */
+.chip--sort {
+  border-style: dashed;
+}
+
+.clip--link {
+  text-decoration: none;
+  font-family: var(--f-type);
+  background: var(--yellow);
+}

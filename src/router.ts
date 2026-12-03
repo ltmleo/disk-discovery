@@ -15,11 +15,13 @@ export type Route =
   | { name: 'pack' }
   | { name: 'gallery'; spy: boolean }
   | { name: 'album'; id: string; spy: boolean }
-  | { name: 'roadmap' };
+  | { name: 'roadmap' }
+  | { name: 'app' };
 
 export const href = {
   pack: () => BASE,
   roadmap: () => `${BASE}em-breve/`,
+  app: () => `${BASE}app/`,
   gallery: (spy = false) => `${BASE}galeria/${spy ? `?${SPY_PARAM}` : ''}`,
   // Trailing slash: these paths are real static pages (scripts/static-pages.ts); without it
   // GitHub Pages answers a 301 first.
@@ -32,6 +34,7 @@ export function parse(pathname: string, search = ''): Route {
   const spy = new URLSearchParams(search).has(SPY_PARAM);
   if (section === 'galeria') return { name: 'gallery', spy };
   if (section === 'em-breve') return { name: 'roadmap' };
+  if (section === 'app') return { name: 'app' };
   if (section === 'disco' && param) return { name: 'album', id: decodeURIComponent(param), spy };
   return { name: 'pack' };
 }
