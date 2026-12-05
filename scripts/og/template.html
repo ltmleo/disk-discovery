@@ -114,7 +114,7 @@
         <div class="artist">${esc(a.artist)} · ${a.year}</div>
         <div class="note">${esc(a.tagline || 'Abra pacotes e descubra os 500 maiores discos de todos os tempos.')}</div>
       </div>
-      <div class="stripe"><span>Um dos 500 maiores discos da Rolling Stone</span><b>LTMLEO.GITHUB.IO/DISK-DISCOVERY</b></div>`;
+      <div class="stripe"><span>${a.list === 'br' ? 'Um dos 500 maiores álbuns brasileiros · Discoteca Básica' : 'Um dos 500 maiores discos da Rolling Stone'}</span><b>LTMLEO.GITHUB.IO/DISK-DISCOVERY</b></div>`;
   };
   window.renderSite = () => {
     document.body.className = 'site legendary';
@@ -124,10 +124,10 @@
       <span class="tape" style="left:310px;top:44px;transform:rotate(30deg)"></span>
       <div class="right">
         <div class="logo">${ransom('ABRA UM DISCO')}</div>
-        <div class="title">Os 500 maiores discos viraram cartas.</div>
+        <div class="title">Os 500 maiores discos, e os 500 maiores brasileiros, viraram cartas.</div>
         <div class="note">Rasgue pacotes, revele raridades e ouça um trecho de cada álbum. Do ★ comum ao ★★★★★ lendário.</div>
       </div>
-      <div class="stripe"><span>Rolling Stone · 500 Greatest Albums (2020)</span><b>LTMLEO.GITHUB.IO/DISK-DISCOVERY</b></div>`;
+      <div class="stripe"><span>Rolling Stone 500 (2020) · Brasil 500 (Discoteca Básica, 2022)</span><b>LTMLEO.GITHUB.IO/DISK-DISCOVERY</b></div>`;
   };
 </script>
 </body>

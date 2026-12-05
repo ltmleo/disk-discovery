@@ -1,5 +1,8 @@
 export type RarityId = 'common' | 'uncommon' | 'rare' | 'epic' | 'legendary';
 
+/** Which ranking an album belongs to: Rolling Stone 500 (2020) or the Brazilian 500 (Discoteca Básica, 2022). */
+export type ListId = 'rs' | 'br';
+
 export interface Track {
   title: string;
   /** Short story / trivia about the track. Optional: not every track needs one. */
@@ -9,11 +12,14 @@ export interface Track {
 export interface Album {
   /** Stable slug, used as storage key and in URLs. Never change once published. */
   id: string;
-  /** Position on Rolling Stone's 500 Greatest Albums of All Time (2020). */
+  /** Ranking the album comes from; absent = 'rs' (the original Rolling Stone dataset). */
+  list?: ListId;
+  /** Position on its list (1–500): Rolling Stone 2020, or Discoteca Básica 2022 for list 'br'. */
   rank: number;
   title: string;
   artist: string;
   year: number;
+  /** Record label. Empty for the Brazilian list (the source table has no label column). */
   label: string;
   /** From the store when imported; absent if the album was not found there. */
   genre?: string;

@@ -41,7 +41,7 @@ interface AlbumLike {
 const NOISE = /\b(live|remix|demo|edit|karaoke|instrumental|acoustic|tribute|cover)\b/;
 /** Collection names that are not the original album, even when the title matches. */
 const NOT_ORIGINAL =
-  /\b(live|remix(es)?|demos?|karaoke|instrumentals?|acoustic|tribute|covers?|alternate|outtakes?|sessions|rarities|cast recording|original score|in the style of)\b/;
+  /\b(live|ao vivo|remix(es)?|demos?|karaoke|instrumentals?|acoustic|tribute|covers?|alternate|outtakes?|sessions|rarities|cast recording|original score|in the style of|tributo|homenagem)\b/;
 
 /** Artist names on stores vary ("Prince and the Revolution" vs "Prince"); accept either containing the other. */
 function sameArtist(candidate: string | undefined, artist: string): boolean {

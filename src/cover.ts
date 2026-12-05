@@ -63,9 +63,9 @@ const itunesQueue = new Scheduler(2, 350);
 const mbQueue = new Scheduler(1, 1100);
 const lookups = new Map<string, Promise<void>>();
 
-async function itunesSearch(entity: 'album' | 'song', term: string): Promise<ItunesItem[]> {
+async function itunesSearch(entity: 'album' | 'song', term: string, country = 'US'): Promise<ItunesItem[]> {
   const data = await jsonp<{ results?: ItunesItem[] }>(
-    `https://itunes.apple.com/search?term=${encodeURIComponent(term)}&media=music&entity=${entity}&limit=15`,
+    `https://itunes.apple.com/search?term=${encodeURIComponent(term)}&media=music&entity=${entity}&limit=15&country=${country}`,
   );
   return data.results ?? [];
 }
@@ -73,8 +73,8 @@ async function itunesSearch(entity: 'album' | 'song', term: string): Promise<Itu
 /** Album search first; song results also carry the album cover and catch titles the album search misses. */
 async function lookupItunes(album: Album): Promise<string | null> {
   return (
-    pickArtwork(await itunesSearch('album', `${album.artist} ${album.title}`), album) ??
-    (album.previewTrack ? pickArtwork(await itunesSearch('song', `${album.artist} ${album.previewTrack}`), album) : null)
+    pickArtwork(await itunesSearch('album', `${album.artist} ${album.title}`, album.list === 'br' ? 'BR' : 'US'), album) ??
+    (album.previewTrack ? pickArtwork(await itunesSearch('song', `${album.artist} ${album.previewTrack}`, album.list === 'br' ? 'BR' : 'US'), album) : null)
   );
 }
 

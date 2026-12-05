@@ -1,3 +1,4 @@
+import type { ListId } from './types';
 /**
  * Path-based routing (History API) under Vite's BASE_URL, e.g. /disk-discovery/galeria.
  *
@@ -10,10 +11,11 @@
  */
 export const BASE = import.meta.env.BASE_URL; // '/disk-discovery/'
 export const SPY_PARAM = 'espiar';
+export const LIST_PARAM = 'lista';
 
 export type Route =
   | { name: 'pack' }
-  | { name: 'gallery'; spy: boolean }
+  | { name: 'gallery'; spy: boolean; list: ListId | null }
   | { name: 'album'; id: string; spy: boolean }
   | { name: 'roadmap' }
   | { name: 'app' };
@@ -22,7 +24,10 @@ export const href = {
   pack: () => BASE,
   roadmap: () => `${BASE}em-breve/`,
   app: () => `${BASE}app/`,
-  gallery: (spy = false) => `${BASE}galeria/${spy ? `?${SPY_PARAM}` : ''}`,
+  gallery: (spy = false, list?: ListId) => {
+    const q = [list === 'br' ? `${LIST_PARAM}=br` : '', spy ? SPY_PARAM : ''].filter(Boolean).join('&');
+    return `${BASE}galeria/${q ? `?${q}` : ''}`;
+  },
   // Trailing slash: these paths are real static pages (scripts/static-pages.ts); without it
   // GitHub Pages answers a 301 first.
   album: (id: string, spy = false) => `${BASE}disco/${encodeURIComponent(id)}/${spy ? `?${SPY_PARAM}` : ''}`,
@@ -31,8 +36,10 @@ export const href = {
 export function parse(pathname: string, search = ''): Route {
   const rest = pathname.startsWith(BASE) ? pathname.slice(BASE.length) : pathname.replace(/^\//, '');
   const [section, param] = rest.split('/').filter(Boolean);
-  const spy = new URLSearchParams(search).has(SPY_PARAM);
-  if (section === 'galeria') return { name: 'gallery', spy };
+  const params = new URLSearchParams(search);
+  const spy = params.has(SPY_PARAM);
+  const list = params.get(LIST_PARAM);
+  if (section === 'galeria') return { name: 'gallery', spy, list: list === 'br' ? 'br' : list === 'rs' ? 'rs' : null };
   if (section === 'em-breve') return { name: 'roadmap' };
   if (section === 'app') return { name: 'app' };
   if (section === 'disco' && param) return { name: 'album', id: decodeURIComponent(param), spy };

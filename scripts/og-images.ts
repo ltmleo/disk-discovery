@@ -10,7 +10,7 @@
 import { mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { chromium, type Page } from 'playwright';
-import { ALBUMS } from '../src/data/albums';
+import { ALL_ALBUMS } from '../src/data/albums';
 import { rarityForRank } from '../src/rarity';
 import { artworkAt } from '../src/net/match';
 import { loadMedia } from './lib/media-store';
@@ -62,7 +62,7 @@ await first.evaluate(() => (window as unknown as { renderSite: () => void }).ren
 await first.screenshot({ path: `${OUT}site.jpg`, type: 'jpeg', quality: 85 });
 console.log('og: site.jpg');
 
-const queue = ALBUMS.filter((a) => !ONLY || ONLY.has(a.id));
+const queue = ALL_ALBUMS.filter((a) => !ONLY || ONLY.has(a.id));
 let done = 0;
 await Promise.all(
   Array.from({ length: CONCURRENCY }, async (_, w) => {

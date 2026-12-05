@@ -10,7 +10,10 @@
  *   npm run media -- --force           # re-resolve everything
  *   npm run media -- --check-previews  # HEAD every preview URL, re-resolve the dead ones
  */
-import { ALBUMS } from '../src/data/albums';
+import { ALBUMS as RS_ALBUMS, ALBUMS_BR, ALL_ALBUMS } from '../src/data/albums';
+
+// Each list resolves in its own store: US for Rolling Stone, BR (ITUNES_COUNTRY=BR) for the Brazilian list.
+const ALBUMS = process.env.ITUNES_COUNTRY === 'BR' ? ALBUMS_BR : RS_ALBUMS;
 import type { MediaEntry } from '../src/data/media';
 import { artworkTemplate, pickArtwork, pickCollection, pickPreview, type ItunesItem } from '../src/net/match';
 import { discography, itunes, tracklist } from './lib/itunes';
@@ -148,7 +151,8 @@ async function main() {
   }
 
   // Drop albums that no longer exist in the dataset.
-  for (const id of Object.keys(media)) if (!ALBUMS.some((a) => a.id === id)) delete media[id];
+  // Prune only ids that are on neither list (the other list's media must survive this run).
+  for (const id of Object.keys(media)) if (!ALL_ALBUMS.some((a) => a.id === id)) delete media[id];
 
   saveMedia(media);
   console.log(`media: ${changed} album(s) updated, ${ALBUMS.length} total`);

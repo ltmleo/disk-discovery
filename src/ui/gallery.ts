@@ -1,6 +1,8 @@
 import type { Collection } from '../collection';
 import type { Album, RarityId } from '../types';
-import { ALBUMS, ALBUM_BY_ID } from '../data/albums';
+import { ALBUM_BY_ID, albumsOf } from '../data/albums';
+import { LISTS, LIST_IDS, loadList, saveList } from '../lists';
+import type { ListId } from '../types';
 import { RARITIES, rarityForRank } from '../rarity';
 import { renderCard, cardBack, stars } from './card';
 import { h, ransom } from './dom';
@@ -21,14 +23,15 @@ type Sort = 'rank' | 'score';
  * It is read-only: it never touches the collection, and the state lives in the URL
  * (`/galeria?espiar`) so back/forward and the detail page keep it.
  */
-export function renderGallery(collection: Collection, ratings: Ratings, initialSpy = false): HTMLElement {
+export function renderGallery(collection: Collection, ratings: Ratings, initialSpy = false, initialList: ListId | null = null): HTMLElement {
+  let list: ListId = initialList ?? loadList();
   let filter: Filter = 'all';
   let sort: Sort = 'rank';
   let spy = initialSpy;
   let query = '';
   const grid = h('ul', { class: 'gallery', role: 'list' });
   const chips = h('div', { class: 'chips', role: 'toolbar', 'aria-label': 'Filtrar por raridade' });
-  const byRank = [...ALBUMS].sort((a, b) => a.rank - b.rank);
+  let byRank = [...albumsOf(list)].sort((a, b) => a.rank - b.rank);
   // Rated albums first (best score first, ties by rank), then everything else by rank.
   const ordered = (): Album[] =>
     sort === 'rank'
@@ -150,7 +153,7 @@ export function renderGallery(collection: Collection, ratings: Ratings, initialS
   function setSpy(next: boolean) {
     spy = next;
     // replaceState keeps the URL shareable without re-rendering the whole view.
-    history.replaceState(null, '', href.gallery(spy));
+    history.replaceState(null, '', href.gallery(spy, list));
     track('toggle_spy', { enabled: yesNo(spy) });
     rebuild();
   }
@@ -249,15 +252,51 @@ export function renderGallery(collection: Collection, ratings: Ratings, initialS
   };
   document.addEventListener('keydown', onSlash);
 
-  const found = ALBUMS.filter((a) => collection.has(a.id)).length;
+  const statFound = h('b', {});
+  const paintStats = () => {
+    const all = albumsOf(list);
+    statFound.textContent = `${all.filter((a) => collection.has(a.id)).length}/${all.length}`;
+  };
+  paintStats();
+
+  // One gallery per collection (Rolling Stone 500 / Brasil 500); the choice is shared with the pack.
+  const tabs = h('div', { class: 'listswitch gallery__tabs', role: 'group', 'aria-label': 'Coleção' });
+  const paintTabs = () =>
+    tabs.replaceChildren(
+      ...LIST_IDS.map((id) =>
+        h(
+          'button',
+          {
+            class: `listswitch__btn listswitch__btn--${id}`,
+            type: 'button',
+            'aria-pressed': String(id === list),
+            onclick: () => {
+              if (id === list) return;
+              list = id;
+              saveList(list);
+              byRank = [...albumsOf(list)].sort((a, b) => a.rank - b.rank);
+              history.replaceState(null, '', href.gallery(spy, list));
+              view.dataset.list = list;
+              paintTabs();
+              paintStats();
+              rebuild();
+            },
+          },
+          LISTS[id].name,
+        ),
+      ),
+    );
+  paintTabs();
+
   const view = h(
     'section',
-    { class: 'view view--gallery' },
+    { class: 'view view--gallery', 'data-list': list },
     h('h1', { class: 'headline' }, ransom('MINHA GALERIA')),
+    tabs,
     h(
       'div',
       { class: 'gallery__stats' },
-      h('span', { class: 'clip clip--stat' }, h('b', {}, `${found}/${ALBUMS.length}`), ' descobertos'),
+      h('span', { class: 'clip clip--stat' }, statFound, ' descobertos'),
       h('span', { class: 'clip clip--stat clip--alt' }, h('b', {}, String(collection.pulls)), ' pacotes abertos'),
       ratings.count
         ? h('span', { class: 'clip clip--stat' }, h('b', {}, String(ratings.count)), ` com nota · média ${formatScore(Math.round(ratings.average! * 2) / 2)}`)

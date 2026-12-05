@@ -7,6 +7,8 @@ import { norm, pickArtistId, type ItunesItem } from '../../src/net/match';
 
 const UA = 'disk-discovery/1.0';
 let gap = Number(process.env.ITUNES_GAP ?? 1500);
+/** Store front: 'US' by default; the Brazilian list is imported from the 'BR' store (ITUNES_COUNTRY=BR). */
+const COUNTRY = process.env.ITUNES_COUNTRY;
 let last = 0;
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -18,7 +20,8 @@ export async function itunes(
   const wait = last + gap - Date.now();
   if (wait > 0) await sleep(wait);
   last = Date.now();
-  const query = endpoint === 'search' ? { media: 'music', limit: '15', ...params } : params;
+  const base = endpoint === 'search' ? { media: 'music', limit: '15', ...params } : params;
+  const query = COUNTRY ? { country: COUNTRY, ...base } : base;
   const res = await fetch(`https://itunes.apple.com/${endpoint}?${new URLSearchParams(query)}`, {
     headers: { 'User-Agent': UA },
     signal: AbortSignal.timeout(15_000),

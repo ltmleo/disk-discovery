@@ -3,7 +3,7 @@ import './styles/card.css';
 import './styles/pack.css';
 import './styles/pages.css';
 import { Collection } from './collection';
-import { ALBUMS, ALBUM_BY_ID } from './data/albums';
+import { ALL_ALBUMS, ALBUM_BY_ID } from './data/albums';
 import { href, startRouter, type Route } from './router';
 import { setPlayerProfile, track, yesNo } from './analytics';
 import { h, prefersReducedMotion, ransom } from './ui/dom';
@@ -25,8 +25,8 @@ const app = document.getElementById('app')!;
 
 const counter = h('span', { class: 'nav__count' });
 const updateCounter = () => {
-  const found = ALBUMS.filter((a) => collection.has(a.id)).length;
-  counter.textContent = `${found}/${ALBUMS.length}`;
+  const found = ALL_ALBUMS.filter((a) => collection.has(a.id)).length;
+  counter.textContent = `${found}/${ALL_ALBUMS.length}`;
 };
 
 const header = h(
@@ -129,7 +129,7 @@ function render(route: Route) {
   let view: HTMLElement;
   let active = 'pack';
   if (route.name === 'gallery') {
-    view = renderGallery(collection, ratings, route.spy);
+    view = renderGallery(collection, ratings, route.spy, route.list);
     active = 'gallery';
   } else if (route.name === 'album') {
     view = renderDetail(route.id, collection, ratings, route.spy);

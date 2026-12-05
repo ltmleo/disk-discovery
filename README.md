@@ -118,6 +118,13 @@ No navegador, a ordem é:
 
 O próximo disco é sorteado quando o pacote aparece na tela. A capa (baixada e decodificada) e a prévia começam a carregar com prioridade alta enquanto o usuário rasga o pacote. Na galeria, as capas só carregam quando entram na tela.
 
+## Duas coleções: Rolling Stone 500 e Brasil 500
+
+- **Brasil 500:** "Os 500 maiores álbuns brasileiros de todos os tempos" (Ricardo Alexandre et al., Jambô, 2022), votação de 162 especialistas do podcast *Discoteca Básica*. A tabela vem da Wikipédia (`scripts/parse-br-list.py` → `scripts/data/br2022.json`) e os dados de loja da **loja brasileira** do iTunes: `ITUNES_COUNTRY=BR npm run import -- --list br` grava em `src/data/albums-br/` com `list: "br"`. A tabela não tem gravadora (`label: ""`, a página esconde a linha). Parcerias são buscadas pelo crédito completo e, sem resultado, pelo primeiro artista. `scripts/data/store-aliases-br.json` corrige casos em que a loja erra (por posição: outro nome, ou `collectionId` da edição certa).
+- Mesma escada de raridade por posição nas duas listas; ids únicos entre as listas (um disco nas duas ganha `-br`), coleção e notas num só lugar.
+- Seletor de coleção acima do pacote e nas abas da galeria (`/galeria/?lista=br`), lembrado no aparelho (`src/lists.ts`). O pacote brasileiro tem arte própria (`compose_pack.py --variant br`) e as cartas brasileiras ganham uma fita "BRASIL".
+- **Discoteca Básica** (indicação espontânea, sem parceria): cada disco brasileiro mostra o recorte com a posição, o livro e o podcast; discos das duas listas que têm episódio no podcast ganham o link direto do episódio (`scripts/podcast-episodes.ts` → `src/data/podcast.json`, via Apple Podcasts). Evento `podcast_click`.
+
 ## App instalável, dados e backup
 
 - **PWA:** `public/manifest.webmanifest`, ícones em `public/icons/` (gerados do verso da carta por `scripts/export_icons.py` no `disk-discovery-system`) e service worker gerado no build (`scripts/sw.template.js` → `dist/sw.js`, por `scripts/static-pages.ts`). O SW guarda o app e a arte (cerca de 1,9 MB) e abre offline; as histórias de cada disco entram no cache quando abertas; capas e prévias de áudio não são guardadas (respostas opacas custam muita cota).

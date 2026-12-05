@@ -10,16 +10,21 @@
  *
  *   npm run import              # add albums missing from the dataset
  *   npm run import -- --repair  # re-resolve imported albums that have no tracks yet
+ *   ITUNES_COUNTRY=BR npm run import -- --list br   # Brazilian 500 (Discoteca Básica), from the BR store
+ *
+ * The Brazilian list (scripts/data/br2022.json, from Wikipedia via scripts/parse-br-list.py) has no
+ * label column: label stays "". Collaborations ("Milton Nascimento e Lô Borges") are searched by
+ * the first artist, but the card keeps the full credit.
  *
  * Store names sometimes differ from the list ("White Album" is "The Beatles" in the store);
  * scripts/data/store-aliases.json maps a rank to the store's { artist?, title? }.
  */
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { ALBUMS } from '../src/data/albums';
+import { ALBUMS as RS_ALBUMS, ALBUMS_BR } from '../src/data/albums';
 import type { MediaEntry } from '../src/data/media';
 import { rarityForRank } from '../src/rarity';
-import type { Album, AlbumContent, RarityId } from '../src/types';
+import type { Album, AlbumContent, ListId, RarityId } from '../src/types';
 import { artworkTemplate, norm, rankCollections, type ItunesItem } from '../src/net/match';
 import { discography, itunes, topSongs, tracklist } from './lib/itunes';
 import { loadMedia, saveMedia } from './lib/media-store';
@@ -28,26 +33,43 @@ interface Row {
   rank: number;
   artist: string;
   title: string;
-  label: string;
+  label?: string;
   year: number;
 }
 
 const here = (p: string) => fileURLToPath(new URL(p, import.meta.url));
-const LIST: Row[] = JSON.parse(readFileSync(here('./data/rs2020.json'), 'utf8'));
+const LIST_ID: ListId = process.argv.includes('--list') && process.argv[process.argv.indexOf('--list') + 1] === 'br' ? 'br' : 'rs';
+const BR = LIST_ID === 'br';
+const ALBUMS = BR ? ALBUMS_BR : RS_ALBUMS;
+const LIST: Row[] = JSON.parse(readFileSync(here(BR ? './data/br2022.json' : './data/rs2020.json'), 'utf8'));
+const DIR = BR ? '../src/data/albums-br/' : '../src/data/albums/';
 const TIER_FILE: Record<RarityId, string> = {
-  legendary: here('../src/data/albums/legendary.ts'),
-  epic: here('../src/data/albums/epic.ts'),
-  rare: here('../src/data/albums/rare.ts'),
-  uncommon: here('../src/data/albums/uncommon.ts'),
-  common: here('../src/data/albums/common.ts'),
+  legendary: here(`${DIR}legendary.ts`),
+  epic: here(`${DIR}epic.ts`),
+  rare: here(`${DIR}rare.ts`),
+  uncommon: here(`${DIR}uncommon.ts`),
+  common: here(`${DIR}common.ts`),
 };
 const CONTENT_DIR = here('../src/data/content/');
 const MEDIA_VERSION = 3;
 const REPAIR = process.argv.includes('--repair');
 const NORMALIZE = process.argv.includes('--normalize');
-const ALIASES: Record<string, { artist?: string; title?: string }> = JSON.parse(
-  readFileSync(here('./data/store-aliases.json'), 'utf8'),
+/** rank → store hints: other artist/title spelling, or the exact store edition (collectionId) when the store mislabels it. */
+const ALIASES: Record<string, { artist?: string; title?: string; collectionId?: number }> = JSON.parse(
+  readFileSync(here(BR ? './data/store-aliases-br.json' : './data/store-aliases.json'), 'utf8'),
 );
+
+/**
+ * Artist to search in the store: collaborations use the first name ("Milton Nascimento e Lô Borges"
+ * → "Milton Nascimento"); a parenthetical line-up is dropped ("Doces Bárbaros (Maria Bethânia, …)").
+ * Very short first names ("Sá, Rodrix e Guarabyra") keep the whole credit: "Sá" would match anyone.
+ */
+export function storeArtist(credit: string): string {
+  const base = credit.replace(/\s*\(.*\)\s*$/, '').trim();
+  // Split only on "," and the Portuguese " e ": "&" is usually part of a name ("Secos & Molhados").
+  const first = base.split(/,\s*|\s+e\s+/)[0]!.trim();
+  return first.length >= 4 ? first : base;
+}
 
 /** Store genres → the labels used on the cards. Unknown genres pass through unchanged. */
 const GENRES: Record<string, string> = {
@@ -84,7 +106,7 @@ const slug = (s: string) =>
  * track. Strip those; keep meaningful markers like "(Live)", "feat." or "(Taylor's Version)".
  */
 const REISSUE =
-  /remaster|\bmono\b|\bstereo\b|deluxe|bonus|expanded|anniversary|digital master|single version|\b\d{4} mix\b|from the vault|\blive (at|in|from)\b/i;
+  /remaster|\bmono\b|\bstereo\b|deluxe|bonus|expanded|anniversary|digital master|single version|\b\d{4} mix\b|from the vault|\blive (at|in|from)\b|remasterizad|versão remasterizada/i;
 export function cleanTitle(name: string): string {
   return name
     .replace(/\s*[([][^)\]]*[)\]]/g, (m) => (REISSUE.test(m) ? '' : m))
@@ -98,7 +120,7 @@ const EXTRA =
   /\b(demo|bonus|alternate|outtake|rehearsal|instrumental|session|take \d|early version|rough mix|remix)\b|\(live\b|\blive (at|in|from)\b|- live\b/i;
 
 function tsEntry(a: Album): string {
-  const keys = ['id', 'rank', 'title', 'artist', 'year', 'label', 'genre', 'tagline', 'previewTrack'] as const;
+  const keys = ['id', 'list', 'rank', 'title', 'artist', 'year', 'label', 'genre', 'tagline', 'previewTrack'] as const;
   return `  {\n${keys
     .filter((k) => a[k] !== undefined)
     .map((k) => `    ${k}: ${JSON.stringify(a[k])},`)
@@ -115,7 +137,14 @@ function appendToTier(a: Album): void {
 async function resolve(row: Row) {
   const alias = ALIASES[String(row.rank)] ?? {};
   const like = { title: alias.title ?? row.title, artist: alias.artist ?? row.artist, year: row.year };
-  let candidates = rankCollections(await discography(like.artist), like);
+  let candidates = alias.collectionId
+    ? (await itunes({ id: String(alias.collectionId), entity: 'album' }, 'lookup')).filter((r) => r.wrapperType === 'collection')
+    : rankCollections(await discography(like.artist), like);
+  // Brazilian credits: the full credit first ("Secos & Molhados"), then the first artist of a collaboration.
+  if (!candidates.length && BR && !alias.artist && storeArtist(row.artist) !== row.artist) {
+    like.artist = storeArtist(row.artist);
+    candidates = rankCollections(await discography(like.artist), like);
+  }
   // Fallback for artists whose store page is split (e.g. "X and the Y" vs "X").
   if (!candidates.length) candidates = rankCollections(await itunes({ entity: 'album', term: `${like.artist} ${like.title}` }), like);
 
@@ -233,18 +262,36 @@ function normalize(media: Record<string, MediaEntry>) {
 
 async function main() {
   const have = new Set(ALBUMS.map((a) => a.rank));
-  const ids = new Set(ALBUMS.map((a) => a.id));
+  // Ids must be unique across BOTH lists (one collection store): an album on both lists gets "-br".
+  const ids = new Set([...RS_ALBUMS, ...ALBUMS_BR].map((a) => a.id));
   const media: Record<string, MediaEntry> = loadMedia();
   if (NORMALIZE) return normalize(media);
   if (REPAIR) return repair(media);
-  const todo = LIST.filter((r) => !have.has(r.rank));
+  if (process.argv.includes('--redo')) {
+    const ranks = new Set(process.argv[process.argv.indexOf('--redo') + 1]!.split(',').map(Number));
+    for (const a of ALBUMS.filter((x) => ranks.has(x.rank))) {
+      const file = TIER_FILE[rarityForRank(a.rank).id];
+      const src = readFileSync(file, 'utf8');
+      const start = src.indexOf(`  {\n    id: ${JSON.stringify(a.id)},`);
+      const end = src.indexOf('  },\n', start) + 5;
+      if (start >= 0) writeFileSync(file, src.slice(0, start) + src.slice(end));
+      rmSync(`${CONTENT_DIR}${a.id}.json`, { force: true });
+      delete media[a.id];
+      have.delete(a.rank);
+      ids.delete(a.id);
+      console.log(`redo: #${a.rank} ${a.title} removed`);
+    }
+    saveMedia(media);
+  }
+  const limit = process.argv.includes('--limit') ? Number(process.argv[process.argv.indexOf('--limit') + 1]) : Infinity;
+  const todo = LIST.filter((r) => !have.has(r.rank)).slice(0, limit);
   console.log(`import: ${todo.length} album(s) to add`);
 
   let done = 0;
   let unmatched = 0;
   for (const row of todo) {
-    let id = `${slug(row.artist)}-${slug(row.title)}`;
-    if (ids.has(id)) id = `${id}-${row.rank}`;
+    let id = `${slug(BR ? storeArtist(row.artist) : row.artist)}-${slug(row.title)}`;
+    if (ids.has(id)) id = BR && !ids.has(`${id}-br`) ? `${id}-br` : `${id}-${row.rank}`;
     ids.add(id);
 
     let info: Awaited<ReturnType<typeof resolve>> = null;
@@ -257,11 +304,12 @@ async function main() {
 
     const album: Album = {
       id,
+      ...(BR ? { list: 'br' as const } : {}),
       rank: row.rank,
       title: row.title,
       artist: row.artist,
       year: row.year,
-      label: row.label,
+      label: row.label ?? '',
       ...(info?.genre ? { genre: info.genre } : {}),
       ...(info?.previewTrack ? { previewTrack: info.previewTrack } : {}),
     };

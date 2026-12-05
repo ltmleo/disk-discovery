@@ -1127,3 +1127,98 @@ html.is-inspecting .np {
   font-family: var(--f-type);
   background: var(--yellow);
 }
+
+/* ---------- Collection switch (pack + gallery): Rolling Stone 500 / Brasil 500 ---------- */
+.listswitch {
+  display: inline-flex;
+  margin: 6px auto 14px;
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  background: var(--paper-2);
+  transform: rotate(-0.6deg);
+}
+
+.listswitch__btn {
+  padding: 9px 16px;
+  border: 0;
+  background: none;
+  font: 0.95rem/1 var(--f-heavy);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+}
+
+.listswitch__btn + .listswitch__btn {
+  border-left: 2px solid var(--ink);
+}
+
+.listswitch__btn[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--paper-2);
+}
+
+.listswitch__btn--br[aria-pressed='true'] {
+  background: #1f8f4e;
+  color: #f5d23a;
+}
+
+.listswitch__btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.gallery__tabs {
+  display: flex;
+  width: max-content;
+  max-width: 100%;
+  margin: 0 0 18px;
+}
+
+/* ---------- Discoteca Básica recommendation (ui/podcast.ts) ---------- */
+.promo {
+  position: relative;
+  display: block;
+  margin: 18px 0 26px;
+  padding: 18px 18px 12px;
+  background: #fff8c9;
+  clip-path: none;
+  font-family: var(--f-body);
+  transform: rotate(0.5deg);
+}
+
+.promo--br {
+  background:
+    linear-gradient(90deg, #1f8f4e 0 10px, transparent 10px),
+    #fff8c9;
+  padding-left: 26px;
+}
+
+.promo__tape {
+  position: absolute;
+  top: -12px;
+  right: 22px;
+  width: 92px;
+  height: 24px;
+  background: var(--tape);
+  transform: rotate(6deg);
+}
+
+.promo p {
+  margin: 0 0 10px;
+}
+
+.promo__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 12px 0 8px;
+}
+
+.promo__btn {
+  font-size: 0.85rem;
+}
+
+.promo__fine {
+  font: 0.75rem var(--f-type);
+  color: var(--ink-soft);
+}

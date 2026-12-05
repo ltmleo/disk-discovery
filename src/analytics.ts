@@ -9,7 +9,7 @@
  * - Event parameters only show up in reports after a matching custom dimension exists in GA
  *   (rarity, new_card, source, enabled; user-scoped collection_tier).
  */
-import type { RarityId } from './types';
+import type { ListId, RarityId } from './types';
 import { RARITIES } from './rarity';
 
 type YesNo = 'yes' | 'no';
@@ -17,7 +17,11 @@ type YesNo = 'yes' | 'no';
 export interface Events {
   /** Pack torn open (the pull is already decided). */
   /** `pool`: draw range picked under the pack ("all" = the normal full-list game). */
-  open_pack: { rarity: RarityId; new_card: YesNo; pool: string };
+  open_pack: { rarity: RarityId; new_card: YesNo; pool: string; list: ListId };
+  /** Outbound link to the Discoteca Básica podcast / list page (spontaneous recommendation). */
+  podcast_click: { kind: 'episode' | 'site' | 'list' | 'show'; content_id: string };
+  /** Collection picked above the pack (Rolling Stone 500 / Brasil 500). */
+  select_list: { list: ListId };
   /** Draw range changed in the picker under the pack. */
   select_pool: { pool: string };
   /** Face-down card flipped. */

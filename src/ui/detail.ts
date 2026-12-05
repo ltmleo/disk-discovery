@@ -1,5 +1,5 @@
 import type { Collection } from '../collection';
-import { ALBUM_BY_ID } from '../data/albums';
+import { ALBUM_BY_ID, listOf } from '../data/albums';
 import { rarityForRank } from '../rarity';
 import { spotifyUrl } from '../cover';
 import { renderCard, stars } from './card';
@@ -13,6 +13,8 @@ import { track } from '../analytics';
 import { shareButton, SITE_URL } from './share';
 import type { Ratings } from '../ratings';
 import { ratingPanel, ratingShareLine } from './rating';
+import { podcastBox } from './podcast';
+import { LISTS } from '../lists';
 
 const dateFmt = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'long' });
 
@@ -37,7 +39,7 @@ export function renderDetail(id: string, collection: Collection, ratings: Rating
   return h(
     'section',
     { class: `view view--detail detail--${rarity.id}${entry ? '' : ' is-spied'}` },
-    h('a', { class: 'back-link', href: href.gallery(spy) }, '← Galeria'),
+    h('a', { class: 'back-link', href: href.gallery(spy, listOf(album)) }, '← Galeria'),
     entry
       ? null
       : h('p', { class: 'clip clip--note detail__spy' }, '👀 Espiando: você ainda não tirou este disco. Abra pacotes para tê-lo na coleção.'),
@@ -58,7 +60,8 @@ export function renderDetail(id: string, collection: Collection, ratings: Rating
           title: `${album.title} · ${album.artist}`,
           // Read at click time, so a rating given on this page goes along.
           get text() {
-            return `Olha esse disco no Disk Discovery: ${album.title}, de ${album.artist} (${stars(rarity.stars)} ${rarity.label}, #${album.rank} dos 500).${entry ? ratingShareLine(ratings, album.id) : ''}`;
+            const of = listOf(album) === 'br' ? 'dos 500 maiores álbuns brasileiros' : 'dos 500 da Rolling Stone';
+            return `Olha esse disco no Disk Discovery: ${album.title}, de ${album.artist} (${stars(rarity.stars)} ${rarity.label}, #${album.rank} ${of}).${entry ? ratingShareLine(ratings, album.id) : ''}`;
           },
           url: `${SITE_URL}disco/${album.id}/?espiar`,
           contentType: 'album',
@@ -70,9 +73,9 @@ export function renderDetail(id: string, collection: Collection, ratings: Rating
           h('dt', {}, 'Raridade'),
           h('dd', {}, `${stars(rarity.stars)} ${rarity.label}`),
           h('dt', {}, 'Posição'),
-          h('dd', {}, `#${album.rank} de 500`),
-          h('dt', {}, 'Gravadora'),
-          h('dd', {}, album.label),
+          h('dd', {}, `#${album.rank} de 500 · ${LISTS[listOf(album)].name}`),
+          album.label ? h('dt', {}, 'Gravadora') : null,
+          album.label ? h('dd', {}, album.label) : null,
           entry ? h('dt', {}, 'Descoberto em') : null,
           entry ? h('dd', {}, dateFmt.format(new Date(entry.firstAt))) : null,
           h('dt', {}, 'Cópias'),
@@ -86,8 +89,9 @@ export function renderDetail(id: string, collection: Collection, ratings: Rating
         h('h1', { class: 'detail__title' }, album.title),
         album.tagline ? h('p', { class: 'detail__dek' }, album.tagline) : null,
         entry ? ratingPanel(album, ratings, card) : null,
+        podcastBox(album),
         storyBody(album),
-        h('p', { class: 'source' }, 'Ranking: Rolling Stone, “The 500 Greatest Albums of All Time” (2020). Capas: iTunes / Cover Art Archive.'),
+        h('p', { class: 'source' }, LISTS[listOf(album)].source),
       ),
     ),
   );

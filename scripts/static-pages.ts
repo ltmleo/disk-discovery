@@ -11,7 +11,7 @@
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { ALBUMS } from '../src/data/albums';
+import { ALBUMS, ALL_ALBUMS } from '../src/data/albums';
 import { rarityForRank } from '../src/rarity';
 
 const SITE = 'https://ltmleo.github.io/disk-discovery/';
@@ -59,7 +59,7 @@ function write(m: Meta) {
 write({
   path: 'galeria/',
   title: 'Galeria · Disk Discovery',
-  description: 'Todos os 500 maiores discos da Rolling Stone em cartas: quais você já descobriu?',
+  description: 'Os 500 maiores discos da Rolling Stone e os 500 maiores álbuns brasileiros em cartas: quais você já descobriu?',
   image: 'og/site.jpg',
   imageAlt: 'Pacote do Disk Discovery com um disco de vinil',
 });
@@ -80,19 +80,20 @@ write({
   imageAlt: 'Pacote do Disk Discovery com um disco de vinil',
 });
 
-for (const a of ALBUMS) {
+for (const a of ALL_ALBUMS) {
   const r = rarityForRank(a.rank);
   const hook = a.tagline ? ` ${a.tagline}` : '';
+  const list = a.list === 'br' ? 'dos 500 maiores álbuns brasileiros (Discoteca Básica)' : 'dos 500 maiores discos da Rolling Stone';
   write({
     path: `disco/${a.id}/`,
     title: `${a.title} · ${a.artist} — Disk Discovery`,
-    description: `${'★'.repeat(r.stars)} ${r.label} · #${a.rank} dos 500 maiores discos da Rolling Stone (${a.year}).${hook}`,
+    description: `${'★'.repeat(r.stars)} ${r.label} · #${a.rank} ${list} (${a.year}).${hook}`,
     image: `og/${a.id}.jpg`,
     imageAlt: `Carta ${r.label} de ${a.title}, de ${a.artist}, com a capa do disco`,
   });
 }
 // Sitemap for search engines (listed in the home's robots.txt, per the ltm-novo-site skill).
-const urls = ['', 'galeria/', 'app/', 'em-breve/', ...ALBUMS.map((a) => `disco/${a.id}/`)];
+const urls = ['', 'galeria/', 'app/', 'em-breve/', ...ALL_ALBUMS.map((a) => `disco/${a.id}/`)];
 writeFileSync(
   `${DIST}sitemap.xml`,
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
@@ -103,7 +104,7 @@ writeFileSync(
  * Service worker (scripts/sw.template.js): precache the app shell and card art, i.e. everything in
  * dist/assets except the 500 per-album story chunks (cached on first visit instead).
  */
-const ids = new Set(ALBUMS.map((a) => a.id)); // slugs: [a-z0-9-]
+const ids = new Set(ALL_ALBUMS.map((a) => a.id)); // slugs: [a-z0-9-]
 const isStoryChunk = (f: string) => /\.js$/.test(f) && ids.has(f.replace(/-[\w-]{8}\.js$/, ''));
 const assets = readdirSync(`${DIST}assets`).filter((f) => !isStoryChunk(f));
 const precache = [...assets.map((f) => `/disk-discovery/assets/${f}`), '/disk-discovery/manifest.webmanifest', '/disk-discovery/icons/icon-192.png'];
@@ -116,4 +117,4 @@ writeFileSync(
 );
 console.log(`service worker ${version}: ${precache.length} files precached`);
 
-console.log(`static pages: galeria, app, em-breve + ${ALBUMS.length} albums, sitemap with ${urls.length} urls`);
+console.log(`static pages: galeria, app, em-breve + ${ALL_ALBUMS.length} albums (${ALBUMS.length} RS), sitemap with ${urls.length} urls`);

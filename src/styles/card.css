@@ -485,3 +485,21 @@
 .card--sm .card__score {
   font-size: 0.95em;
 }
+
+/* Brasil 500 cards: a green-yellow tape across the top-right corner tells the two #1s apart. */
+.card__list {
+  position: absolute;
+  right: -2.2em;
+  top: 1.15em;
+  z-index: 6;
+  width: 8em;
+  padding: 0.22em 0 0.16em;
+  background: linear-gradient(#1f8f4e, #1f8f4e) 0 0 / 100% 100%;
+  color: #f5d23a;
+  font: 0.62em/1 var(--f-display);
+  letter-spacing: 0.14em;
+  text-align: center;
+  transform: rotate(38deg);
+  box-shadow: 0 0.1em 0 #f5d23a, 0 -0.1em 0 #f5d23a, 0.06em 0.18em 0.2em rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+}

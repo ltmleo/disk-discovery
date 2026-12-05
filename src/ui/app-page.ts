@@ -1,6 +1,6 @@
 import type { Collection } from '../collection';
 import type { Ratings } from '../ratings';
-import { ALBUMS } from '../data/albums';
+import { ALL_ALBUMS } from '../data/albums';
 import { decodeBackup, encodeBackup, type Snapshot } from '../backup';
 import { installState, onInstallChange, persistence, promptInstall, requestPersistence, type Persistence } from '../pwa';
 import { track, yesNo } from '../analytics';
@@ -8,7 +8,7 @@ import { href } from '../router';
 import { SITE_URL } from './share';
 import { h, ransom } from './dom';
 
-const known = new Set(ALBUMS.map((a) => a.id));
+const known = new Set(ALL_ALBUMS.map((a) => a.id));
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
 /**

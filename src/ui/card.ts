@@ -115,6 +115,7 @@ export function renderCard(album: Album, opts: CardOptions = {}): HTMLElement {
       ),
     ),
     h('span', { class: 'card__rank' }, `#${album.rank}`),
+    album.list === 'br' ? h('span', { class: 'card__list', 'aria-hidden': 'true' }, 'BRASIL') : null,
     foil ? h('div', { class: 'card__foil', 'aria-hidden': 'true', style: `--foil-mask:url("${foil}")` }) : null,
     h('div', { class: 'card__holo', 'aria-hidden': 'true' }),
     h('div', { class: 'card__glare', 'aria-hidden': 'true' }),
@@ -123,9 +124,9 @@ export function renderCard(album: Album, opts: CardOptions = {}): HTMLElement {
   const card = h(
     'article',
     {
-      class: `card card--${rarity.id} card--${opts.size ?? 'md'}${opts.faceDown ? ' is-facedown' : ''}`,
+      class: `card card--${rarity.id} card--${opts.size ?? 'md'}${album.list === 'br' ? ' card--br' : ''}${opts.faceDown ? ' is-facedown' : ''}`,
       'data-rarity': rarity.id,
-      'aria-label': `${album.title}, ${album.artist}. Carta ${rarity.label}, posição ${album.rank}.`,
+      'aria-label': `${album.title}, ${album.artist}. Carta ${rarity.label}, posição ${album.rank}${album.list === 'br' ? ' na lista brasileira' : ''}.`,
     },
     // Two transform layers: __tilt (spring-driven, no transition) and __inner (flip, transitioned).
     h('div', { class: 'card__tilt' }, h('div', { class: 'card__inner' }, front, cardBack())),

@@ -1,10 +1,12 @@
 import type { Album } from '../types';
 import type { Collection } from '../collection';
-import { ALBUMS } from '../data/albums';
+import { albumsOf } from '../data/albums';
+import { LISTS, LIST_IDS, loadList, saveList } from '../lists';
+import type { ListId } from '../types';
 import { drawAlbum } from '../draw';
 import { rarityForRank } from '../rarity';
 import { renderCard, attachMotion, motionOf, stars } from './card';
-import { FOIL_PACK, PACK_BODY, PACK_STRIP, SCRAP_COLORS, warmArt } from './art';
+import { PACK_ART, SCRAP_COLORS, warmArt } from './art';
 import { enableGyro, recalibrateGyro } from './motion';
 import { h, prefersReducedMotion, ransom, wait } from './dom';
 import * as sfx from '../audio/sfx';
@@ -64,7 +66,36 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
   const status = h('p', { class: 'stage__status', 'aria-live': 'polite' });
   const actions = h('div', { class: 'stage__actions' });
   let pool: PoolId = loadPool();
+  let list: ListId = loadList();
   const picker = h('details', { class: 'pool' });
+  const intro = h('p', { class: 'clip clip--note' }, LISTS[list].intro);
+  // Two collections, two packs: Rolling Stone 500 and Brasil 500 (Discoteca Básica).
+  const switcher = h('div', { class: 'listswitch', role: 'group', 'aria-label': 'Qual coleção abrir' });
+  const paintSwitch = () => {
+    switcher.replaceChildren(
+      ...LIST_IDS.map((id) =>
+        h(
+          'button',
+          {
+            class: `listswitch__btn listswitch__btn--${id}`,
+            type: 'button',
+            'aria-pressed': String(id === list),
+            disabled: phase === 'tearing' || phase === 'facedown',
+            onclick: () => {
+              if (id === list || phase === 'tearing' || phase === 'facedown') return;
+              list = id;
+              saveList(list);
+              track('select_list', { list });
+              intro.textContent = LISTS[list].intro;
+              view.dataset.list = list;
+              mountPack();
+            },
+          },
+          LISTS[id].name,
+        ),
+      ),
+    );
+  };
   const view = h(
     'section',
     { class: 'view view--pack' },
@@ -72,11 +103,8 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
       'div',
       { class: 'pack-intro' },
       h('h1', { class: 'headline' }, ransom('ABRA UM DISCO')),
-      h(
-        'p',
-        { class: 'clip clip--note' },
-        'Cada pacote traz 1 disco da lista dos 500 maiores álbuns da Rolling Stone (2020). Quanto mais alto no ranking, mais raro.',
-      ),
+      switcher,
+      intro,
     ),
     stage,
     status,
@@ -90,7 +118,7 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
   let next: { album: Album; art: Promise<string | null> } | null = null;
 
   const prepareNext = () => {
-    const album = drawAlbum(poolAlbums(ALBUMS, pool));
+    const album = drawAlbum(poolAlbums(albumsOf(list), pool));
     next = { album, art: preloadArt(album, 600, 'high') };
     if (album.previewTrack) prefetchPreview(album, album.previewTrack);
   };
@@ -98,7 +126,9 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
   const setPhase = (p: Phase) => {
     phase = p;
     stage.dataset.phase = p;
+    paintSwitch();
   };
+  view.dataset.list = list;
 
   function mountPack() {
     setPhase('sealed');
@@ -110,6 +140,7 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
     if (old) motionOf(old)?.destroy();
     stage.replaceChildren(
       buildPack({
+        list,
         pool: pool === 'all' ? null : poolById(pool).label,
         onGrip: () => {
           sfx.unlock();
@@ -146,11 +177,11 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
     prefetchContent(album.id);
     const rarity = rarityForRank(album.rank);
     const uniqueBefore = collection.uniqueCount;
-    const sameRarityBefore = ALBUMS.filter((a) => collection.has(a.id) && rarityForRank(a.rank).id === rarity.id).length;
+    const sameRarityBefore = albumsOf(list).filter((a) => collection.has(a.id) && rarityForRank(a.rank).id === rarity.id).length;
     const { isNew, entry } = collection.add(album.id);
     onChange();
 
-    track('open_pack', { rarity: rarity.id, new_card: yesNo(isNew), pool });
+    track('open_pack', { rarity: rarity.id, new_card: yesNo(isNew), pool, list });
     for (const id of achievementsFor({ isNew, rarity: rarity.id, uniqueBefore, uniqueAfter: collection.uniqueCount, sameRarityBefore })) {
       track('unlock_achievement', { achievement_id: id });
     }
@@ -267,7 +298,7 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
       h('a', { class: 'btn btn--primary', href: href.album(album.id), 'data-source': 'reveal' }, 'Ler a história'),
       shareButton({
         title: `${album.title} · ${album.artist}`,
-        text: `Tirei ${stars(rarity.stars)} ${rarity.label} no Disk Discovery: ${album.title}, de ${album.artist} (#${album.rank} dos 500)!`,
+        text: `Tirei ${stars(rarity.stars)} ${rarity.label} no Disk Discovery: ${album.title}, de ${album.artist} (#${album.rank} ${album.list === 'br' ? 'dos 500 maiores álbuns brasileiros' : 'dos 500 da Rolling Stone'})!`,
         // ?espiar: whoever opens the link can see the album without having pulled it.
         url: `${SITE_URL}disco/${album.id}/?espiar`,
         contentType: 'album',
@@ -361,6 +392,8 @@ function keepNudge(pulls: number): HTMLElement | null {
 }
 
 interface PackHandlers {
+  /** Which collection: picks the wrapper art. */
+  list: ListId;
   /** Label of a restricted draw range, shown on the wrapper; null for the full list. */
   pool: string | null;
   /** First touch on the strip (unlock audio, pick the light colour). */
@@ -376,17 +409,18 @@ interface PackHandlers {
 
 const TEAR_AT = 0.55;
 
-function buildPack({ pool, onGrip, onProgress, onScratch, onRelease, onTear }: PackHandlers): HTMLElement {
+function buildPack({ list, pool, onGrip, onProgress, onScratch, onRelease, onTear }: PackHandlers): HTMLElement {
+  const art = PACK_ART[list];
   // Collage art (ui/art.ts): the strip has a foil crimp on top and a torn bottom edge that overlaps the body.
   const strip = h(
     'div',
     { class: 'pack__strip', 'aria-hidden': 'true' },
-    h('img', { class: 'pack__img', src: PACK_STRIP, alt: '', draggable: 'false' }),
+    h('img', { class: 'pack__img', src: art.strip, alt: '', draggable: 'false' }),
     h('span', { class: 'pack__scissors' }, '✂'),
   );
   const pack = h(
     'div',
-    { class: 'pack' },
+    { class: `pack pack--${list}` },
     h(
       'div',
       { class: 'pack__tilt' },
@@ -395,11 +429,11 @@ function buildPack({ pool, onGrip, onProgress, onScratch, onRelease, onTear }: P
       h(
         'div',
         { class: 'pack__body' },
-        h('img', { class: 'pack__img', src: PACK_BODY, alt: '', draggable: 'false' }),
-        h('div', { class: 'pack__foil', 'aria-hidden': 'true', style: `--foil-mask:url("${FOIL_PACK}")` }),
+        h('img', { class: 'pack__img', src: art.body, alt: '', draggable: 'false' }),
+        h('div', { class: 'pack__foil', 'aria-hidden': 'true', style: `--foil-mask:url("${art.foil}")` }),
         // The printed plate on the wrapper is left blank for the logo.
-        h('div', { class: 'pack__logo' }, ransom('DISK DISCOVERY')),
-        h('div', { class: 'pack__sub' }, 'Booster · 1 disco'),
+        h('div', { class: 'pack__logo' }, ransom(list === 'br' ? 'DISK DISCOVERY BRASIL' : 'DISK DISCOVERY')),
+        h('div', { class: 'pack__sub' }, list === 'br' ? 'Booster · 1 disco brasileiro' : 'Booster · 1 disco'),
         pool ? h('span', { class: 'pack__pool' }, pool) : null,
         h('div', { class: 'pack__odds' }, 'de ★ a ★★★★★'),
       ),

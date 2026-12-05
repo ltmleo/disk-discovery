@@ -68,6 +68,10 @@
   "art": "~Music112/v4/5a/72/3f/5a723fec-965d-3483-89f8-d66b79f88419/15UMGIM24224.rgb.jpg",
   "v": 3
  },
+ "angela-ro-ro-angela-ro-ro": {
+  "art": "~Music117/v4/47/ab/db/47abdbe7-f621-2f2e-ee1b-5dd3e597da4b/7891430171872.jpg",
+  "v": 3
+ },
  "anita-baker-rapture": {
   "art": "~Music124/v4/64/ab/bc/64abbc66-b724-1ca1-68e5-afafbb2b9f2e/603497888283.jpg",
   "v": 3
@@ -96,6 +100,14 @@
   "art": "~Music115/v4/6c/f0/0e/6cf00ef2-2eaa-5f77-20b6-57c21016e987/603497896363.jpg",
   "v": 3
  },
+ "arnaldo-baptista-loki": {
+  "art": "~Music118/v4/79/21/46/7921462b-c701-2d87-02f2-46f1258d3238/00042281034626.rgb.jpg",
+  "v": 3
+ },
+ "arrigo-barnabe-clara-crocodilo": {
+  "art": "~Music122/v4/04/c8/00/04c8008a-fc1d-cc7d-4dc9-8eb534fbbe64/22UMGIM53588.rgb.jpg",
+  "v": 3
+ },
  "b-52-s-b-52-s": {
   "art": "~Music125/v4/75/88/d8/7588d898-6ed3-cfef-f3d3-9938a63902d1/603497890422.jpg",
   "v": 3
@@ -108,12 +120,24 @@
   "art": "~Music126/v4/cf/3a/db/cf3adbe6-8ea1-f60f-60fd-713eefda3962/193483317984.jpg",
   "v": 3
  },
+ "baden-powell-os-afro-sambas": {
+  "art": "~Music/96/5f/63/mzi.hbqomzol.jpg",
+  "v": 3
+ },
  "band-band": {
   "art": "~Music122/v4/ca/b2/06/cab20688-46b7-e7be-c64a-dbbeeb2fc864/15UMGIM06558.rgb.jpg",
   "v": 3
  },
  "band-music-from-big-pink": {
   "art": "~Music126/v4/44/eb/9f/44eb9ffc-8e77-9a3d-8be7-8ca579de93cc/13UACIM30926.rgb.jpg",
+  "v": 3
+ },
+ "banda-black-rio-maria-fumaca": {
+  "art": "~Features114/v4/14/8a/23/148a2399-3202-0aa8-668c-b5c30de0cff2/dj.kymelkvh.jpg",
+  "v": 3
+ },
+ "barao-vermelho-maior-abandonado": {
+  "art": "~Music/66/3a/db/mzi.zbtovqae.jpg",
   "v": 3
  },
  "beach-boys-beach-boys-today": {
@@ -181,8 +205,16 @@
   "art": "~Music113/v4/7f/cd/e2/7fcde2a5-93be-d7ed-a015-6969298b5d96/19UM1IM00477.rgb.jpg",
   "v": 3
  },
+ "belchior-alucinacao": {
+  "art": "~Music124/v4/75/5f/e9/755fe9d2-604e-445c-59af-94c0df0ce301/06UMGIM66777.rgb.jpg",
+  "v": 3
+ },
  "belle-and-sebastian-if-you-re-feeling-sinister": {
   "art": "~Music211/v4/30/f9/11/30f91192-80ca-e62c-3824-d840ac52dd9b/744861029663.png",
+  "v": 3
+ },
+ "beto-guedes-a-pagina-do-relampago-eletrico": {
+  "art": "~Music128/v4/7a/9c/6f/7a9c6fc8-805f-2c0c-2497-7190859dde56/00602557715835.rgb.jpg",
   "v": 3
  },
  "beyonce-beyonce": {
@@ -251,6 +283,10 @@
  },
  "black-sabbath-paranoid": {
   "art": "~Music125/v4/be/27/91/be279120-2285-16c6-c7ba-9d6643d4a948/075992732727.jpg",
+  "v": 3
+ },
+ "blitz-as-aventuras-da-blitz": {
+  "art": "~Music126/v4/76/1c/fd/761cfdfd-bbb1-81fe-eace-697a7c984c6a/14UMGIM36606.rgb.jpg",
   "v": 3
  },
  "blondie-blondie": {
@@ -385,6 +421,26 @@
   "art": "~Music124/v4/79/42/10/794210be-d806-fa68-6ea5-d180039534b1/mzi.jqkgrcxk.jpg",
   "v": 3
  },
+ "caetano-veloso-caetano-veloso": {
+  "art": "~Music118/v4/ae/2f/0f/ae2f0fd0-6b64-7e2a-ca02-d876f3bb8c8d/00602537449491.rgb.jpg",
+  "v": 3
+ },
+ "caetano-veloso-caetano-veloso-br": {
+  "art": "~Music118/v4/ae/2f/0f/ae2f0fd0-6b64-7e2a-ca02-d876f3bb8c8d/00602537449491.rgb.jpg",
+  "v": 3
+ },
+ "caetano-veloso-cinema-transcendental": {
+  "art": "~Music128/v4/d0/a3/29/d0a329fc-c076-e54f-9dae-95b64d1eb15c/00602517127302.rgb.jpg",
+  "v": 3
+ },
+ "caetano-veloso-transa": {
+  "art": "~Music124/v4/27/12/b2/2712b23f-21d2-7e27-6896-8af0d216509d/00602537065974.rgb.jpg",
+  "v": 3
+ },
+ "caetano-veloso-tropicalia-ou-panis-et-circencis": {
+  "art": "~Music114/v4/32/e7/a5/32e7a57f-5f5e-8a55-02a2-b230b8d34c3d/21UMGIM03521.rgb.jpg",
+  "v": 3
+ },
  "can-ege-bamyasi": {
   "art": "~Music/v4/55/33/7e/55337e95-d781-1057-cd6a-94ee425b6850/5099930156159.jpg",
   "v": 3
@@ -397,8 +453,28 @@
   "art": "~Music125/v4/6b/3c/1d/6b3c1d3e-46a3-d0ac-e386-c2e60c8c8f49/mzm.hdqcumzx.jpg",
   "v": 3
  },
+ "cartola-cartola": {
+  "art": "~Music115/v4/3a/2c/02/3a2c021a-40a2-8aae-96cf-2a2a530ec00a/14UMGIM11062.rgb.jpg",
+  "v": 3
+ },
+ "cartola-cartola-br": {
+  "art": "~Music115/v4/2b/7d/ea/2b7dea77-1d0e-fd10-af81-76655cfbb094/16UMGIM56255.rgb.jpg",
+  "v": 3
+ },
+ "cassiano-cuban-soul-18-kilates": {
+  "art": "~Music125/v4/d8/c8/e6/d8c8e6ab-8cf6-3cc5-e6df-032136a447d5/12UMGIM31488.rgb.jpg",
+  "v": 3
+ },
  "cat-stevens-tea-for-the-tillerman": {
   "art": "~Music124/v4/7a/d7/4a/7ad74ab5-78b5-22eb-ded9-ba333353710e/20UMGIM18115.rgb.jpg",
+  "v": 3
+ },
+ "cazuza-ideologia": {
+  "art": "~Music124/v4/4c/5d/60/4c5d60e3-065c-d1eb-c3e1-3e1fc2f3ed5a/06UMGIM51789.rgb.jpg",
+  "v": 3
+ },
+ "cazuza-o-tempo-nao-para": {
+  "art": "~Music115/v4/30/2a/24/302a244d-f158-b0d5-8dbd-5da5bf679296/21UMGIM69154.rgb.jpg",
   "v": 3
  },
  "charles-mingus-mingus-ah-um": {
@@ -407,6 +483,22 @@
  },
  "chic-risque": {
   "art": "~Music118/v4/fd/97/0c/fd970c67-3f13-a3f4-3eba-adba8867b762/603497853571.jpg",
+  "v": 3
+ },
+ "chico-buarque-construcao": {
+  "art": "~Music125/v4/c5/de/62/c5de62c4-50a9-bc0a-1cb3-3836e7e0eb0e/06UMGIM31536.rgb.jpg",
+  "v": 3
+ },
+ "chico-buarque-meus-caros-amigos": {
+  "art": "~Music125/v4/7a/1d/7e/7a1d7ec0-d1e7-df3e-c93a-45aeeb9dae30/06UMGIM46187.rgb.jpg",
+  "v": 3
+ },
+ "chico-science-and-nacao-zumbi-afrociberdelia": {
+  "art": "~Music126/v4/ae/14/03/ae1403b9-3235-1df4-4eb7-e05d78a2db15/5099747925528.jpg",
+  "v": 3
+ },
+ "chico-science-da-lama-ao-caos": {
+  "art": "~Music221/v4/69/a4/8b/69a48bad-2a30-14be-f0f4-b72cf8766f25/884977330298.jpg",
   "v": 3
  },
  "chuck-berry-great-twenty-eight": {
@@ -443,6 +535,10 @@
  },
  "creedence-clearwater-revival-willy-and-the-poor-boys": {
   "art": "~Music221/v4/29/1b/da/291bda3c-1743-c65c-41a6-f22a88936136/14CMGIM00939.rgb.jpg",
+  "v": 3
+ },
+ "criolo-no-na-orelha": {
+  "art": "~Music116/v4/d2/88/93/d2889362-b21e-5312-3a3a-7c3b0b1de635/8445162082815_Cover.jpg",
   "v": 3
  },
  "crosby-stills-and-nash-crosby-stills-and-nash": {
@@ -569,6 +665,14 @@
   "art": "~Music122/v4/97/e2/ce/97e2ce16-02e1-54f6-3896-dcc55249ff7d/603497838738.jpg",
   "v": 3
  },
+ "dorival-caymmi-cancoes-praieiras": {
+  "art": "~Music118/v4/c5/90/6f/c5906f1c-798e-9023-ac03-54897347871a/00602557785395.rgb.jpg",
+  "v": 3
+ },
+ "dorival-caymmi-caymmi-e-seu-violao": {
+  "art": "~Music6/v4/c3/9b/c1/c39bc12c-7beb-482e-babb-4cfd252ba58f/888003438811.jpg",
+  "v": 3
+ },
  "dr-dre-chronic": {
   "art": "~Music126/v4/22/55/6c/22556ce7-92fb-3a7a-af98-33b0e4bed0d8/23UMGIM07603.rgb.jpg",
   "v": 3
@@ -599,6 +703,26 @@
  },
  "earth-wind-and-fire-that-s-the-way-of-the-world": {
   "art": "~Music49/v4/1d/86/bc/1d86bc2d-1007-3b47-2652-f4a58fb0eaa0/dj.amgioild.jpg",
+  "v": 3
+ },
+ "egberto-gismonti-circense": {
+  "art": "~Music116/v4/03/75/87/0375874a-0510-c40a-cc17-5da525ebc023/23UMGIM61381.rgb.jpg",
+  "v": 3
+ },
+ "elis-regina-elis": {
+  "art": "~Music115/v4/d6/46/e1/d646e142-3379-29c9-8a5b-63bed0577752/06UMGIM53833.rgb.jpg",
+  "v": 3
+ },
+ "elis-regina-elis-and-tom": {
+  "art": "~Music118/v4/8e/dd/fd/8eddfd62-978b-3ed6-df44-f51af1ef8144/00602567523307.rgb.jpg",
+  "v": 3
+ },
+ "elis-regina-falso-brilhante": {
+  "art": "~Music124/v4/e2/53/03/e2530336-1301-d225-e91a-5500a4fe46fd/18UMGIM35639.rgb.jpg",
+  "v": 3
+ },
+ "elizeth-cardoso-cancao-do-amor-demais": {
+  "art": "~Music116/v4/f8/5d/85/f85d8577-6a60-00a2-a4f9-b82bf56688ea/0.jpg",
   "v": 3
  },
  "elliott-smith-either-or": {
@@ -633,12 +757,24 @@
   "art": "~Music211/v4/31/50/1c/31501c72-3bfb-80be-5898-318329885ace/078636767529.jpg",
   "v": 3
  },
+ "elza-soares-a-mulher-do-fim-do-mundo": {
+  "art": "~Music211/v4/a0/8a/b9/a08ab9a6-c031-c7cc-20ed-7efe730d856d/7898936520142.jpg",
+  "v": 3
+ },
+ "emicida-amarelo": {
+  "art": "~Music113/v4/a6/40/5b/a6405bdf-296b-51e7-92f1-75a94a063ff2/886448072829.jpg",
+  "v": 3
+ },
  "eminem-marshall-mathers-lp": {
   "art": "~Music125/v4/f7/76/f4/f776f482-406b-301a-4145-14617d0b8cf5/00606949062927.rgb.jpg",
   "v": 3
  },
  "eminem-slim-shady-lp": {
   "art": "~Music116/v4/82/3b/60/823b6012-8dd5-b74c-55d0-6a104ec91430/06UMGIM04056.rgb.jpg",
+  "v": 3
+ },
+ "erasmo-carlos-carlos-erasmo": {
+  "art": "~Music128/v4/0a/0c/5e/0a0c5eff-1760-1894-1de8-dd8aabdaecf6/00731458925224.rgb.jpg",
   "v": 3
  },
  "eric-b-and-rakim-paid-in-full": {
@@ -714,6 +850,18 @@
   "art": null,
   "mbid": "9d084107-b712-3599-ab62-ac76fe3756b5"
  },
+ "gal-costa-gal": {
+  "art": "~Music128/v4/1c/d3/41/1cd34105-38f7-c026-58ec-81283ce0a520/00731453227224.rgb.jpg",
+  "v": 3
+ },
+ "gal-costa-gal-a-todo-vapor": {
+  "art": "~Music124/v4/67/fc/af/67fcafcf-e3be-d83c-e785-fdde2cf11d80/00602537897285.rgb.jpg",
+  "v": 3
+ },
+ "gal-costa-gal-costa": {
+  "art": "~Music118/v4/b3/df/37/b3df3787-905d-9065-3f83-eb5f9fa433a6/00731451499326.rgb.jpg",
+  "v": 3
+ },
  "gang-of-four-entertainment": {
   "art": "~Music116/v4/de/5d/41/de5d41cf-eed8-3819-86dc-9f0a136efabe/191401156462.png",
   "v": 3
@@ -728,6 +876,29 @@
  },
  "ghostface-killah-supreme-clientele": {
   "art": "~Music125/v4/29/26/f8/2926f8e4-9955-f417-31be-d18869ea75a8/mzi.qlmvzdnk.jpg",
+  "v": 3
+ },
+ "gilberto-gil-expresso-2222": {
+  "art": "~Music115/v4/d4/c2/a9/d4c2a9cf-76d7-2da6-f537-8f7d9bfa4683/00191018263201_Cover.jpg",
+  "v": 3
+ },
+ "gilberto-gil-gilberto-gil": {
+  "art": "~Music115/v4/bb/36/50/bb3650ff-29ae-187a-0815-439b154747a9/08429006189557_Cover.jpg",
+  "v": 3
+ },
+ "gilberto-gil-ogum-xango": {
+  "v": 3
+ },
+ "gilberto-gil-realce": {
+  "art": "~Music221/v4/55/a3/53/55a35388-7bf4-4a4a-5f40-f38d5bbf6952/199350077951_Cover.jpg",
+  "v": 3
+ },
+ "gilberto-gil-refavela": {
+  "art": "~Music123/v4/11/5b/a3/115ba367-80e4-a2d8-181d-02571fd8c829/745099464226.jpg",
+  "v": 3
+ },
+ "gilberto-gil-refazenda": {
+  "art": "~Music221/v4/cd/1d/4b/cd1d4be2-d585-67e6-a8bb-3d4e2299dcb6/190296898167.jpg",
   "v": 3
  },
  "gillian-welch-time": {
@@ -752,6 +923,10 @@
  },
  "green-day-dookie": {
   "art": "~Music125/v4/88/83/e7/8883e74b-1b7c-0725-09de-21e4e00d54b5/093624915713.jpg",
+  "v": 3
+ },
+ "guilherme-arantes-guilherme-arantes": {
+  "art": "~Features6/v4/fe/08/ad/fe08ad9d-aa57-89f3-73e8-309b9ac4ec02/dj.btqblpip.jpg",
   "v": 3
  },
  "guns-n-roses-appetite-for-destruction": {
@@ -790,6 +965,10 @@
   "art": "~Music4/v4/25/3b/42/253b425d-a323-4f44-4a26-087c35d9941a/dj.vmxuycmg.jpg",
   "v": 3
  },
+ "hyldon-na-rua-na-chuva-na-fazenda": {
+  "art": "~Music128/v4/ad/f2/01/adf20147-f5b9-cf2d-2072-f8afea7b6298/00731453910324.rgb.jpg",
+  "v": 3
+ },
  "ice-cube-amerikkka-s-most-wanted": {
   "art": "~Music114/v4/a1/62/8c/a1628c8d-f9a9-d278-1a97-ebae7fc3e7d6/00602547276612.rgb.jpg",
   "v": 3
@@ -799,12 +978,19 @@
   "art": null,
   "mbid": "c504f95d-265a-3d94-b888-9571712351ec"
  },
+ "ira-vivendo-e-nao-aprendendo": {
+  "art": "~Music71/v4/c9/72/a6/c972a6f4-6df8-61f0-6dbd-7b091ea4f2a6/685738589265.jpg",
+  "v": 3
+ },
  "isaac-hayes-hot-buttered-soul": {
   "art": "~Music124/v4/63/08/65/630865dc-ee73-cb3e-c3b3-6e0d27d06789/00888072013339.rgb.jpg",
   "v": 3
  },
  "isley-brothers-3-3": {
   "art": "~Music124/v4/7e/1a/2f/7e1a2f9c-154a-49d0-0484-44550a26da26/mzm.fckxoqtz.jpg",
+  "v": 3
+ },
+ "itamar-assumpcao-beleleu-leleu-eu": {
   "v": 3
  },
  "j-dilla-donuts": {
@@ -841,6 +1027,10 @@
  },
  "janis-joplin-pearl": {
   "art": "~Music115/v4/16/9d/87/169d87fe-76ee-1c50-d186-14ac71ab237e/886443610538.jpg",
+  "v": 3
+ },
+ "jards-macale-jards-macale": {
+  "art": "~Music128/v4/12/f8/14/12f8141d-38f5-c479-550e-9c8a21fbb760/00602567498247.rgb.jpg",
   "v": 3
  },
  "jason-isbell-southeastern": {
@@ -888,6 +1078,26 @@
   "art": "~Music124/v4/ee/fe/57/eefe5722-cca2-ba78-c3c0-fca085c55651/20UMGIM71814.rgb.jpg",
   "v": 3
  },
+ "joao-bosco-caca-a-raposa": {
+  "art": "~Music/v4/ab/1b/93/ab1b9391-47a5-7d7f-4f25-faf737c183c9/743212972429.jpg",
+  "v": 3
+ },
+ "joao-donato-quem-e-quem": {
+  "art": "~Music128/v4/46/38/a4/4638a40d-bfad-645d-12a4-b7407e2ee34c/00602567104711.rgb.jpg",
+  "v": 3
+ },
+ "joao-gilberto-amoroso": {
+  "art": "~Music/63/15/75/mzi.zlcacvwt.jpg",
+  "v": 3
+ },
+ "joao-gilberto-chega-de-saudade": {
+  "art": "~Music211/v4/9f/1a/3d/9f1a3d06-7bf4-7abb-cfb2-6b3c81425773/cover.jpg",
+  "v": 3
+ },
+ "joao-gilberto-joao-gilberto": {
+  "art": "~Music211/v4/d5/ef/af/d5efaf00-d908-2200-c5db-dd92adc67160/0.jpg",
+  "v": 3
+ },
  "john-coltrane-a-love-supreme": {
   "art": "~Music114/v4/e5/24/aa/e524aacd-467b-66f3-8931-0fcd6750a4b9/08UMGIM07914.rgb.jpg",
   "v": 3
@@ -932,12 +1142,28 @@
   "art": "~Music114/v4/9e/5f/c8/9e5fc80d-3ea7-af14-4f34-99067a81ed75/081227986155.jpg",
   "v": 3
  },
+ "jorge-ben-jor-a-tabua-de-esmeralda": {
+  "art": "~Music125/v4/b0/7d/23/b07d2358-9e7b-4dc7-ca5d-b4befa349fab/06UMGIM49335.rgb.jpg",
+  "v": 3
+ },
+ "jorge-ben-jor-africa-brasil": {
+  "art": "~Music125/v4/fe/8f/08/fe8f0815-5573-0fd9-bc5d-3d6a69841d97/07UMGIM12579.rgb.jpg",
+  "v": 3
+ },
+ "jorge-ben-jor-samba-esquema-novo": {
+  "art": "~Music115/v4/94/46/58/94465854-cafb-ec16-ce23-afbdae80d47c/06UMGIM46403.rgb.jpg",
+  "v": 3
+ },
  "joy-division-closer": {
   "art": "~Features114/v4/d9/2a/d1/d92ad12e-cdf2-e567-9612-af2fdfa82237/dj.uzqznczn.jpg",
   "v": 3
  },
  "joy-division-unknown-pleasures": {
   "art": "~Music125/v4/13/90/c0/1390c072-4249-3739-7b3d-fd73ee4a5698/825646562831.jpg",
+  "v": 3
+ },
+ "jupiter-maca-a-setima-efervescencia": {
+  "art": "~Music118/v4/f6/ce/c4/f6cec407-9c17-d5d3-b1ab-cbe3f2ea67de/192562019702.jpg",
   "v": 3
  },
  "juvenile-400-degreez": {
@@ -1056,6 +1282,14 @@
   "art": "~Music125/v4/82/6c/5d/826c5d66-67b7-62f2-4d78-dd3c7b415e08/dj.pifhrvpa.jpg",
   "v": 3
  },
+ "legiao-urbana-dois": {
+  "art": "~Music114/v4/da/72/ed/da72edf4-27c8-2d20-a870-3259f853a866/13UABIM70454.rgb.jpg",
+  "v": 3
+ },
+ "legiao-urbana-legiao-urbana": {
+  "art": "~Music124/v4/e5/73/09/e57309a2-eaf7-daa4-9e7d-94ea5977a2f2/13UMGIM90171.rgb.jpg",
+  "v": 3
+ },
  "leonard-cohen-songs-of-leonard-cohen": {
   "art": "~Music211/v4/d8/5a/08/d85a084b-2295-680e-871f-226daa83de5c/196873434049.jpg",
   "v": 3
@@ -1085,12 +1319,24 @@
   "mbid": "a1440823-4a3f-38c3-8649-a346a86fe1ec",
   "v": 3
  },
+ "lo-borges-lo-borges": {
+  "art": "~Music/v4/23/93/6f/23936f42-f4de-aa2e-447f-405a026a477b/00724354183454.jpg",
+  "v": 3
+ },
  "lorde-melodrama": {
   "art": "~Music115/v4/8d/0d/15/8d0d1532-493b-52ec-6a29-a239ced6931b/17UMGIM81023.rgb.jpg",
   "v": 3
  },
  "loretta-lynn-coal-miner-s-daughter": {
   "art": "~Music112/v4/79/71/36/7971368c-9138-1070-44fe-31f5fd821ba7/16UMGIM07485.rgb.jpg",
+  "v": 3
+ },
+ "los-hermanos-bloco-do-eu-sozinho": {
+  "art": "~Music/44/97/59/mzi.ncrfqsku.jpg",
+  "v": 3
+ },
+ "los-hermanos-ventura": {
+  "art": "~Music124/v4/58/8a/86/588a8648-9cd2-0505-a40b-fb1b2a1b7fb8/mzi.ijqiglri.jpg",
   "v": 3
  },
  "los-lobos-how-will-the-wolf-survive": {
@@ -1111,6 +1357,17 @@
  },
  "lucinda-williams-lucinda-williams": {
   "art": "~Music211/v4/96/3f/83/963f832d-0fb7-c5d2-7542-8f223aa88ee6/792755877951_Cover.jpg",
+  "v": 3
+ },
+ "luiz-gonzaga-a-historia-do-nordeste-na-voz-de-luiz-go": {
+  "v": 3
+ },
+ "luiz-melodia-perola-negra": {
+  "art": "~Music115/v4/98/9b/d1/989bd1b8-a7ea-4ba7-67e8-6df99880cb6d/06UMGIM54578.rgb.jpg",
+  "v": 3
+ },
+ "lulu-santos-tempos-modernos": {
+  "art": "~Music124/v4/12/37/eb/1237eb17-f556-de06-6e96-79c0b443f941/685738963263.jpg",
   "v": 3
  },
  "luther-vandross-never-too-much": {
@@ -1149,8 +1406,23 @@
   "art": "~Music221/v4/f7/1b/15/f71b15b8-0acb-3146-af7c-c8c669191b2d/5060281617262_cover.jpg",
   "v": 3
  },
+ "marcelo-d2-a-procura-da-batida-perfeita": {
+  "art": "~Music211/v4/8a/46/c3/8a46c351-2d4b-bbee-50f2-fe42b9742c4b/196872194630.jpg",
+  "v": 3
+ },
+ "maria-bethania-alibi": {
+  "art": "~Music125/v4/92/1d/ed/921dede5-6f9b-152a-6ef9-d00dba28c941/19UMGIM18894.rgb.jpg",
+  "v": 3
+ },
  "mariah-carey-emancipation-of-mimi": {
   "art": "~Music122/v4/34/66/31/346631f0-dc0e-500f-7cb8-537e7523e022/15UMGIM78299.rgb.jpg",
+  "v": 3
+ },
+ "marisa-monte-verde-anil-amarelo-cor-de-rosa-e-carvao": {
+  "art": "~Music124/v4/66/7b/f1/667bf1bf-0e93-921b-2f36-3a1a7dd4195a/195081556949.jpg",
+  "v": 3
+ },
+ "martinho-da-vila-canta-canta-minha-gente": {
   "v": 3
  },
  "marvin-gaye-here-my-dear": {
@@ -1225,6 +1497,18 @@
   "art": "~Music/7f/9f/d6/mzi.vtnaewef.jpg",
   "v": 3
  },
+ "milton-nascimento-clube-da-esquina": {
+  "art": "~Music125/v4/5a/6b/f6/5a6bf61f-835f-3d5c-9d5c-149f7bd5a721/13UABIM51333.rgb.jpg",
+  "v": 3
+ },
+ "milton-nascimento-milagre-dos-peixes": {
+  "art": "~Music128/v4/d8/50/69/d85069d6-8699-7006-09c7-dc99a84da067/00724383043057.jpg",
+  "v": 3
+ },
+ "milton-nascimento-minas": {
+  "art": "~Music6/v4/d3/e7/81/d3e78149-07b7-bf0a-a34e-35f0ada3769a/00724383043156.jpg",
+  "v": 3
+ },
  "minutemen-double-nickels-on-the-dime": {
   "art": "~Music115/v4/81/35/33/813533c9-c6f8-c172-75e4-c26c35859601/dj.aieliucv.jpg",
   "v": 3
@@ -1235,6 +1519,9 @@
  },
  "missy-misdemeanor-elliott-supa-dupa-fly": {
   "art": "~Music/b5/1a/e3/mzi.gjotvoax.jpg",
+  "v": 3
+ },
+ "moacir-santos-coisas": {
   "v": 3
  },
  "mobb-deep-infamous": {
@@ -1266,6 +1553,10 @@
   "art": "~Music115/v4/e3/82/52/e38252e8-148d-551e-2216-4b51e847f1bd/00602547276506.rgb.jpg",
   "v": 3
  },
+ "nara-leao-nara": {
+  "art": "~Music128/v4/c4/ea/fc/c4eafcbb-1897-34df-8582-256729609136/00042284897020.rgb.jpg",
+  "v": 3
+ },
  "nas-illmatic": {
   "art": "~Music125/v4/e8/13/50/e813500d-51cd-6c37-c405-53a668cbde97/886444072496.jpg",
   "v": 3
@@ -1292,6 +1583,10 @@
  },
  "neil-young-tonight-s-the-night": {
   "art": "~Music7/v4/a5/17/c5/a517c57d-4f39-2227-bd56-8bb96e438827/093624924692.jpg",
+  "v": 3
+ },
+ "nelson-cavaquinho-nelson-cavaquinho": {
+  "art": "~Music/fb/a5/ed/mzi.ywtxovyr.jpg",
   "v": 3
  },
  "neutral-milk-hotel-in-the-aeroplane-over-the-sea": {
@@ -1342,6 +1637,14 @@
   "art": "~Music221/v4/50/5b/0e/505b0e6f-cb2d-df8f-58df-02a8d8e61c59/075679456762.jpg",
   "v": 3
  },
+ "novos-baianos-acabou-chorare": {
+  "art": "~Music221/v4/81/f0/78/81f0780b-c2d5-52bd-d80e-0c429eeebc36/196873466569.jpg",
+  "v": 3
+ },
+ "o-rappa-lado-b-lado-a": {
+  "art": "~Music/d6/1b/b4/mzi.bsprrwtu.jpg",
+  "v": 3
+ },
  "oasis-definitely-maybe": {
   "art": "~Music115/v4/9f/e7/ea/9fe7eac2-87dc-c1df-3333-dc30b82bdd74/5051961006100.jpg",
   "v": 3
@@ -1352,6 +1655,34 @@
  },
  "ornette-coleman-shape-of-jazz-to-come": {
   "art": "~Music3/v4/43/1f/68/431f684e-0963-6ff8-51b0-52d1b048bf43/dj.trywlfsp.jpg",
+  "v": 3
+ },
+ "os-mutantes-a-divina-comedia-ou-ando-meio-desligado": {
+  "art": "~Music125/v4/01/d1/7d/01d17db8-f5f2-4b4f-25d5-cb881023852c/06UMGIM58735.rgb.jpg",
+  "v": 3
+ },
+ "os-mutantes-jardim-eletrico": {
+  "art": "~Music118/v4/30/8a/14/308a145b-7b7d-8121-cfb1-6239dfc53abe/00042282588722.rgb.jpg",
+  "v": 3
+ },
+ "os-mutantes-mutantes": {
+  "art": "~Music118/v4/3b/d2/4c/3bd24cb4-2ab7-e1f2-b95e-704f3538d369/00042282588623.rgb.jpg",
+  "v": 3
+ },
+ "os-mutantes-os-mutantes": {
+  "art": "~Music115/v4/d7/fd/d1/d7fdd1ea-9025-6346-0834-48ed931dd62f/00602537449460.rgb.jpg",
+  "v": 3
+ },
+ "os-paralamas-do-sucesso-o-passo-do-lui": {
+  "art": "~Music125/v4/dd/45/89/dd4589fe-0f97-1f8e-6761-15c7f326e4a7/13UABIM70678.rgb.jpg",
+  "v": 3
+ },
+ "os-paralamas-do-sucesso-selvagem": {
+  "art": "~Music128/v4/98/24/40/9824405e-4787-9bcd-2d22-cc1844cdaf42/00602567112129.rgb.jpg",
+  "v": 3
+ },
+ "os-tincoas-os-tincoas": {
+  "art": "~Music211/v4/69/32/96/693296f2-69c0-f159-79d7-282d7d7e49df/24UM1IM12049.rgb.jpg",
   "v": 3
  },
  "otis-redding-dictionary-of-soul": {
@@ -1397,6 +1728,18 @@
  },
  "paul-simon-paul-simon": {
   "art": "~Music211/v4/7a/f1/e8/7af1e8d1-1fa6-4e18-0359-2f412a1fd352/ticket.gjprexdn.jpg",
+  "v": 3
+ },
+ "paulinho-da-viola-a-danca-da-solidao": {
+  "art": "~Music128/v4/83/84/98/838498bc-5625-3999-62db-b8515e0a1f18/00602537864850.rgb.jpg",
+  "v": 3
+ },
+ "paulinho-da-viola-foi-um-rio-que-passou-em-minha-vida": {
+  "art": "~Music125/v4/72/88/9f/72889fd1-c7fd-c19e-c4a0-5facdae7f6dd/14UMGIM17848.rgb.jpg",
+  "v": 3
+ },
+ "paulinho-da-viola-nervos-de-aco": {
+  "art": "~Music124/v4/94/85/bb/9485bb0f-b51a-569f-a7b7-09e15f5a1336/00602537816385.rgb.jpg",
   "v": 3
  },
  "pavement-crooked-rain-crooked-rain": {
@@ -1464,6 +1807,10 @@
   "art": "~Music118/v4/4d/70/53/4d70536e-f463-3bfe-45e9-4274ce8bb33a/00731454814423.rgb.jpg",
   "v": 3
  },
+ "planet-hemp-usuario": {
+  "art": "~Music124/v4/0e/06/f4/0e06f4fd-c9f3-120f-d3ae-98ddd4f40e14/886446316840.jpg",
+  "v": 3
+ },
  "police-synchronicity": {
   "art": "~Music115/v4/a4/67/ba/a467ba62-87df-9d10-98d2-c517f68ac870/16UMGIM60882.rgb.jpg",
   "v": 3
@@ -1520,6 +1867,10 @@
   "art": "~Music126/v4/6c/e2/c3/6ce2c349-4169-df92-e5ca-2faba4cf087f/09UMGIM13824.rgb.jpg",
   "v": 3
  },
+ "racionais-mc-s-sobrevivendo-no-inferno": {
+  "art": "~Music124/v4/54/5a/8d/545a8d92-9f62-c4f7-fdf3-7b073291144c/0.jpg",
+  "v": 3
+ },
  "radiohead-in-rainbows": {
   "art": "~Music126/v4/dd/50/c7/dd50c790-99ac-d3d0-5ab8-e3891fb8fd52/634904032463.png",
   "v": 3
@@ -1544,6 +1895,10 @@
   "art": "~Music115/v4/8e/08/bf/8e08bf66-8690-1ba7-affb-fe173c08623d/074645295923.jpg",
   "v": 3
  },
+ "raimundos-raimundos": {
+  "art": "~Music124/v4/dc/8b/a0/dc8ba0ba-702d-314c-cf6b-18454d7e6a26/745099607869.jpg",
+  "v": 3
+ },
  "raincoats-raincoats": {
   "art": "~Music/df/04/09/mzi.dnqicgwz.jpg",
   "v": 3
@@ -1558,6 +1913,18 @@
  },
  "randy-newman-sail-away": {
   "art": "~Music/y2005/m03/d21/h21/s06.zkjucsjk.jpg",
+  "v": 3
+ },
+ "ratos-de-porao-brasil": {
+  "art": "~Music62/v4/7a/f0/72/7af072ef-2bd5-5b31-d6d9-8dde0600512c/mzm.jxrvjivu.jpg",
+  "v": 3
+ },
+ "raul-seixas-gita": {
+  "art": "~Music114/v4/76/03/76/760376c6-f2cd-3f64-10a8-822717a36411/14UMGIM31580.rgb.jpg",
+  "v": 3
+ },
+ "raul-seixas-krig-ha-bandolo": {
+  "art": "~Music124/v4/00/37/0d/00370d59-7a40-4657-4c34-1c30929e8cb5/06UMGIM38143.rgb.jpg",
   "v": 3
  },
  "ray-charles-birth-of-soul": {
@@ -1588,12 +1955,40 @@
   "art": "~Music113/v4/b9/d9/2a/b9d92a2d-4c5c-bc7f-eec3-6cad3e3ae009/16UMGIM03372.rgb.jpg",
   "v": 3
  },
+ "rita-lee-fruto-proibido": {
+  "art": "~Music115/v4/d9/7f/a7/d97fa7ff-fac9-e0df-b218-740cd6961a02/13UABIM50287.rgb.jpg",
+  "v": 3
+ },
+ "rita-lee-rita-lee": {
+  "art": "~Music124/v4/76/22/e7/7622e74e-f082-13de-6129-f3196f5923b0/13UABIM43439.rgb.jpg",
+  "v": 3
+ },
+ "rita-lee-rita-lee-br": {
+  "art": "~Music124/v4/76/22/e7/7622e74e-f082-13de-6129-f3196f5923b0/13UABIM43439.rgb.jpg",
+  "v": 3
+ },
  "robert-johnson-king-of-the-delta-blues-singers": {
   "art": "~Music115/v4/3c/74/0d/3c740deb-0293-4184-a66d-5176b9e872a4/mzi.scyemciw.jpg",
   "v": 3
  },
  "roberta-flack-first-take": {
   "art": "~Music114/v4/a2/56/1e/a2561e44-40f2-c839-f36f-38da586885a8/mzi.mkfiotkx.jpg",
+  "v": 3
+ },
+ "roberto-carlos-e-proibido-fumar": {
+  "art": "~Music123/v4/cd/dc/9d/cddc9d88-89a6-ee3a-66c5-415b3187cd25/886443328419.jpg",
+  "v": 3
+ },
+ "roberto-carlos-roberto-carlos": {
+  "art": "~Music1/v4/12/d8/aa/12d8aaf8-2de0-f7e6-52b3-61106b3ae6fa/dj.afozycfg.jpg",
+  "v": 3
+ },
+ "roberto-carlos-roberto-carlos-em-ritmo-de-aventura": {
+  "art": "~Music1/v4/12/d8/aa/12d8aaf8-2de0-f7e6-52b3-61106b3ae6fa/dj.afozycfg.jpg",
+  "v": 3
+ },
+ "robson-jorge-robson-jorge-and-lincoln-olivetti": {
+  "art": "~Music112/v4/f9/61/0b/f9610b78-d679-4bbb-1ece-ed4594e02529/886443798601.jpg",
   "v": 3
  },
  "robyn-body-talk": {
@@ -1648,6 +2043,10 @@
   "art": "~Music126/v4/00/1c/8d/001c8db5-c18a-a3ac-7921-b08b7cd89ac1/13ULAIM49420.rgb.jpg",
   "v": 3
  },
+ "rpm-revolucoes-por-minuto": {
+  "art": "~Features/b7/21/76/dj.vdlldroq.jpg",
+  "v": 3
+ },
  "rufus-chaka-khan-ask-rufus": {
   "art": "~Music128/v4/a7/26/a3/a726a356-0b6b-5653-8293-9187a3772859/00008811044923.rgb.jpg",
   "v": 3
@@ -1662,6 +2061,10 @@
  },
  "rush-moving-pictures": {
   "art": "~Music125/v4/19/39/78/19397873-9581-13e0-07f3-3071f38527ac/12UMGIM19114.rgb.jpg",
+  "v": 3
+ },
+ "sabotage-rap-e-compromisso": {
+  "art": "~Music115/v4/bb/ea/09/bbea09b3-1cae-5bd6-39c1-13046493ceca/702730616994_cover.jpg",
   "v": 3
  },
  "sade-diamond-life": {
@@ -1684,8 +2087,24 @@
   "art": "~Music115/v4/30/03/7f/30037fd6-3292-1806-c806-5341391c9aac/886444593038.jpg",
   "v": 3
  },
+ "secos-and-molhados-secos-and-molhados": {
+  "art": "~Music125/v4/81/cf/d1/81cfd1ab-7ecb-6525-eb20-22d8dc857766/085365739253.jpg",
+  "v": 3
+ },
  "selena-amor-prohibido": {
   "art": "~Music116/v4/a6/1a/40/a61a408a-c4e1-fb7c-849c-fe3281d234e1/15UMGIM04863.rgb.jpg",
+  "v": 3
+ },
+ "sepultura-chaos-a-d": {
+  "art": "~Music/1c/17/3a/mzi.wpxzhcai.jpg",
+  "v": 3
+ },
+ "sepultura-roots": {
+  "art": "~Music115/v4/48/12/7b/48127b38-656d-b69b-ff3c-03a34ddfc9de/mzi.rlwgbfor.jpg",
+  "v": 3
+ },
+ "sergio-sampaio-eu-quero-e-botar-meu-bloco-na-rua": {
+  "art": "~Music115/v4/e8/2e/79/e82e799b-5477-27e7-fe22-b1217bd727be/17UM1IM14303.rgb.jpg",
   "v": 3
  },
  "sex-pistols-never-mind-the-bollocks-here-s-the-sex-p": {
@@ -1762,6 +2181,10 @@
  },
  "sparks-kimono-my-house": {
   "art": "~Music118/v4/57/ed/36/57ed368e-b28f-6641-3f78-e737bf3b2d18/00602517912779.rgb.jpg",
+  "v": 3
+ },
+ "stan-getz-getz-gilberto": {
+  "art": "~Music126/v4/54/04/b8/5404b8fd-3dbf-9fe1-0513-4611c4dec84e/06UMGIM14182.rgb.jpg",
   "v": 3
  },
  "steely-dan-aja": {
@@ -1845,12 +2268,41 @@
   "art": null,
   "mbid": "07f9ecfd-a2d8-3114-9360-87f6a9f6ec05"
  },
+ "tim-maia-tim-maia": {
+  "art": "~Music124/v4/8c/ef/55/8cef55c4-c154-ab05-87b1-bf5547c3075e/18UMGIM45046.rgb.jpg",
+  "v": 3
+ },
+ "tim-maia-tim-maia-br": {
+  "art": "~Music124/v4/8c/ef/55/8cef55c4-c154-ab05-87b1-bf5547c3075e/18UMGIM45046.rgb.jpg",
+  "v": 3
+ },
+ "tim-maia-tim-maia-racional-vol-1": {
+  "art": "~Music118/v4/36/85/73/36857302-8a42-248c-ae43-ad303c4a15a7/00602567919292.rgb.jpg",
+  "v": 3
+ },
+ "tim-maia-tim-maia-racional-vol-2": {
+  "art": "~Music118/v4/36/85/73/36857302-8a42-248c-ae43-ad303c4a15a7/00602567919292.rgb.jpg",
+  "v": 3
+ },
+ "titas-cabeca-dinossauro": {
+  "art": "~Music/55/4a/18/mzi.knvkeynj.jpg",
+  "v": 3
+ },
  "tlc-crazysexycool": {
   "art": "~Music115/v4/14/a8/69/14a86912-841d-3cb8-cf55-0439b15c6cab/dj.mjduepez.jpg",
   "v": 3
  },
  "todd-rundgren-something-anything": {
   "art": "~Music124/v4/bd/c0/45/bdc045ff-2b04-4950-bb63-b7fc03fec6ea/603497884162.jpg",
+  "v": 3
+ },
+ "tom-jobim-composer-of-desafinado-plays": {
+  "v": 3
+ },
+ "tom-jobim-matita-pere": {
+  "v": 3
+ },
+ "tom-jobim-wave": {
   "v": 3
  },
  "tom-petty-and-the-heartbreakers-damn-the-torpedoes": {
@@ -1869,6 +2321,14 @@
   "art": "~Music116/v4/f7/6f/43/f76f4343-8432-d507-26d9-ba136541085b/23UMGIM74399.rgb.jpg",
   "v": 3
  },
+ "tom-ze-estudando-o-samba": {
+  "art": "~Music128/v4/8e/8e/14/8e8e146f-3f05-bdf2-427b-2830ba8918ec/190296988646.jpg",
+  "v": 3
+ },
+ "tom-ze-todos-os-olhos": {
+  "art": "~Music128/v4/7a/7a/73/7a7a7377-3beb-f789-82ad-64e185db5683/190296988677.jpg",
+  "v": 3
+ },
  "toots-and-the-maytals-funky-kingston": {
   "art": "~Music125/v4/af/93/2e/af932e55-0e47-035f-bdf5-27103e623404/00602547748959.rgb.jpg",
   "v": 3
@@ -1881,12 +2341,20 @@
   "art": "~Music126/v4/b8/c4/31/b8c431e9-a67d-3917-72e5-be9f5a1ebc46/075596077460.jpg",
   "v": 3
  },
+ "tribalistas-tribalistas": {
+  "art": "~Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg",
+  "v": 3
+ },
  "u2-achtung-baby": {
   "art": "~Music116/v4/fe/5e/4f/fe5e4f79-c74f-c39e-39dc-4c8a952b9665/17UMGIM98829.rgb.jpg",
   "v": 3
  },
  "u2-the-joshua-tree": {
   "art": "~Music115/v4/8f/e2/c3/8fe2c384-f6cb-9af7-371d-2b6a9b204e59/17UMGIM79292.rgb.jpg",
+  "v": 3
+ },
+ "ultraje-a-rigor-nos-vamos-invadir-sua-praia": {
+  "art": "~Music221/v4/60/63/02/6063020e-06de-815b-5e3d-4356250384c6/809274048264.jpg",
   "v": 3
  },
  "usher-confessions": {
@@ -1935,6 +2403,10 @@
  },
  "velvet-underground-white-light-white-heat": {
   "art": "~Music123/v4/ee/ac/91/eeac9154-5178-ebbc-be57-81bfb11f8ce7/00602537589678.rgb.jpg",
+  "v": 3
+ },
+ "walter-franco-revolver": {
+  "art": "~Music128/v4/db/a7/cb/dba7cb10-1759-fcf7-51bb-4433860181d9/745099660963.jpg",
   "v": 3
  },
  "weeknd-beauty-behind-the-madness": {
@@ -2003,6 +2475,10 @@
  },
  "yo-la-tengo-i-can-hear-the-heart-beating-as-one": {
   "art": "~Music221/v4/86/bb/c8/86bbc8c1-dc0e-72bc-253f-7e01acdc076a/744861022237.png",
+  "v": 3
+ },
+ "ze-ramalho-ze-ramalho": {
+  "art": "~Music123/v4/32/ea/ff/32eaff99-8a8e-9372-f98b-95f4bf6d7e13/886447867778.jpg",
   "v": 3
  },
  "zombies-odessey-and-oracle": {
