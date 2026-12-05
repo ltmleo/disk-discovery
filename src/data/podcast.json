@@ -84,6 +84,11 @@
   "url": "https://podcasts.apple.com/br/podcast/t04e04-secos-molhados-secos-molhados-1973/id1530449093?i=1000564585756&uo=4",
   "date": "2022-05-30"
  },
+ "secos-and-molhados-secos-and-molhados-br": {
+  "episode": "T04E04: Secos & Molhados - Secos & Molhados (1973)",
+  "url": "https://podcasts.apple.com/br/podcast/t04e04-secos-molhados-secos-molhados-1973/id1530449093?i=1000564585756&uo=4",
+  "date": "2022-05-30"
+ },
  "joao-gilberto-chega-de-saudade": {
   "episode": "T04E03: Chega de Saudade - João Gilberto (1959)",
   "url": "https://podcasts.apple.com/br/podcast/t04e03-chega-de-saudade-jo%C3%A3o-gilberto-1959/id1530449093?i=1000563368023&uo=4",
@@ -100,6 +105,21 @@
   "date": "2022-05-09"
  },
  "roberto-carlos-roberto-carlos": {
+  "episode": "T03E16: Roberto Carlos - Roberto Carlos (1971)",
+  "url": "https://podcasts.apple.com/br/podcast/t03e16-roberto-carlos-roberto-carlos-1971/id1530449093?i=1000544132119&uo=4",
+  "date": "2021-12-06"
+ },
+ "roberto-carlos-roberto-carlos-br": {
+  "episode": "T01E15: Roberto Carlos - Roberto Carlos (1970)",
+  "url": "https://podcasts.apple.com/br/podcast/t01e15-roberto-carlos-roberto-carlos-1970/id1530449093?i=1000502449063&uo=4",
+  "date": "2020-12-15"
+ },
+ "roberto-carlos-roberto-carlos-460": {
+  "episode": "T01E15: Roberto Carlos - Roberto Carlos (1970)",
+  "url": "https://podcasts.apple.com/br/podcast/t01e15-roberto-carlos-roberto-carlos-1970/id1530449093?i=1000502449063&uo=4",
+  "date": "2020-12-15"
+ },
+ "roberto-carlos-roberto-carlos-472": {
   "episode": "T03E16: Roberto Carlos - Roberto Carlos (1971)",
   "url": "https://podcasts.apple.com/br/podcast/t03e16-roberto-carlos-roberto-carlos-1971/id1530449093?i=1000544132119&uo=4",
   "date": "2021-12-06"
@@ -199,6 +219,21 @@
   "url": "https://podcasts.apple.com/br/podcast/t02e11-whos-next-the-who-1971/id1530449093?i=1000521171849&uo=4",
   "date": "2021-05-10"
  },
+ "cassia-eller-acustico-mtv": {
+  "episode": "T02E10: Acústico MTV - Cássia Eller (2001)",
+  "url": "https://podcasts.apple.com/br/podcast/t02e10-ac%C3%BAstico-mtv-c%C3%A1ssia-eller-2001/id1530449093?i=1000519925322&uo=4",
+  "date": "2021-05-03"
+ },
+ "capital-inicial-acustico-mtv": {
+  "episode": "T02E10: Acústico MTV - Cássia Eller (2001)",
+  "url": "https://podcasts.apple.com/br/podcast/t02e10-ac%C3%BAstico-mtv-c%C3%A1ssia-eller-2001/id1530449093?i=1000519925322&uo=4",
+  "date": "2021-05-03"
+ },
+ "kid-abelha-acustico-mtv": {
+  "episode": "T02E10: Acústico MTV - Cássia Eller (2001)",
+  "url": "https://podcasts.apple.com/br/podcast/t02e10-ac%C3%BAstico-mtv-c%C3%A1ssia-eller-2001/id1530449093?i=1000519925322&uo=4",
+  "date": "2021-05-03"
+ },
  "metallica-black-album": {
   "episode": "T02E08: Metallica – Metallica (1991)",
   "url": "https://podcasts.apple.com/br/podcast/t02e08-metallica-metallica-1991/id1530449093?i=1000517943394&uo=4",
@@ -219,12 +254,32 @@
   "url": "https://podcasts.apple.com/br/podcast/t02e05-rubber-soul-beatles-1965/id1530449093?i=1000514917432&uo=4",
   "date": "2021-03-29"
  },
+ "marisa-monte-mais": {
+  "episode": "T02E04:  Mais - Marisa Monte (1991)",
+  "url": "https://podcasts.apple.com/br/podcast/t02e04-mais-marisa-monte-1991/id1530449093?i=1000513984725&uo=4",
+  "date": "2021-03-22"
+ },
+ "raul-seixas-gita": {
+  "episode": "T02E02: Gita - Raul Seixas (1974)",
+  "url": "https://podcasts.apple.com/br/podcast/t02e02-gita-raul-seixas-1974/id1530449093?i=1000512123979&uo=4",
+  "date": "2021-03-08"
+ },
  "legiao-urbana-dois": {
   "episode": "T02E01: Dois - Legião Urbana (1986)",
   "url": "https://podcasts.apple.com/br/podcast/t02e01-dois-legi%C3%A3o-urbana-1986/id1530449093?i=1000511194576&uo=4",
   "date": "2021-02-25"
  },
  "tim-maia-tim-maia": {
+  "episode": "T01E13: Tim Maia - Tim Maia (1970)",
+  "url": "https://podcasts.apple.com/br/podcast/t01e13-tim-maia-tim-maia-1970/id1530449093?i=1000500914011&uo=4",
+  "date": "2020-12-01"
+ },
+ "tim-maia-tim-maia-br": {
+  "episode": "T01E13: Tim Maia - Tim Maia (1970)",
+  "url": "https://podcasts.apple.com/br/podcast/t01e13-tim-maia-tim-maia-1970/id1530449093?i=1000500914011&uo=4",
+  "date": "2020-12-01"
+ },
+ "tim-maia-tim-maia-165": {
   "episode": "T01E13: Tim Maia - Tim Maia (1970)",
   "url": "https://podcasts.apple.com/br/podcast/t01e13-tim-maia-tim-maia-1970/id1530449093?i=1000500914011&uo=4",
   "date": "2020-12-01"
@@ -263,6 +318,16 @@
   "episode": "T01E05: Remain in Light - Talking Heads (1980)",
   "url": "https://podcasts.apple.com/br/podcast/t01e05-remain-in-light-talking-heads-1980/id1530449093?i=1000493728975&uo=4",
   "date": "2020-10-06"
+ },
+ "rita-lee-rita-lee": {
+  "episode": "T01E04: Rita Lee - Rita Lee [\"Lança Perfume\"] (1980)",
+  "url": "https://podcasts.apple.com/br/podcast/t01e04-rita-lee-rita-lee-lan%C3%A7a-perfume-1980/id1530449093?i=1000492904665&uo=4",
+  "date": "2020-09-29"
+ },
+ "rita-lee-rita-lee-br": {
+  "episode": "T01E04: Rita Lee - Rita Lee [\"Lança Perfume\"] (1980)",
+  "url": "https://podcasts.apple.com/br/podcast/t01e04-rita-lee-rita-lee-lan%C3%A7a-perfume-1980/id1530449093?i=1000492904665&uo=4",
+  "date": "2020-09-29"
  },
  "santana-abraxas": {
   "episode": "T01E03: Abraxas - Santana",

@@ -117,7 +117,7 @@ export function cleanTitle(name: string): string {
 /** Deluxe editions append demos/live takes after the original album; keep the original running order. */
 // "live" only as a recording marker: "(Live)", "Live at/in/from" (not "I Don't Live Today").
 const EXTRA =
-  /\b(demo|bonus|alternate|outtake|rehearsal|instrumental|session|take \d|early version|rough mix|remix)\b|\(live\b|\blive (at|in|from)\b|- live\b/i;
+  /\b(demo|bonus|alternate|outtake|rehearsal|instrumental|session|take \d|early version|rough mix|remix)\b|\(live\b|\blive (at|in|from)\b|- live\b|\(ao vivo\b|- ao vivo\b|faixa bônus|bônus/i;
 
 function tsEntry(a: Album): string {
   const keys = ['id', 'list', 'rank', 'title', 'artist', 'year', 'label', 'genre', 'tagline', 'previewTrack'] as const;
@@ -154,6 +154,15 @@ async function resolve(row: Row) {
   for (const c of candidates.slice(0, 4)) {
     if (!c.collectionId) continue;
     tracks = await tracklist(c.collectionId);
+    // A later live re-recording with the same title is not the album on the list
+    // (the store sometimes has only "Angela Ro Ro (Ao Vivo)" songs under "Angela Ro Ro").
+    const liveShare = tracks.filter((t) => /\((ao vivo|live)\b|- (ao vivo|live)\b/i.test(t.trackName ?? '')).length / (tracks.length || 1);
+    const released = Number(c.releaseDate?.slice(0, 4));
+    const liveTitle = /\b(vivo|live|unplugged|show|acústico|ao vivo)\b/i.test(row.title);
+    if (liveShare >= 0.5 && released > row.year + 3 && !liveTitle) {
+      tracks = [];
+      continue;
+    }
     if (tracks.length) {
       coll = c;
       break;

@@ -112,7 +112,7 @@
         <span class="kicker">${'★'.repeat(a.stars)} ${esc(a.rarityLabel.toUpperCase())} · #${a.rank} DE 500</span>
         <div class="title ${a.title.length > 34 ? 'long' : ''}">${esc(a.title)}</div>
         <div class="artist">${esc(a.artist)} · ${a.year}</div>
-        <div class="note">${esc(a.tagline || 'Abra pacotes e descubra os 500 maiores discos de todos os tempos.')}</div>
+        <div class="note">${esc(a.tagline || (a.list === 'br' ? 'Abra pacotes e descubra os 500 maiores álbuns brasileiros de todos os tempos.' : 'Abra pacotes e descubra os 500 maiores discos de todos os tempos.'))}</div>
       </div>
       <div class="stripe"><span>${a.list === 'br' ? 'Um dos 500 maiores álbuns brasileiros · Discoteca Básica' : 'Um dos 500 maiores discos da Rolling Stone'}</span><b>LTMLEO.GITHUB.IO/DISK-DISCOVERY</b></div>`;
   };
