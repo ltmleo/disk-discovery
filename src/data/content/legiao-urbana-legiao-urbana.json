@@ -1,7 +1,22 @@
 {
+  "history": [
+    "No início dos anos 1980, Renato Russo era amigo dos Paralamas do Sucesso, e o primeiro disco deles incluiria \"Química\", uma faixa dele. Jorge Davidson, da EMI-Odeon, ouviu a música, quis conhecer a Legião Urbana e, ao virar diretor artístico, fez dela a primeira banda que contratou.",
+    "Gravado entre outubro e dezembro de 1984 e lançado em 2 de janeiro de 1985, o disco teve \"Será\", \"Geração Coca-Cola\" e \"Ainda É Cedo\" entre os grandes sucessos de rádio do país. Vendeu 550 mil cópias."
+  ],
+  "trivia": [
+    "Todas as faixas, menos \"Por Enquanto\", já estavam prontas antes das gravações.",
+    "O clipe de \"Será\" foi gravado em maio de 1985 na casa noturna Rose Bom Bom, em São Paulo.",
+    "A capa é de Ricardo Leite, a arte do encarte de Renato Russo e os desenhos do baterista Marcelo Bonfá.",
+    "Ficou em 40º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
-      "title": "Será"
+      "title": "Será",
+      "note": "A primeira música de trabalho, com clipe gravado em São Paulo."
     },
     {
       "title": "A Dança"
@@ -31,7 +46,8 @@
       "title": "Teorema"
     },
     {
-      "title": "Por Enquanto"
+      "title": "Por Enquanto",
+      "note": "A única faixa que ainda não estava pronta quando as gravações começaram."
     }
   ]
 }

@@ -1,4 +1,11 @@
 {
+  "history": [
+    "A Dança da Solidão é o quinto álbum de estúdio do sambista carioca Paulinho da Viola, lançado em 1972."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/A_Dan%C3%A7a_da_Solid%C3%A3o"
+  ],
   "tracks": [
     {
       "title": "Guardei Minha Viola"

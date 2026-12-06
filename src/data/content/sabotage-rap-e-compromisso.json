@@ -1,10 +1,23 @@
 {
+  "history": [
+    "Rap É Compromisso! é o primeiro álbum de Sabotage e o único lançado em vida. Saiu em 2000 pela Cosa Nostra, gravadora ligada aos Racionais MC's, com produção de Tejo Damasceno, Daniel Ganjaman, Zegon e DJ Cia, e levou oito meses para ficar pronto.",
+    "Tem participações de Negra Li, Black Alien, Sombra e Bastardo, Cascão, Rappin' Hood, Potencial 3, RZO e Chorão, do Charlie Brown Jr. É considerado um dos álbuns mais importantes da história do rap no Brasil."
+  ],
+  "trivia": [
+    "Mariana Ximenes e Paulo Miklos fazem vocais adicionais.",
+    "A faixa-título sampleia \"Diamonds Are Forever\", na voz de Shirley Bassey, e \"Na Zona Sul\" usa \"It's Too Late\", dos Stylistics."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Rap_%C3%89_Compromisso!"
+  ],
   "tracks": [
     {
       "title": "Introdução"
     },
     {
-      "title": "Rap É Compromisso (feat. Negra Li)"
+      "title": "Rap É Compromisso (feat. Negra Li)",
+      "note": "Sampleia \"Diamonds Are Forever\", de Shirley Bassey."
     },
     {
       "title": "Um Bom Lugar (feat. Black Alien)"
@@ -31,7 +44,8 @@
       "title": "País de Fome (feat. Negro Util, Helião & DJ Cia)"
     },
     {
-      "title": "Cantando pro Santo (feat. Chorão)"
+      "title": "Cantando pro Santo (feat. Chorão)",
+      "note": "Com Chorão, do Charlie Brown Jr."
     }
   ]
 }

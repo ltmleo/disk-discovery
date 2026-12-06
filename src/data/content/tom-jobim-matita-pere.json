@@ -1,4 +1,14 @@
 {
+  "history": [
+    "Matita Perê é um álbum de Antônio Carlos Jobim lançado em 1973."
+  ],
+  "trivia": [
+    "Ficou em 83º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil e em 97º na votação do Discoteca Básica."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Matita_Per%C3%AA_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
       "title": "Águas de Março"

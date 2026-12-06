@@ -1,10 +1,20 @@
 {
+  "history": [
+    "Jards Macalé tinha acabado de trabalhar como diretor musical de Transa, de Caetano Veloso, gravado em Londres com Tutty Moreno e Lanny Gordin. O disco rendeu uma briga entre os dois: Macalé se sentiu desprezado por não aparecer na ficha técnica. De volta ao Brasil, reuniu Tutty e Lanny para seu primeiro LP solo, lançado pela Phonogram em 1972. O trio assina os arranjos e toca em todas as faixas.",
+    "A censura atrapalhou: \"Revendo Amigos\", com letra de Capinam, foi revisada doze vezes até ser aprovada. Melancólico, o disco inaugura um pós-tropicalismo de \"fossa\", no extremo oposto do clima festivo do Acabou Chorare, lançado no mesmo ano.",
+    "Vendeu pouco e saiu de circulação, e a Phonogram rescindiu o contrato. Desempregado, Macalé reuniu artistas no ano seguinte para gravar Banquete dos Mendigos."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Jards_Macal%C3%A9_(disco_de_1972)"
+  ],
   "tracks": [
     {
       "title": "Farinha do Desprezo"
     },
     {
-      "title": "Vapor Barato / Revendo Amigos"
+      "title": "Vapor Barato / Revendo Amigos",
+      "note": "\"Revendo Amigos\", com letra de Capinam, revisada doze vezes até passar pela censura."
     },
     {
       "title": "Mal Secreto"

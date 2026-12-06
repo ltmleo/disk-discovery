@@ -1,4 +1,15 @@
 {
+  "history": [
+    "Todos os Olhos é um álbum de Tom Zé lançado em 1973, um dos dois que ele gravou nos anos 1970, ao lado de Estudando o Samba.",
+    "Mesmo inserido na Tropicália, foi considerado experimental demais e levou Tom Zé ao esquecimento pela mídia e pelo público. Só no fim dos anos 2000 o disco passou a ter reconhecimento."
+  ],
+  "trivia": [
+    "O conceito da capa é do poeta Décio Pignatari, amigo de Tom Zé, pensado como uma afronta à censura da ditadura."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Todos_os_Olhos"
+  ],
   "tracks": [
     {
       "title": "Complexo de épico"

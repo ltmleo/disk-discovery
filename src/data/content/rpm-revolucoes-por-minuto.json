@@ -1,4 +1,17 @@
 {
+  "history": [
+    "Revoluções por Minuto é o álbum de estreia do RPM, lançado pelo selo Epic em maio de 1985. \"Louras Geladas\" e a faixa-título já tinham saído num EP em 1984, gravadas com caixa de ritmos: o primeiro baterista, Junior Moreno, teve de deixar a banda por ter apenas 14 anos.",
+    "O disco deu ao grupo enorme prestígio em todo o país, com os sucessos \"Olhar 43\", \"Louras Geladas\", \"Rádio Pirata\" e \"A Cruz e a Espada\"."
+  ],
+  "trivia": [
+    "A capa, de Alex Flemming, usa fotolitos e serigrafias sobre foto de Rui Mendes; as linhas são fósforos embebidos em tinta. A gravadora não queria, mas a banda convenceu.",
+    "O baterista Paulo Pagni, que entrou durante as gravações, ficou fora da capa: segundo Paulo Ricardo, por uma \"revolta\" da banda contra bateristas depois que Charles Gavin a trocou pelos Titãs.",
+    "Ficou em 99º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%B5es_por_Minuto"
+  ],
   "tracks": [
     {
       "title": "Rádio Pirata (Ao Vivo)"
@@ -16,7 +29,8 @@
       "title": "A Fúria do Sexo Frágil Contra o Dragão da Maldade"
     },
     {
-      "title": "Louras Geladas"
+      "title": "Louras Geladas",
+      "note": "Já tinha saído num EP de 1984, gravada com caixa de ritmos."
     },
     {
       "title": "Liberdade / Guerra Fria"

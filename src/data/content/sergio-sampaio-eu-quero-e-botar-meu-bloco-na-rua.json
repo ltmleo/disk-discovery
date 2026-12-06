@@ -1,4 +1,16 @@
 {
+  "history": [
+    "Em 1971, Sérgio Sampaio participou do álbum Sociedade da Grã-Ordem Kavernista com Raul Seixas, Míriam Batucada e Edy Star. No Festival Internacional da Canção de 1972, apresentou \"Eu Quero É Botar Meu Bloco na Rua\": não venceu, mas a música entrou no compacto das melhores do festival, que vendeu mais de 500 mil cópias, e virou o maior sucesso do carnaval de 1973.",
+    "O primeiro álbum solo, lançado pela Philips em 1973 com o mesmo título, tem só composições próprias, exceto \"Cala a Boca, Zebedeu\", que o pai dele, o maestro Raul Gonçalves Sampaio, compôs em 1963. Com Wilson das Neves, Ivan Conti, Alex Malheiros e Renato Piau, o disco passeia por blues, samba, marchinha, choro e bolero, com críticas à Tropicália."
+  ],
+  "trivia": [
+    "A vinheta que encerra o disco homenageia Raul Seixas, responsável pela produção.",
+    "A entrada de Sampaio na Philips foi influenciada pelo parceiro Raul Seixas."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Eu_Quero_%C3%89_Botar_Meu_Bloco_na_Rua"
+  ],
   "tracks": [
     {
       "title": "Lero E Leros E Boleros"
@@ -7,7 +19,8 @@
       "title": "Filme De Terror"
     },
     {
-      "title": "Cala A Boca Zebedeu"
+      "title": "Cala A Boca Zebedeu",
+      "note": "Composta em 1963 pelo pai de Sérgio, o maestro Raul Gonçalves Sampaio."
     },
     {
       "title": "Pobre Meu Pai"
@@ -31,7 +44,8 @@
       "title": "Odete"
     },
     {
-      "title": "Eu Quero É Botar Meu Bloco Na Rua"
+      "title": "Eu Quero É Botar Meu Bloco Na Rua",
+      "note": "Apresentada no FIC de 1972; virou o maior sucesso do carnaval de 1973."
     },
     {
       "title": "Raulzito Seixas"

@@ -1,10 +1,25 @@
 {
+  "history": [
+    "Depois de vender mais de 200 mil cópias do primeiro álbum e ganhar prêmios de revelação de 1970, Tim Maia passou a ter liberdade criativa total na gravadora. Para o segundo disco, lançado pela Polydor em 1971, trocou os estúdios da CBD pelo Somil, em Botafogo.",
+    "A banda foi praticamente a mesma, com uma troca na guitarra: saiu Cassiano e entraram Hyldon e Paulinho Guitarra, com 17 e 16 anos. O disco vendeu muito e trouxe dois dos maiores sucessos de Tim: o samba-soul \"Não Quero Dinheiro (Só Quero Amar)\" e \"Você\"."
+  ],
+  "trivia": [
+    "O grupo As Gatas faz o coro na faixa de maior sucesso.",
+    "\"A Festa do Santo Reis\", que abre o disco, mistura baião e soul na mesma levada de \"Coroné Antônio Bento\".",
+    "\"Salve Nossa Senhora\" é de Carlos Imperial e Eduardo Araújo."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Tim_Maia_(%C3%A1lbum_de_1971)"
+  ],
   "tracks": [
     {
-      "title": "A Festa Do Santo Reis"
+      "title": "A Festa Do Santo Reis",
+      "note": "Baião e soul na mesma levada de \"Coroné Antônio Bento\"."
     },
     {
-      "title": "Não Quero Dinheiro (Só Quero Amar)"
+      "title": "Não Quero Dinheiro (Só Quero Amar)",
+      "note": "O samba-soul que puxou as vendas, com o coro de As Gatas."
     },
     {
       "title": "Salve Nossa Senhora"

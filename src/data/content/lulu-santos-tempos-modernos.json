@@ -1,7 +1,19 @@
 {
+  "history": [
+    "Tempos Modernos é o álbum de estreia de Lulu Santos, lançado em 1982. Foi gravado nas sobras de horário de Gilberto Gil num estúdio da Zona Norte do Rio, graças ao amigo Liminha, ex-baixista dos Mutantes.",
+    "O disco traz \"Tempos Modernos\", que ganhou clipe no Fantástico, \"De Repente Califórnia\", \"Scarlet Moon\", parceria com Rita Lee, \"Tudo com Você\", \"Areias Escaldantes\", \"Tesouros da Juventude\" e \"De Leve\", versão de Gil e Rita Lee para \"Get Back\", dos Beatles."
+  ],
+  "trivia": [
+    "É um dos quatro discos de Lulu entre os 500 da votação do Discoteca Básica."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Tempos_Modernos_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
-      "title": "Tempos modernos"
+      "title": "Tempos modernos",
+      "note": "Ganhou clipe exibido no Fantástico."
     },
     {
       "title": "Tudo com você"

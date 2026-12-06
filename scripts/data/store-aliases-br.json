@@ -1,122 +1,125 @@
 {
- "4": {
-  "collectionId": 281165288,
-  "_note": "a loja chama a estreia de 1973 de 'A Volta de Secos & Molhados'"
- },
- "7": {
-  "artist": "Vários intérpretes",
-  "title": "Tropicália Ou Panis Et Circensis"
- },
- "64": {
-  "collectionId": 1844590126,
-  "_note": "BR: Antônio Carlos Jobim – The Composer Of Desafinado, Plays (1963, 12 faixas)"
- },
- "72": {
-  "collectionId": 1443595653,
-  "_note": "BR: Angela Ro Ro – Angela Roro (1979, 12 faixas)"
- },
- "79": {
-  "collectionId": 1484688152,
-  "_note": "BR: Antônio Carlos Jobim – Wave (1967, 10 faixas)"
- },
- "97": {
-  "collectionId": 1443810650,
-  "_note": "BR: Antônio Carlos Jobim – Matita Perê (1972, 8 faixas)"
- },
- "136": {
-  "collectionId": 302108842,
-  "_note": "BR: Antônio Carlos Jobim – Urubu (1976, 8 faixas)"
- },
- "152": {
-  "collectionId": 1549697811,
-  "_note": "BR: Caetano Veloso, Gal Costa, Gilberto Gil & Maria Bethânia – Doces Bárbaros (1976, 18 faixas)"
- },
- "195": {
-  "collectionId": 485779695,
-  "_note": "BR: Inocentes – Pânico em S.P. (1986, 12 faixas)"
- },
- "200": {
-  "collectionId": 1488043579,
-  "_note": "BR: Sá, Rodrix & Guarabyra – Passado Presente Futuro (1972, 12 faixas)"
- },
- "222": {
-  "collectionId": 401710529,
-  "_note": "US: Deodato – Prelude (CTI Records 40th Anniversary Edition) (1972, 6 faixas)"
- },
- "231": {
-  "collectionId": 394277479,
-  "_note": "BR: Antônio Carlos Jobim – Stone Flower (CTI Records 40th Anniversary Edition) (1970, 10 faixas)"
- },
- "266": {
-  "collectionId": 1442223942,
-  "_note": "BR: Dorival Caymmi – Eu Vou Pra Maracangalha (1957, 8 faixas)"
- },
- "274": {
-  "collectionId": 1443121142,
-  "_note": "BR: Antônio Carlos Jobim – Passarim (1987, 13 faixas)"
- },
- "283": {
-  "collectionId": 1471582912,
-  "_note": "BR: Eduardo Dusek – Cantando No Banheiro (1983, 10 faixas)"
- },
- "311": {
-  "collectionId": 713399925,
-  "_note": "BR: Antônio Carlos Jobim & Vinicius de Moraes – Orfeu da Conceição (1956, 7 faixas)"
- },
- "350": {
-  "collectionId": 723950189,
-  "_note": "BR: Toni Tornado – Toni Tornado (1972, 11 faixas)"
- },
- "417": {
-  "collectionId": 1440617085,
-  "_note": "BR: Vários Intérpretes – Brazilian Nuggets: Back From The Jungle (Vol. 1) (2011, 18 faixas)"
- },
- "423": {
-  "collectionId": 1443598045,
-  "_note": "BR: Vários intérpretes – A Arca de Noé (Remasterizado) (1980, 14 faixas)"
- },
- "10": {
-  "collectionId": 1438430508,
-  "_note": "Elis Regina & Antônio Carlos Jobim – Elis & Tom (1974); sem isto casava com 'Elis' (1974)"
- },
- "20": {
-  "collectionId": 1424738333,
-  "_note": "Tim Maia – Tim Maia 1970; sem isto casava com o 'Tim Maia' de 1971"
- },
- "55": {
-  "collectionId": 1443594176,
-  "_note": "Rita Lee (1980, Lança Perfume); casava com o Rita Lee de 1979"
- },
- "59": {
-  "collectionId": 1443858288,
-  "_note": "a loja chama 'Gal' (1969) de 'Gal Costa'; casava com uma coletânea"
- },
- "62": {
-  "collectionId": 1576811183,
-  "_note": "Gilberto Gil (1968); casava com o de 1969"
- },
- "121": {
-  "collectionId": 1443548010,
-  "_note": "Caetano Veloso (1969), só existe a edição Remixed; casava com o de 1968"
- },
- "269": {
-  "collectionId": 1442326247,
-  "_note": "Adoniran Barbosa (1975); casava com o de 1974"
- },
- "48": {
-  "collectionId": 648699403,
-  "_note": "a loja chama de 'Em Ritmo de Aventura (Remasterizado)'; casava com o Roberto Carlos de 1971"
- },
- "49": {
-  "none": true,
-  "_note": "a estreia de 1969 não está na loja (só coletâneas); a edição 'Gal Costa' da loja é o disco 'Gal'"
- },
- "27": {
-  "collectionId": 1455936136,
-  "_note": "a loja chama de 'Racional, Vol. 1'; casava com o Tim Maia de 1976"
- },
- "63": {
-  "collectionId": 1455938163,
-  "_note": "a loja chama de 'Racional, Vol. 2'; casava com o Tim Maia de 1976"
- }
+  "4": {
+    "collectionId": 281165288,
+    "_note": "a loja chama a estreia de 1973 de 'A Volta de Secos & Molhados'"
+  },
+  "7": {
+    "artist": "Vários intérpretes",
+    "title": "Tropicália Ou Panis Et Circensis"
+  },
+  "64": {
+    "collectionId": 1844590126,
+    "_note": "BR: Antônio Carlos Jobim – The Composer Of Desafinado, Plays (1963, 12 faixas)"
+  },
+  "72": {
+    "collectionId": 1443595653,
+    "_note": "BR: Angela Ro Ro – Angela Roro (1979, 12 faixas)"
+  },
+  "79": {
+    "collectionId": 1484688152,
+    "_note": "BR: Antônio Carlos Jobim – Wave (1967, 10 faixas)"
+  },
+  "97": {
+    "collectionId": 1443810650,
+    "_note": "BR: Antônio Carlos Jobim – Matita Perê (1972, 8 faixas)"
+  },
+  "136": {
+    "collectionId": 302108842,
+    "_note": "BR: Antônio Carlos Jobim – Urubu (1976, 8 faixas)"
+  },
+  "152": {
+    "collectionId": 1549697811,
+    "_note": "BR: Caetano Veloso, Gal Costa, Gilberto Gil & Maria Bethânia – Doces Bárbaros (1976, 18 faixas)"
+  },
+  "195": {
+    "collectionId": 485779695,
+    "_note": "BR: Inocentes – Pânico em S.P. (1986, 12 faixas)"
+  },
+  "200": {
+    "collectionId": 1488043579,
+    "_note": "BR: Sá, Rodrix & Guarabyra – Passado Presente Futuro (1972, 12 faixas)"
+  },
+  "222": {
+    "collectionId": 401710529,
+    "_note": "US: Deodato – Prelude (CTI Records 40th Anniversary Edition) (1972, 6 faixas)"
+  },
+  "231": {
+    "collectionId": 394277479,
+    "_note": "BR: Antônio Carlos Jobim – Stone Flower (CTI Records 40th Anniversary Edition) (1970, 10 faixas)"
+  },
+  "266": {
+    "collectionId": 1442223942,
+    "_note": "BR: Dorival Caymmi – Eu Vou Pra Maracangalha (1957, 8 faixas)"
+  },
+  "274": {
+    "collectionId": 1443121142,
+    "_note": "BR: Antônio Carlos Jobim – Passarim (1987, 13 faixas)"
+  },
+  "283": {
+    "collectionId": 1471582912,
+    "_note": "BR: Eduardo Dusek – Cantando No Banheiro (1983, 10 faixas)"
+  },
+  "311": {
+    "collectionId": 713399925,
+    "_note": "BR: Antônio Carlos Jobim & Vinicius de Moraes – Orfeu da Conceição (1956, 7 faixas)"
+  },
+  "350": {
+    "collectionId": 723950189,
+    "_note": "BR: Toni Tornado – Toni Tornado (1972, 11 faixas)"
+  },
+  "417": {
+    "collectionId": 1440617085,
+    "_note": "BR: Vários Intérpretes – Brazilian Nuggets: Back From The Jungle (Vol. 1) (2011, 18 faixas)"
+  },
+  "423": {
+    "collectionId": 1443598045,
+    "_note": "BR: Vários intérpretes – A Arca de Noé (Remasterizado) (1980, 14 faixas)"
+  },
+  "10": {
+    "collectionId": 1438430508,
+    "_note": "Elis Regina & Antônio Carlos Jobim – Elis & Tom (1974); sem isto casava com 'Elis' (1974)"
+  },
+  "20": {
+    "collectionId": 1424738333,
+    "_note": "Tim Maia – Tim Maia 1970; sem isto casava com o 'Tim Maia' de 1971"
+  },
+  "55": {
+    "collectionId": 1443594176,
+    "_note": "Rita Lee (1980, Lança Perfume); casava com o Rita Lee de 1979"
+  },
+  "59": {
+    "collectionId": 1443858288,
+    "_note": "a loja chama 'Gal' (1969) de 'Gal Costa'; casava com uma coletânea"
+  },
+  "62": {
+    "collectionId": 1576811183,
+    "_note": "Gilberto Gil (1968); casava com o de 1969"
+  },
+  "121": {
+    "collectionId": 1443548010,
+    "_note": "Caetano Veloso (1969), só existe a edição Remixed; casava com o de 1968"
+  },
+  "269": {
+    "collectionId": 1442326247,
+    "_note": "Adoniran Barbosa (1975); casava com o de 1974"
+  },
+  "48": {
+    "collectionId": 648699403,
+    "_note": "a loja chama de 'Em Ritmo de Aventura (Remasterizado)'; casava com o Roberto Carlos de 1971"
+  },
+  "49": {
+    "none": true,
+    "_note": "a estreia de 1969 não está na loja (só coletâneas); a edição 'Gal Costa' da loja é o disco 'Gal'"
+  },
+  "27": {
+    "collectionId": 1455936136,
+    "_note": "a loja chama de 'Racional, Vol. 1'; casava com o Tim Maia de 1976"
+  },
+  "63": {
+    "collectionId": 1455938163,
+    "_note": "a loja chama de 'Racional, Vol. 2'; casava com o Tim Maia de 1976"
+  },
+  "172": {
+    "collectionId": 723467178
+  }
 }

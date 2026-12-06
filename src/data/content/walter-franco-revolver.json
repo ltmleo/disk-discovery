@@ -1,4 +1,11 @@
 {
+  "history": [
+    "Revolver é o segundo álbum de estúdio de Walter Franco, lançado em 1975. É considerado um dos discos mais importantes de sua carreira e está na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Revolver_(%C3%A1lbum_de_Walter_Franco)"
+  ],
   "tracks": [
     {
       "title": "Feito Gente"

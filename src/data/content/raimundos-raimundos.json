@@ -1,4 +1,16 @@
 {
+  "history": [
+    "Os Raimundos nasceram em Brasília em 1987, com os vizinhos Digão e Rodolfo Abrantes tocando covers dos Ramones. Logo passaram a fazer versões punk do forrozeiro Zenilton, famoso pelas letras de duplo sentido, e a compor nesse estilo, que misturava punk e influência nordestina.",
+    "O disco de estreia saiu em 1994 pelo selo Banguela Records, criado pelos Titãs com Carlos Eduardo Miranda, que produziu o álbum no estúdio Be Bop, em São Paulo. Em meados de 1996 já tinha vendido cerca de 200 mil cópias."
+  ],
+  "trivia": [
+    "O primeiro clipe da banda foi \"Nêga Jurema\", dirigido por José Eduardo Belmonte; mesmo precário, disputou na MTV a vaga para representar o Brasil nos EUA, vencida por \"Territory\", do Sepultura.",
+    "A demo de 1993 tinha \"Nêga Jurema\", \"Marujo\", \"Palhas do Coqueiro\" e \"Sanidade\"."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Raimundos_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
       "title": "Puteiro em João Pessoa"
@@ -19,7 +31,8 @@
       "title": "Carro Forte"
     },
     {
-      "title": "Nêga Jurema"
+      "title": "Nêga Jurema",
+      "note": "O primeiro clipe da banda, dirigido por José Eduardo Belmonte."
     },
     {
       "title": "Deixe de Fumar (Cachimbo da Mulher)"

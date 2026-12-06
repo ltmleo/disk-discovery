@@ -488,6 +488,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Samba",
     previewTrack: "Roendo as Unhas",
+    tagline: "O sexto disco de Paulinho da Viola.",
   },
   {
     id: "lulu-santos-tempos-modernos",
@@ -499,6 +500,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Rock",
     previewTrack: "Tempos modernos",
+    tagline: "Gravado nas sobras de horário de Gilberto Gil: a estreia de Lulu Santos.",
   },
   {
     id: "joao-donato-quem-e-quem",
@@ -510,6 +512,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "A Rã",
+    tagline: "Depois de dez anos nos EUA, João Donato volta ao Rio e canta pela primeira vez.",
   },
   {
     id: "rpm-revolucoes-por-minuto",
@@ -521,6 +524,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Olhar 43",
+    tagline: "Olhar 43, Louras Geladas, Rádio Pirata: a estreia que fez do RPM um fenômeno.",
   },
   {
     id: "cassiano-cuban-soul-18-kilates",
@@ -532,6 +536,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Pop",
     previewTrack: "A Lua E Eu",
+    tagline: "Coleção, A Lua e Eu, Onda: o soul brasileiro de Cassiano em nove faixas.",
   },
   {
     id: "legiao-urbana-legiao-urbana",
@@ -543,6 +548,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Rock",
     previewTrack: "Será",
+    tagline: "Será, Geração Coca-Cola, Ainda É Cedo: a estreia da Legião Urbana.",
   },
   {
     id: "gilberto-gil-ogum-xango",
@@ -552,6 +558,7 @@ export const RARE_BR: Album[] = [
     artist: "Gilberto Gil e Jorge Ben Jor",
     year: 1975,
     label: "",
+    tagline: "Gil e Jorge Ben improvisam juntos: quatro faixas com mais de dez minutos.",
   },
   {
     id: "tim-maia-tim-maia-br",
@@ -563,6 +570,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Não Quero Dinheiro (Só Quero Amar)",
+    tagline: "\"Não Quero Dinheiro\" e \"Você\": Tim Maia com liberdade total no segundo disco.",
   },
   {
     id: "tom-ze-todos-os-olhos",
@@ -574,6 +582,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Augusta, Angélica e Consolação",
+    tagline: "Experimental demais para 1973, Tom Zé só foi reconhecido décadas depois.",
   },
   {
     id: "marcelo-d2-a-procura-da-batida-perfeita",
@@ -585,6 +594,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Hip-hop",
     previewTrack: "Qual é?",
+    tagline: "Samba e hip hop, com o filho Stephan e will.i.am: D2 em busca da batida perfeita.",
   },
   {
     id: "walter-franco-revolver",
@@ -596,6 +606,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Feito Gente",
+    tagline: "O segundo disco de Walter Franco.",
   },
   {
     id: "paulinho-da-viola-a-danca-da-solidao",
@@ -607,6 +618,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Samba",
     previewTrack: "Dança Da Solidão",
+    tagline: "O quinto disco de Paulinho da Viola.",
   },
   {
     id: "jards-macale-jards-macale",
@@ -618,6 +630,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Farinha do Desprezo",
+    tagline: "De volta de Londres, Macalé inaugura o pós-tropicalismo na \"fossa\".",
   },
   {
     id: "sergio-sampaio-eu-quero-e-botar-meu-bloco-na-rua",
@@ -629,6 +642,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Eu Quero É Botar Meu Bloco Na Rua",
+    tagline: "O maior sucesso do carnaval de 1973 vira disco, produzido por Raul Seixas.",
   },
   {
     id: "raimundos-raimundos",
@@ -640,6 +654,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Rock",
     previewTrack: "Puteiro em João Pessoa",
+    tagline: "Ramones com forró de duplo sentido: a estreia dos Raimundos, pelo selo dos Titãs.",
   },
   {
     id: "os-mutantes-jardim-eletrico",
@@ -651,6 +666,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Top Top",
+    tagline: "Cinco faixas de um disco para o exterior que só sairia em 2000.",
   },
   {
     id: "joao-bosco-caca-a-raposa",
@@ -662,6 +678,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "De Frente Pro Crime",
+    tagline: "O Mestre-Sala dos Mares, De Frente pro Crime: crônicas de Aldir Blanc na voz de João Bosco.",
   },
   {
     id: "guilherme-arantes-guilherme-arantes",
@@ -673,6 +690,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Meu Mundo e Nada Mais",
+    tagline: "A estreia de Guilherme Arantes, com \"Meu Mundo e Nada Mais\".",
   },
   {
     id: "sabotage-rap-e-compromisso",
@@ -684,6 +702,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Hip-hop",
     previewTrack: "Rap É Compromisso (feat. Negra Li)",
+    tagline: "O único disco que Sabotage lançou em vida, um dos mais importantes do rap brasileiro.",
   },
   {
     id: "maria-bethania-alibi",
@@ -695,6 +714,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "O Meu Amor",
+    tagline: "O primeiro disco de uma cantora brasileira a chegar a 900 mil cópias.",
   },
   {
     id: "robson-jorge-robson-jorge-and-lincoln-olivetti",
@@ -706,6 +726,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Pra Lhe Fazer Feliz",
+    tagline: "Os arquitetos do som da MPB dos anos 80 em seu único disco juntos.",
   },
   {
     id: "os-tincoas-os-tincoas",
@@ -717,6 +738,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Deixa A Gira Girá",
+    tagline: "Os Tincoãs trocam o bolero pelas cantigas de candomblé.",
   },
   {
     id: "martinho-da-vila-canta-canta-minha-gente",
@@ -726,6 +748,7 @@ export const RARE_BR: Album[] = [
     artist: "Martinho da Vila",
     year: 1974,
     label: "",
+    tagline: "O samba de Martinho que virou enredo da Vila Isabel.",
   },
   {
     id: "tribalistas-tribalistas",
@@ -737,6 +760,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Velha Infância",
+    tagline: "Uma visita de dois dias virou uma semana, 13 canções e 3 milhões de discos.",
   },
   {
     id: "tom-jobim-composer-of-desafinado-plays",
@@ -772,6 +796,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Jazz",
     previewTrack: "Wave",
+    tagline: "Bossa nova com a elite do jazz americano e uma girafa na capa.",
   },
   {
     id: "tom-jobim-matita-pere",
@@ -783,6 +808,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Águas de Março",
+    tagline: "Tom Jobim em 1973.",
   },
   {
     id: "rita-lee-rita-lee",

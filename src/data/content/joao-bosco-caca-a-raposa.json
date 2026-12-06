@@ -1,13 +1,28 @@
 {
+  "history": [
+    "Caça à Raposa é o segundo álbum de João Bosco, lançado em 1975, com todas as letras de Aldir Blanc. Traz várias das canções que o tornaram conhecido, como \"O Mestre-Sala dos Mares\", \"De Frente pro Crime\", \"Dois pra Lá, Dois pra Cá\", \"Escadas da Penha\", \"Bodas de Prata\" e \"Kid Cavaquinho\". Boa parte das faixas foi regravada por Elis Regina.",
+    "As letras são crônicas do subúrbio e do Brasil da época. \"O Mestre-Sala dos Mares\" homenageia João Cândido, o Almirante Negro, líder da Revolta da Chibata de 1910, mesmo com versos alterados pela censura; \"De Frente pro Crime\" fala da violência urbana e de sua exploração; e \"Jardins da Infância\" ressignifica brincadeiras infantis no ambiente de repressão e tortura da ditadura."
+  ],
+  "trivia": [
+    "Saiu em CD em 1989.",
+    "Ficou em 92º lugar na votação dos 162 especialistas do Discoteca Básica."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Ca%C3%A7a_%C3%A0_Raposa_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
-      "title": "O Mestre Sala Dos Mares"
+      "title": "O Mestre Sala Dos Mares",
+      "note": "Homenagem a João Cândido, líder da Revolta da Chibata, com versos alterados pela censura."
     },
     {
-      "title": "De Frente Pro Crime"
+      "title": "De Frente Pro Crime",
+      "note": "A violência urbana e sua exploração."
     },
     {
-      "title": "Dois Pra Lá, Dois Pra Cá"
+      "title": "Dois Pra Lá, Dois Pra Cá",
+      "note": "Bolero de nostalgia amorosa, regravado por Elis Regina."
     },
     {
       "title": "Jardins Da Infância"

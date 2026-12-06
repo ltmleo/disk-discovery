@@ -1,4 +1,17 @@
 {
+  "history": [
+    "Wave é o quinto álbum de estúdio de Antônio Carlos Jobim, lançado pela A&M em 1967. Foi gravado nos Estados Unidos com músicos americanos, entre eles os trombonistas Urbie Green e Jimmy Cleveland, o flautista Jerome Richardson e o baixista Ron Carter.",
+    "Chegou ao 114º lugar na Billboard 200 e ao 5º entre os discos de jazz."
+  ],
+  "trivia": [
+    "A girafa da capa foi fotografada por Pete Turner em 1964 no Parque Nacional de Amboseli; ele nem pretendia fotografá-la, mas ela entrou no enquadramento.",
+    "Os tons de púrpura e vermelho já estavam na foto original e foram intensificados em laboratório.",
+    "A revista Guitar Player o incluiu entre os 40 maiores discos de guitarra de 1967; a Rolling Stone Brasil o pôs em 92º lugar."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Wave_(%C3%A1lbum_de_Ant%C3%B4nio_Carlos_Jobim)"
+  ],
   "tracks": [
     {
       "title": "Wave"

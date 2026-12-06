@@ -1,13 +1,26 @@
 {
+  "history": [
+    "Álibi é o oitavo álbum de estúdio de Maria Bethânia, lançado em 1978 pela Polygram/Philips. O título vem da canção homônima de Djavan, cujo single ganhou disco de ouro e vendeu mais de 785 mil cópias.",
+    "Foi o primeiro disco de uma cantora brasileira a chegar a 900 mil cópias vendidas. Coleciona sucessos como \"Sonho Meu\", com Gal Costa, \"O Meu Amor\", em dueto com Alcione, \"Ronda\", de Paulo Vanzolini, e \"Explode Coração\", de Gonzaguinha, talvez o maior sucesso da carreira de Bethânia."
+  ],
+  "trivia": [
+    "Ficou em 79º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/%C3%81libi"
+  ],
   "tracks": [
     {
       "title": "Diamante Verdadeiro"
     },
     {
-      "title": "Álibi"
+      "title": "Álibi",
+      "note": "De Djavan; o single vendeu mais de 785 mil cópias."
     },
     {
-      "title": "O Meu Amor"
+      "title": "O Meu Amor",
+      "note": "Em dueto com Alcione."
     },
     {
       "title": "A Voz De Uma Pessoa Vitoriosa"
@@ -16,13 +29,15 @@
       "title": "Ronda"
     },
     {
-      "title": "Explode Coração"
+      "title": "Explode Coração",
+      "note": "De Gonzaguinha; talvez o maior sucesso de Bethânia."
     },
     {
       "title": "Negue"
     },
     {
-      "title": "Sonho Meu"
+      "title": "Sonho Meu",
+      "note": "Com a participação de Gal Costa."
     },
     {
       "title": "De Todas As Maneiras"

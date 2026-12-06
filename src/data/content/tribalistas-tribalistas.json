@@ -1,4 +1,18 @@
 {
+  "history": [
+    "Arnaldo Antunes, Carlinhos Brown e Marisa Monte já colaboravam havia anos quando, em 2001, Marisa foi a Salvador gravar vocais para Paradeiro, de Arnaldo, produzido por Brown. A visita de dois dias virou uma semana, e nela os três compuseram 13 músicas, que decidiram gravar juntos.",
+    "As gravações aconteceram entre 8 e 24 de abril de 2002 no estúdio da casa de Marisa, no Rio, com produção dela, de Arnaldo, de Brown e de Alê Siqueira. O disco mistura pop, samba, bossa nova e a tropicália dos anos 1970, e foi lançado em 4 de novembro de 2002 pela Phonomotor, com distribuição da EMI.",
+    "Liderou a parada da IstoÉ Gente por 23 semanas seguidas, chegou ao primeiro lugar em Portugal e ao segundo na Itália, ganhou disco de diamante e vendeu mais de 3 milhões de cópias no mundo. Levou o Grammy Latino de melhor álbum pop contemporâneo em língua portuguesa."
+  ],
+  "trivia": [
+    "O trio quase não divulgou o disco: só algumas entrevistas e apresentações no Grammy Latino, em Miami, e na Arena de Verona, na Itália.",
+    "Margareth Menezes participa nos vocais e no violão de uma faixa, depois de visitar o trio no estúdio.",
+    "Dadi Carvalho e Cézar Mendes são os únicos outros músicos creditados."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Tribalistas_(%C3%A1lbum_de_2002)"
+  ],
   "tracks": [
     {
       "title": "Carnavália"
@@ -7,7 +21,8 @@
       "title": "Um a Um"
     },
     {
-      "title": "Velha Infância"
+      "title": "Velha Infância",
+      "note": "Segundo single; a música mais tocada no Brasil em 2003."
     },
     {
       "title": "Passe em Casa"
@@ -34,7 +49,8 @@
       "title": "Pecado É Lhe Deixar de Molho"
     },
     {
-      "title": "Já Sei Namorar"
+      "title": "Já Sei Namorar",
+      "note": "Primeiro single; chegou ao topo das rádios brasileiras e foi ouro na Itália."
     },
     {
       "title": "Tribalistas"

@@ -1,4 +1,11 @@
 {
+  "history": [
+    "Nervos de Aço é o sexto álbum de estúdio do sambista carioca Paulinho da Viola, lançado em 1973."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Nervos_de_A%C3%A7o"
+  ],
   "tracks": [
     {
       "title": "Sentimentos"

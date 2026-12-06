@@ -1,4 +1,16 @@
 {
+  "history": [
+    "No fim de 1972, depois de um divórcio, o pianista João Donato voltou ao Rio de Janeiro após dez anos morando nos Estados Unidos. O amigo Agostinho dos Santos sugeriu que ele pusesse a própria voz no disco seguinte, e assim nasceu Quem é Quem, lançado pela Odeon em 1973 com produção de Marcos Valle e Milton Miranda.",
+    "Foi a primeira vez que Donato, sempre mais instrumentista, cantou em disco. Ele usa o piano elétrico Fender Rhodes, então em alta, em temas instrumentais como \"A Rã\" e \"Amazonas\" e em canções como \"Até Quem Sabe\", com o irmão Lysias Ênio. Em \"Mentiras\", quem canta é Nana Caymmi. Os arranjos são de Dori Caymmi, Lindolfo Gaya, Laércio de Freitas, Ian Guest e do próprio Donato.",
+    "O disco vendeu pouco, mas a Rolling Stone Brasil o descreveu como \"um reencontro de Donato com o samba-jazz, envenenado por seus experimentos elétricos no exterior\" e o colocou em 90º lugar entre os maiores discos brasileiros."
+  ],
+  "trivia": [
+    "É o décimo álbum de João Donato."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Quem_%C3%A9_Quem"
+  ],
   "tracks": [
     {
       "title": "Chorou, Chorou"
@@ -13,7 +25,8 @@
       "title": "Fim De Sonho"
     },
     {
-      "title": "A Rã"
+      "title": "A Rã",
+      "note": "Instrumental, com o Fender Rhodes de Donato."
     },
     {
       "title": "Ahiê"
@@ -31,7 +44,8 @@
       "title": "Até Quem Sabe"
     },
     {
-      "title": "Mentiras"
+      "title": "Mentiras",
+      "note": "Donato não canta: a voz é de Nana Caymmi."
     },
     {
       "title": "Cadê Jodel?"

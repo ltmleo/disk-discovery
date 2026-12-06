@@ -1,4 +1,16 @@
 {
+  "history": [
+    "Cuban Soul: 18 Kilates é o terceiro álbum de Cassiano, lançado em 1976 e considerado o mais importante de sua carreira. Já no primeiro disco, Imagem e Som, de 1971, havia influências de Stevie Wonder e Otis Redding.",
+    "Produzido por Gastão Lamounier e pelo compositor Paulo Zdanowski, que assina com Cassiano as nove canções, o disco mistura R&B e soul à brasileira, com harmonias ricas. Entre os sucessos estão \"Coleção\", \"A Lua e Eu\" e \"Onda\"."
+  ],
+  "trivia": [
+    "\"Onda\" foi sampleada pelos Racionais MC's em \"Da Ponte pra Cá\", do disco Nada Como um Dia Após o Outro Dia.",
+    "Nos 40 anos, em 2016, voltou ao vinil de 180 gramas pela Polysom."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Cuban_Soul:_18_Kilates"
+  ],
   "tracks": [
     {
       "title": "Hoje É Natal"
@@ -10,7 +22,8 @@
       "title": "Ana Luiza (feat. Sergio Endrigo)"
     },
     {
-      "title": "Onda"
+      "title": "Onda",
+      "note": "Sampleada pelos Racionais MC's em \"Da Ponte pra Cá\"."
     },
     {
       "title": "Central Do Brasil"

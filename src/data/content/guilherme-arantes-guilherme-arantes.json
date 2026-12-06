@@ -1,4 +1,15 @@
 {
+  "history": [
+    "Guilherme Arantes é o álbum de estreia do cantor e compositor paulista, lançado em 1976.",
+    "\"Meu Mundo e Nada Mais\" entrou na trilha da novela Anjo Mau, de 1976, e também do remake de 1997. \"Cuide-Se Bem\" fez parte da trilha de Duas Vidas."
+  ],
+  "trivia": [
+    "Ficou em 93º lugar na votação dos 162 especialistas do Discoteca Básica."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Guilherme_Arantes_(1976)"
+  ],
   "tracks": [
     {
       "title": "A Cidade e a Neblina"
@@ -13,13 +24,15 @@
       "title": "Descer a Serra (Sorocabana)"
     },
     {
-      "title": "Meu Mundo e Nada Mais"
+      "title": "Meu Mundo e Nada Mais",
+      "note": "Trilha da novela Anjo Mau, em 1976 e no remake de 1997."
     },
     {
       "title": "Nave Errante"
     },
     {
-      "title": "Cuide-De Bem"
+      "title": "Cuide-De Bem",
+      "note": "\"Cuide-Se Bem\" fez parte da trilha da novela Duas Vidas."
     },
     {
       "title": "Pégaso Azul"
