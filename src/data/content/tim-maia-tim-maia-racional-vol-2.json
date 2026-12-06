@@ -1,37 +1,36 @@
 {
+  "history": [
+    "Tim Maia Racional, Vol. 2 é o sexto álbum de estúdio de Tim Maia, saído das mesmas sessões do primeiro volume nos estúdios da RCA, entre julho e agosto de 1974, e lançado no início de 1975 pelo Seroma, selo do próprio Tim.",
+    "Como o volume 1, foi ignorado pela crítica e vendeu pouco, por causa das letras que divulgavam uma seita de poucos adeptos e da distribuição semiamadora. Tim tentou depois apagar os dois discos, destruindo material e proibindo relançamentos, mas eles viraram objeto de culto e só voltaram às lojas depois da morte do cantor. Hoje são tidos como pontos altos de sua carreira."
+  ],
+  "trivia": [
+    "\"O Caminho do Bem\" está na trilha sonora do filme Cidade de Deus."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Tim_Maia_Racional,_Vol._2"
+  ],
   "tracks": [
     {
-      "title": "Dance Enquanto É Tempo"
+      "title": "Quer Queira, Quer Não Queira"
     },
     {
-      "title": "É Preciso Amar"
+      "title": "Paz Interior"
     },
     {
-      "title": "Rodésia"
+      "title": "Energia Racional"
     },
     {
-      "title": "Márcio Leonardo E Telmo"
+      "title": "Que Legal"
     },
     {
-      "title": "Sentimental"
+      "title": "O Dever de Fazer Propaganda Deste Conhecimento"
     },
     {
-      "title": "Nobody Can Live Forever"
+      "title": "Guiné-Bissau, Moçambique e Angola Racional"
     },
     {
-      "title": "Me Enganei"
-    },
-    {
-      "title": "Manhã De Sol Florida, Cheia De Coisas Maravilhosas"
-    },
-    {
-      "title": "Brother, Father, Sister And Mother"
-    },
-    {
-      "title": "Batata Frita, O Ladrão De Bicicleta"
-    },
-    {
-      "title": "The Dance Is Over"
+      "title": "Imunização Racional (Que Beleza)"
     }
   ]
 }

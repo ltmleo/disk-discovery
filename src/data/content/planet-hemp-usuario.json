@@ -1,4 +1,17 @@
 {
+  "history": [
+    "Usuário é o álbum de estreia do Planet Hemp, banda de rap rock com Marcelo D2 e BNegão nos vocais, lançado pela Sony Music em 1995.",
+    "\"Legalize Já\" virou hit apesar de ter o videoclipe censurado, e \"Mantenha o Respeito\" e \"Fazendo a Cabeça\" também fizeram sucesso. A polêmica \"Porcos Fardados\" critica a violência policial. O disco vendeu mais de 140 mil cópias e ganhou Disco de Ouro."
+  ],
+  "trivia": [
+    "\"Legalize Já\" usa sample de \"Legalize It\", de Peter Tosh.",
+    "\"Porcos Fardados\" cita \"Bicho Feroz\", gravada por Bezerra da Silva, e usa \"Funky Drummer\", de James Brown, e faixas do N.W.A.",
+    "\"Maryjane\" sampleia \"Durango 95\", dos Ramones."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Usu%C3%A1rio_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
       "title": "Não Compre, Plante!"
@@ -7,7 +20,8 @@
       "title": "Porcos Fardados / Bicho Feroz (Música Incidental)"
     },
     {
-      "title": "Legalize Já (Versão 2017)"
+      "title": "Legalize Já (Versão 2017)",
+      "note": "Virou hit mesmo com o clipe censurado; sampleia Peter Tosh."
     },
     {
       "title": "Deisdazseis"

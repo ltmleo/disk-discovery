@@ -15,18 +15,6 @@ export const RARE_BR: Album[] = [
     tagline: "Era para ser duplo; virou o disco mais vendido da Legião, com uma música sem refrão.",
   },
   {
-    id: "tim-maia-tim-maia-racional-vol-1",
-    list: "br",
-    rank: 27,
-    title: "Tim Maia Racional, Vol. 1",
-    artist: "Tim Maia",
-    year: 1975,
-    label: "",
-    genre: "MPB",
-    previewTrack: "Nobody Can Live Forever",
-    tagline: "O disco que o próprio Tim Maia tentou apagar virou objeto de culto.",
-  },
-  {
     id: "dorival-caymmi-cancoes-praieiras",
     list: "br",
     rank: 28,
@@ -236,6 +224,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Mulher do Fim do Mundo",
+    tagline: "No 32º disco, aos olhos da crítica, o renascimento de Elza Soares.",
   },
   {
     id: "arrigo-barnabe-clara-crocodilo",
@@ -247,6 +236,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Jazz",
     previewTrack: "Diversões Eletrônicas",
+    tagline: "Dodecafonismo, quadrinhos e a São Paulo marginal: a \"ópera pop\" de Arrigo Barnabé.",
   },
   {
     id: "chico-science-and-nacao-zumbi-afrociberdelia",
@@ -258,28 +248,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Maracatu Atômico",
-  },
-  {
-    id: "roberto-carlos-roberto-carlos-em-ritmo-de-aventura",
-    list: "br",
-    rank: 48,
-    title: "Roberto Carlos em Ritmo de Aventura",
-    artist: "Roberto Carlos",
-    year: 1967,
-    label: "",
-    genre: "Pop",
-    previewTrack: "Detalhes",
-  },
-  {
-    id: "gal-costa-gal-costa",
-    list: "br",
-    rank: 49,
-    title: "Gal Costa",
-    artist: "Gal Costa",
-    year: 1969,
-    label: "",
-    genre: "MPB",
-    previewTrack: "Meu Nome E Gal",
+    tagline: "O último disco com Chico Science: a Nação Zumbi finalmente soando como no palco.",
   },
   {
     id: "dorival-caymmi-caymmi-e-seu-violao",
@@ -291,6 +260,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "O Mar",
+    tagline: "Só Caymmi e o violão, em 1959.",
   },
   {
     id: "milton-nascimento-minas",
@@ -302,6 +272,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Paula e Bebeto",
+    tagline: "MIlton NAScimento: um menino juntou as sílabas e deu nome ao disco.",
   },
   {
     id: "planet-hemp-usuario",
@@ -313,6 +284,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Rap",
     previewTrack: "Mantenha o Respeito",
+    tagline: "Rap rock, clipe censurado e Disco de Ouro: a estreia do Planet Hemp.",
   },
   {
     id: "blitz-as-aventuras-da-blitz",
@@ -324,6 +296,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Pop",
     previewTrack: "Você Não Soube Me Amar",
+    tagline: "Gibi, censura e \"Você Não Soube Me Amar\": a estreia da Blitz.",
   },
   {
     id: "caetano-veloso-caetano-veloso",
@@ -335,6 +308,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Alegria, Alegria",
+    tagline: "A estreia solo de Caetano abre com uma canção que daria nome a um movimento.",
   },
   {
     id: "os-paralamas-do-sucesso-o-passo-do-lui",
@@ -346,6 +320,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Pop",
     previewTrack: "Meu Erro",
+    tagline: "Um amigo que dançava ska na capa e o disco que deu identidade aos Paralamas.",
   },
   {
     id: "los-hermanos-bloco-do-eu-sozinho",
@@ -357,6 +332,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Sentimental",
+    tagline: "O segundo disco dos Los Hermanos.",
   },
   {
     id: "gilberto-gil-realce",
@@ -368,6 +344,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Toda Menina Baiana",
+    tagline: "Gil grava em Los Angeles com músicos do Toto e de Michael Jackson e brilha na pista.",
   },
   {
     id: "los-hermanos-ventura",
@@ -379,6 +356,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Último Romance",
+    tagline: "Vazou na internet antes de sair e foi eleito pelo público o melhor disco brasileiro.",
   },
   {
     id: "joao-gilberto-amoroso",
@@ -390,17 +368,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "'S Wonderful",
-  },
-  {
-    id: "tim-maia-tim-maia-racional-vol-2",
-    list: "br",
-    rank: 63,
-    title: "Tim Maia Racional, Vol. 2",
-    artist: "Tim Maia",
-    year: 1975,
-    label: "",
-    genre: "MPB",
-    previewTrack: "Nobody Can Live Forever",
+    tagline: "João Gilberto em 1977, num dos trabalhos mais importantes de sua carreira.",
   },
   {
     id: "criolo-no-na-orelha",
@@ -412,6 +380,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Rap",
     previewTrack: "Subirusdoistiozin",
+    tagline: "Rap, afrobeat, samba e brega: o disco de \"Não Existe Amor em SP\".",
   },
   {
     id: "marisa-monte-verde-anil-amarelo-cor-de-rosa-e-carvao",
@@ -423,6 +392,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Na Estrada",
+    tagline: "Marisa Monte volta às raízes do samba, com Carlinhos Brown e a Velha Guarda da Portela.",
   },
   {
     id: "ultraje-a-rigor-nos-vamos-invadir-sua-praia",
@@ -434,6 +404,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Ciúme",
+    tagline: "Os paulistas invadem a praia do rock carioca: nove de onze faixas nas rádios.",
   },
   {
     id: "caetano-veloso-cinema-transcendental",
@@ -445,6 +416,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Beleza Pura (Remixed Original Album)",
+    tagline: "Lua de São Jorge, Oração ao Tempo, Beleza Pura: Caetano \"canta a transcendência\".",
   },
   {
     id: "elizeth-cardoso-cancao-do-amor-demais",
@@ -456,6 +428,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Bossa nova",
     previewTrack: "Chega de Saudade",
+    tagline: "Vinicius, Tom e a primeira batida de João Gilberto, sem crédito no encarte.",
   },
   {
     id: "ze-ramalho-ze-ramalho",
@@ -467,6 +440,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Chão de Giz",
+    tagline: "Avô mais pai: a estreia de Zé Ramalho, com um tecladista do Yes.",
   },
   {
     id: "joao-gilberto-joao-gilberto",
@@ -478,6 +452,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Samba da Minha Terra",
+    tagline: "Voz, violão e quase nada mais: o \"álbum branco\" de João Gilberto.",
   },
   {
     id: "chico-buarque-meus-caros-amigos",
@@ -489,6 +464,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "O Que Será (À Flor da Terra)",
+    tagline: "Canções para teatro e cinema, e \"O Que Será\" com Milton Nascimento.",
   },
   {
     id: "o-rappa-lado-b-lado-a",
@@ -500,6 +476,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Minha Alma ( A Paz Que Eu Não Quero )",
+    tagline: "A fervura social do Rio no fim do século, com as letras de Marcelo Yuka.",
   },
   {
     id: "paulinho-da-viola-nervos-de-aco",
@@ -771,6 +748,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Jazz",
     previewTrack: "Água De Beber",
+    tagline: "A estreia de Tom Jobim nos EUA, em plena febre da bossa nova.",
   },
   {
     id: "angela-ro-ro-angela-ro-ro",
@@ -782,6 +760,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Amor Meu Grande Amor",
+    tagline: "Blues, samba-canção e letras confessionais: a estreia de Angela Ro Ro.",
   },
   {
     id: "tom-jobim-wave",
@@ -815,6 +794,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Lança Perfume",
+    tagline: "Lança Perfume, Baila Comigo e um milhão de cópias: Rita e Roberto de Carvalho no auge.",
   },
   {
     id: "gal-costa-gal",
@@ -826,6 +806,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Meu Nome E Gal",
+    tagline: "\"Barbra Streisand gravando com o Boredoms\": a Gal mais psicodélica.",
   },
   {
     id: "gilberto-gil-gilberto-gil",
@@ -837,5 +818,52 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Domingo no Parque",
+    tagline: "\"Um rock maluco\" com os Mutantes: Gil funda a Tropicália em disco.",
+  },
+  {
+    id: "roberto-carlos-roberto-carlos-em-ritmo-de-aventura",
+    list: "br",
+    rank: 48,
+    title: "Roberto Carlos em Ritmo de Aventura",
+    artist: "Roberto Carlos",
+    year: 1967,
+    label: "",
+    genre: "Pop",
+    previewTrack: "Como É Grande o Meu Amor Por Você",
+    tagline: "A Jovem Guarda no auge e Roberto no cinema: a trilha de Em Ritmo de Aventura.",
+  },
+  {
+    id: "gal-costa-gal-costa",
+    list: "br",
+    rank: 49,
+    title: "Gal Costa",
+    artist: "Gal Costa",
+    year: 1969,
+    label: "",
+    tagline: "Segurado pela gravadora depois da prisão de Caetano e Gil, o disco que fechou a Tropicália.",
+  },
+  {
+    id: "tim-maia-tim-maia-racional-vol-1",
+    list: "br",
+    rank: 27,
+    title: "Tim Maia Racional, Vol. 1",
+    artist: "Tim Maia",
+    year: 1975,
+    label: "",
+    genre: "MPB",
+    previewTrack: "Bom Senso",
+    tagline: "O disco que o próprio Tim Maia tentou apagar virou objeto de culto.",
+  },
+  {
+    id: "tim-maia-tim-maia-racional-vol-2",
+    list: "br",
+    rank: 63,
+    title: "Tim Maia Racional, Vol. 2",
+    artist: "Tim Maia",
+    year: 1975,
+    label: "",
+    genre: "R&B/soul",
+    previewTrack: "Imunização Racional (Que Beleza)",
+    tagline: "A segunda parte da fase Racional, de \"O Caminho do Bem\".",
   },
 ];

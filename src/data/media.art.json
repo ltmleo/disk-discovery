@@ -406,7 +406,8 @@
  },
  "black-alien-babylon-by-gus-vol-i-o-ano-do-macaco": {
   "v": 3,
-  "art": null
+  "art": null,
+  "mbid": null
  },
  "black-flag-damaged": {
   "art": "~Music125/v4/ff/2b/6e/ff2b6ede-cc24-ae84-6dce-627abb57c32d/mzi.nbdppaza.tif",
@@ -809,7 +810,8 @@
  },
  "chico-buarque-os-saltimbancos": {
   "v": 3,
-  "art": null
+  "art": null,
+  "mbid": null
  },
  "chico-cesar-aos-vivos": {
   "art": "~Music124/v4/11/42/0f/11420f51-e372-312c-c881-e6b09713ac01/dj.rfxtcnny.jpg",
@@ -1460,8 +1462,9 @@
   "v": 3
  },
  "gal-costa-gal-costa": {
-  "art": "~Music118/v4/b3/df/37/b3df3787-905d-9065-3f83-eb5f9fa433a6/00731451499326.rgb.jpg",
-  "v": 3
+  "v": 3,
+  "mbid": "2df16c69-a343-3c95-a9a9-c9a7c9db2bb7",
+  "art": null
  },
  "gal-costa-gal-tropical": {
   "art": "~Music118/v4/b0/f5/9a/b0f59a1b-f485-0903-9dbd-4ba8560021f8/00602567780700.rgb.jpg",
@@ -1969,7 +1972,8 @@
  },
  "jupiter-maca-uma-tarde-na-fruteira": {
   "v": 3,
-  "art": null
+  "art": null,
+  "mbid": "242c24ab-7b35-3af4-bfcb-d89d7754affd"
  },
  "juvenile-400-degreez": {
   "art": "~Music112/v4/0c/c9/2e/0cc92e6a-789e-3116-095e-5071f778bfee/06UMGIM04297.rgb.jpg",
@@ -2689,7 +2693,8 @@
  },
  "noriel-vilela-eis-o-ome": {
   "v": 3,
-  "art": null
+  "art": null,
+  "mbid": "fa7542e3-050c-4567-b5ee-5f908337f973"
  },
  "notorious-b-i-g-life-after-death": {
   "art": "~Music122/v4/51/70/ca/5170cae7-3cd5-bc59-18ba-b6f56a1c8359/603497898848.jpg",
@@ -2999,7 +3004,8 @@
  },
  "pixinguinha-5-companheiros": {
   "v": 3,
-  "art": null
+  "art": null,
+  "mbid": null
  },
  "pixinguinha-gente-da-antiga": {
   "art": "~Music128/v4/1d/c3/ee/1dc3eef2-1567-230e-0b20-574a9d286ed2/00602567126980.rgb.jpg",
@@ -3176,7 +3182,8 @@
  },
  "raul-seixas-sociedade-da-gra-ordem-kavernista-aprese": {
   "v": 3,
-  "art": null
+  "art": null,
+  "mbid": null
  },
  "ray-charles-birth-of-soul": {
   "art": "~Music3/v4/7b/ae/f1/7baef164-5d80-e2bc-0333-7eef1e0e5027/dj.rysmdnjf.jpg",
@@ -3283,7 +3290,7 @@
   "v": 3
  },
  "roberto-carlos-roberto-carlos-em-ritmo-de-aventura": {
-  "art": "~Music1/v4/12/d8/aa/12d8aaf8-2de0-f7e6-52b3-61106b3ae6fa/dj.afozycfg.jpg",
+  "art": "~Music5/v4/50/ef/d9/50efd99b-b1f7-842c-3779-af8add6d9c3b/dj.ieapdugy.jpg",
   "v": 3
  },
  "robson-jorge-robson-jorge-and-lincoln-olivetti": {
@@ -3704,11 +3711,11 @@
   "v": 3
  },
  "tim-maia-tim-maia-racional-vol-1": {
-  "art": "~Music118/v4/36/85/73/36857302-8a42-248c-ae43-ad303c4a15a7/00602567919292.rgb.jpg",
+  "art": "~Music115/v4/87/54/0b/87540b30-b102-4f62-e1fa-312bb574e106/8429006371495.jpg",
   "v": 3
  },
  "tim-maia-tim-maia-racional-vol-2": {
-  "art": "~Music118/v4/36/85/73/36857302-8a42-248c-ae43-ad303c4a15a7/00602567919292.rgb.jpg",
+  "art": "~Music113/v4/c7/8b/0d/c78b0d04-d615-79d3-57bd-fb309f7bed07/8429006373222.jpg",
   "v": 3
  },
  "titas-acustico-mtv": {

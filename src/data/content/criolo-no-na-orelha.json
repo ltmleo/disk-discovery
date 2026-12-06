@@ -1,4 +1,16 @@
 {
+  "history": [
+    "Nó na Orelha é o segundo álbum de estúdio de Criolo, produzido por Daniel Ganjaman e Marcelo Cabral e lançado em 25 de abril de 2011, em CD e vinil pela Livraria Cultura e de graça na internet. Diferente do disco anterior, mistura rap, afrobeat, hip hop, reggae, samba e brega.",
+    "A Rolling Stone brasileira o elegeu o melhor álbum nacional de 2011, e \"Não Existe Amor em SP\" a melhor canção. Os dois também venceram no VMB 2011, onde Criolo cantou \"Não Existe Amor em SP\" com Caetano Veloso e ganhou como artista revelação."
+  ],
+  "trivia": [
+    "Os singles foram \"Subirusdoistiozin\", \"Não Existe Amor em SP\", \"Freguês da Meia-Noite\" e \"Mariô\".",
+    "Kiko Dinucci toca violão em \"Mariô\", e Juçara Marçal faz vocais de apoio."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/N%C3%B3_na_Orelha"
+  ],
   "tracks": [
     {
       "title": "Bogotá"
@@ -7,10 +19,12 @@
       "title": "Subirusdoistiozin"
     },
     {
-      "title": "Não Existe Amor em SP"
+      "title": "Não Existe Amor em SP",
+      "note": "Eleita a melhor canção nacional de 2011 pela Rolling Stone brasileira."
     },
     {
-      "title": "Mariô"
+      "title": "Mariô",
+      "note": "Com Kiko Dinucci ao violão."
     },
     {
       "title": "Freguês da Meia Noite"

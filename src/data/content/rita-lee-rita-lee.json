@@ -1,4 +1,18 @@
 {
+  "history": [
+    "Depois do disco de 1979, o primeiro da parceria com o multi-instrumentista e marido Roberto de Carvalho, críticos se perguntavam se o sucesso de Rita Lee \"duraria até o próximo verão\". A resposta veio em 25 de setembro de 1980, com este álbum produzido por Guto Graça Mello e lançado pela Som Livre, que todo mundo chama de Lança Perfume.",
+    "Rita conta que compor foi fácil: \"Baila Comigo\" saiu em cinco minutos, depois de ela sonhar com a música. \"Shangrilá\", que se chamava \"Bad Trip\", virou balada, e \"João Ninguém\" foi escrita sobre o presidente João Figueiredo. O disco traz ainda \"Lança Perfume\" e \"Nem Luxo Nem Lixo\".",
+    "Vendeu mais de um milhão de cópias e apresentou Rita ao mercado externo, com singles na Europa e na América do Norte."
+  ],
+  "trivia": [
+    "Na capa, Rita usa um macacão branco de jersey desenhado por Norma Kamali, que é vendido até hoje.",
+    "Na contracapa, ela e Roberto posam como Fred Astaire e Ginger Rogers.",
+    "Foi relançado em 1995, em 2015 e, nos 40 anos, em vinil, em 2020."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Rita_Lee_(%C3%A1lbum_de_1980)"
+  ],
   "tracks": [
     {
       "title": "Lança Perfume"
@@ -7,10 +21,12 @@
       "title": "Bem-Me-Quer"
     },
     {
-      "title": "Baila Comigo"
+      "title": "Baila Comigo",
+      "note": "Composta em cinco minutos, depois de Rita sonhar com a música."
     },
     {
-      "title": "Shangrila"
+      "title": "Shangrila",
+      "note": "Nasceu como \"Bad Trip\" e virou balada."
     },
     {
       "title": "Caso Sério"

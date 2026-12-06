@@ -32,6 +32,14 @@ for (const a of ALBUMS_BR) {
   if (!cands.length && !alias.artist && first(a.artist) !== a.artist) cands = rankCollections(await discography(first(a.artist)), { ...like, artist: first(a.artist) });
   const pick = cands[0];
   if (!pick?.collectionId) continue;
+  // A store edition whose name is only the START of the title ("Roberto Carlos" for
+  // "Roberto Carlos em Ritmo de Aventura") is usually another album, even with a matching tracklist.
+  const name = norm(pick.collectionName), title = norm(like.title);
+  if (name !== title && !name.startsWith(title)) {
+    flagged++;
+    console.log(`#${a.rank}\t${a.title}\tSHORT NAME: ${pick.collectionName} (${pick.releaseDate?.slice(0, 4)}, id ${pick.collectionId})`);
+    continue;
+  }
   const now = (await tracklist(pick.collectionId)).map((t) => key(t.trackName ?? ''));
   const overlap = saved.filter((t) => now.includes(t)).length / saved.length;
   if (overlap < 0.5) {

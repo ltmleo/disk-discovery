@@ -1,4 +1,16 @@
 {
+  "history": [
+    "Gilberto Gil, de 1968, também conhecido como Frevo Rasgado por causa da primeira faixa, é o segundo álbum de estúdio de Gil e um dos discos fundamentais da Tropicália. Lançado pela Philips, traz \"um rock maluco\" ao lado dos Mutantes, com letras de Torquato Neto, produção de Manoel Barenbein e arranjos de Rogério Duprat.",
+    "A primeira canção lançada foi \"Domingo no Parque\", apresentada no III Festival da Record, em outubro de 1967, onde ficou em segundo lugar. Com Torquato, Gil compôs \"Domingou\", que fala de um domingo no Rio sem ter nada a ver com \"Domingo no Parque\". \"As coisas que têm que ser ditas, têm que ser ditas. Em uma ou dez palavras\", disse Gil na época.",
+    "John Bush, do AllMusic, deu nota máxima e destacou o \"pop eufórico\" de \"Domingo no Parque\", \"Frevo Rasgado\" e \"Pega a Voga, Cabeludo\", inspirado no carnaval e no rock britânico."
+  ],
+  "trivia": [
+    "Ficou em 78º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil, em 2007."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Gilberto_Gil_(%C3%A1lbum_de_1968)"
+  ],
   "tracks": [
     {
       "title": "Frevo Rasgado"
@@ -7,7 +19,8 @@
       "title": "Coragem Pra Suportar"
     },
     {
-      "title": "Domingou"
+      "title": "Domingou",
+      "note": "Parceria com Torquato Neto sobre um domingo no Rio."
     },
     {
       "title": "Marginália II"
@@ -28,7 +41,8 @@
       "title": "Pé da Roseira"
     },
     {
-      "title": "Domingo no Parque"
+      "title": "Domingo no Parque",
+      "note": "Segunda colocada no III Festival da Record, em 1967."
     }
   ]
 }

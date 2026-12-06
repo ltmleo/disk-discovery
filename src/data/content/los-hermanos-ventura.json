@@ -1,10 +1,24 @@
 {
+  "history": [
+    "Ventura, terceiro álbum dos Los Hermanos, ia se chamar Bonança. Foi pré-produzido no Sítio Remanso, em Petrópolis, entre outubro e dezembro de 2002, com produção de Kassin. Quando estava pronto para ser entregue, a gravadora Abril Music faliu; a banda recusou ofertas de selos independentes e assinou com a BMG.",
+    "Lançado em 2003, com \"O Vencedor\" como primeiro single, foi o primeiro disco de uma banda brasileira a vazar ilegalmente na internet antes do lançamento oficial.",
+    "Em 2012, o público da Rádio Eldorado e do Estadão o elegeu o melhor disco brasileiro da história. A Rolling Stone Brasil o colocou em 68º."
+  ],
+  "trivia": [
+    "A MTV Brasil fez um documentário sobre a gravação, \"Além do que se Vê\", dirigido por Caito Mainier.",
+    "A Orquestra Petrobras Sinfônica criou o show Ventura Sinfônico, lançado em CD e DVD em 2017."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Ventura_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
       "title": "Samba a Dois"
     },
     {
-      "title": "O Vencedor"
+      "title": "O Vencedor",
+      "note": "Primeiro single do disco."
     },
     {
       "title": "Tá Bom"

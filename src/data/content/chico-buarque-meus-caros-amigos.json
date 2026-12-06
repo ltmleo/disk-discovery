@@ -1,10 +1,20 @@
 {
+  "history": [
+    "Meus Caros Amigos, de 1976, reúne várias canções que Chico Buarque escreveu para peças e filmes. \"Mulheres de Atenas\" foi feita com Augusto Boal para a peça Lisa, a Mulher Libertadora; \"Vai Trabalhar, Vagabundo\", para o filme de Hugo Carvana; \"Passaredo\" e \"A Noiva da Cidade\", com Francis Hime, para o filme de Alex Viany; e \"Basta um Dia\", para a peça Gota d'Água.",
+    "Milton Nascimento participa de \"O Que Será? (À Flor da Terra)\". O disco vendeu mais de 300 mil cópias até 1980, segundo o Jornal do Brasil."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Meus_Caros_Amigos"
+  ],
   "tracks": [
     {
-      "title": "O Que Será (À Flor da Terra)"
+      "title": "O Que Será (À Flor da Terra)",
+      "note": "Com a participação de Milton Nascimento."
     },
     {
-      "title": "Mulheres de Atenas"
+      "title": "Mulheres de Atenas",
+      "note": "Com Augusto Boal, para a peça Lisa, a Mulher Libertadora."
     },
     {
       "title": "Olhos nos Olhos"
@@ -22,7 +32,8 @@
       "title": "A Noiva da Cidade"
     },
     {
-      "title": "Passaredo"
+      "title": "Passaredo",
+      "note": "Com Francis Hime, para o filme A Noiva da Cidade."
     },
     {
       "title": "Basta um Dia"

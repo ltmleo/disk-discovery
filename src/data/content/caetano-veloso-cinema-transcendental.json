@@ -1,4 +1,15 @@
 {
+  "history": [
+    "Cinema Transcendental é um álbum de Caetano Veloso lançado em 1979, com canções que fizeram sucesso como \"Lua de São Jorge\", \"Oração ao Tempo\" e \"Beleza Pura\".",
+    "Tárik de Souza, do Jornal do Brasil, escreveu: \"Cansado de ser moderno, no sentido vanguardista do termo, Caetano Veloso, seguindo a lição do poeta Carlos Drummond, preferiu eternizar-se. Para encurtar caminho, resolveu logo cantar a transcendência.\""
+  ],
+  "trivia": [
+    "Ficou em 66º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Cinema_Transcendental"
+  ],
   "tracks": [
     {
       "title": "Lua de São Jorge (Remixed Original Album)"

@@ -1,7 +1,21 @@
 {
+  "history": [
+    "O selo Festa, de Irineu Garcia, existia para gravar poetas e cronistas lendo seus textos. Amigo de Vinicius de Moraes, Garcia propôs um disco com ele, mas Vinicius sugeriu outra coisa: canções suas interpretadas por uma cantora. Dolores Duran pediu um cachê alto, e a escolhida foi Elizeth Cardoso.",
+    "Gravado em abril de 1958 nos estúdios da Columbia, no Rio, e lançado em maio, Canção do Amor Demais reúne composições de Vinicius e Antônio Carlos Jobim e é considerado um dos marcos iniciais da bossa nova. É lembrado como o primeiro disco em que aparece a batida do violão de João Gilberto, em \"Outra Vez\" e \"Chega de Saudade\", embora o nome dele não esteja nos créditos da primeira edição.",
+    "Vinicius, então diplomata do Itamaraty, preferiu não aparecer ostensivamente ligado a um disco de sambas, com receio de misturar a música popular com a carreira e a poesia com o ofício de letrista."
+  ],
+  "trivia": [
+    "João Gilberto também foi escalado para tocar em \"Eu Não Existo sem Você\", \"Luciana\" e \"Caminho de Pedra\".",
+    "O selo Festa tinha lançado discos falados de Augusto Frederico Schmidt, João Cabral de Melo Neto e do próprio Vinicius."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Can%C3%A7%C3%A3o_do_Amor_Demais"
+  ],
   "tracks": [
     {
-      "title": "Chega de Saudade"
+      "title": "Chega de Saudade",
+      "note": "Uma das duas faixas com a batida de João Gilberto, o primeiro registro dela em disco."
     },
     {
       "title": "Serenata do Adeus"
@@ -22,7 +36,8 @@
       "title": "Eu Não Existo Sem Você"
     },
     {
-      "title": "Outra Vez"
+      "title": "Outra Vez",
+      "note": "A outra faixa com o violão de João Gilberto."
     },
     {
       "title": "Medo de Amar"

@@ -1,4 +1,12 @@
 {
+  "history": [
+    "Amoroso é um álbum de João Gilberto lançado em 1977 e considerado um dos trabalhos mais importantes de sua carreira.",
+    "Foi indicado ao Grammy em 1978 e, em 2007, escolhido pela Rolling Stone Brasil o 56º maior álbum da música brasileira."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Amoroso_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
       "title": "'S Wonderful"

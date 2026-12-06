@@ -1,7 +1,22 @@
 {
+  "history": [
+    "As músicas do disco nasceram em viagens pela Paraíba e por Pernambuco entre 1975 e 1976, quando Zé Ramalho ainda cursava medicina na UFPB. Ele largou a faculdade e foi para o Rio tentar gravar, mas os executivos não gostavam do que ouviam, como \"Avôhai\", \"Vila do Sossego\" e \"Chão de Giz\". Só na CBS, com o presidente Jairo Pires, encontrou uma porta aberta.",
+    "Lançado em 1978, o álbum tem participações de Sérgio Dias, Dominguinhos, Altamiro Carrilho, Bezerra da Silva, Paulo Moura e de Patrick Moraz, tecladista do Yes, em \"Avôhai\". A imprensa recebeu o disco mal, e Zé atribui as críticas ao preconceito contra sua origem nordestina."
+  ],
+  "trivia": [
+    "\"Avôhai\" junta \"avô\" e \"pai\": é uma homenagem ao avô que criou Zé depois que o pai morreu afogado.",
+    "Zé conta que a canção veio de uma experiência com cogumelos alucinógenos, quando viu \"a sombra de uma gigantesca nave espacial\" e ouviu uma voz dizer \"Avôhai\".",
+    "Foi a primeira música dele que Zé ouviu no rádio, num táxi a caminho do Galeão.",
+    "Patrick Moraz tocou num teclado alugado de Lincoln Olivetti."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Z%C3%A9_Ramalho_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
-      "title": "Avôhai"
+      "title": "Avôhai",
+      "note": "Homenagem ao avô que o criou, com Patrick Moraz, do Yes, nos teclados."
     },
     {
       "title": "Vila do Sossego"
@@ -28,7 +43,8 @@
       "title": "Voa Voa"
     },
     {
-      "title": "Avôhai (Voz e Violão)"
+      "title": "Avôhai (Voz e Violão)",
+      "note": "Homenagem ao avô que o criou, com Patrick Moraz, do Yes, nos teclados."
     },
     {
       "title": "Chão de Giz (Voz e Violão)"

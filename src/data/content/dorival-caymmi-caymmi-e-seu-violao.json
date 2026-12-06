@@ -1,4 +1,12 @@
 {
+  "history": [
+    "Caymmi e Seu Violão é um álbum de Dorival Caymmi gravado pela Odeon e lançado em 1959.",
+    "É um dos cinco discos de Caymmi entre os 500 maiores álbuns brasileiros da votação do Discoteca Básica."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Caymmi_e_Seu_Viol%C3%A3o"
+  ],
   "tracks": [
     {
       "title": "Canoeiro"

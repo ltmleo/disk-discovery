@@ -1,7 +1,20 @@
 {
+  "history": [
+    "O primeiro disco dos Paralamas, Cinema Mudo, não tinha agradado muito ao trio. O Passo do Lui, de 1984, imprimiu a identidade da banda, com baixo e bateria mais presentes e canções que marcariam o rock brasileiro.",
+    "O empurrão veio no Rock in Rio de 1985, quando \"Óculos\" já estava estourada e os dois shows da banda ficaram entre os melhores do festival. A turnê rodou o Brasil, e o disco vendeu mais de 250 mil cópias, com os singles \"Meu Erro\", \"Romance Ideal\", \"Ska\", \"Óculos\", \"Mensagem de Amor\" e \"Me Liga\"."
+  ],
+  "trivia": [
+    "A capa, de Ricardo Leite, retrata Lui, um amigo brasiliense da banda que dançava ska.",
+    "Por uma falha gráfica, as duzentas primeiras cópias saíram sem encarte."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/O_Passo_do_Lui"
+  ],
   "tracks": [
     {
-      "title": "Óculos"
+      "title": "Óculos",
+      "note": "Já estava estourada quando a banda tocou no Rock in Rio de 1985."
     },
     {
       "title": "Meu Erro"

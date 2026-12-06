@@ -1,4 +1,17 @@
 {
+  "history": [
+    "O produtor Paulinho Lima e o radialista Luis Felipe Aguiar conheceram o repertório de Angela Ro Ro em Saquarema e organizaram um show no Teatro Ipanema em 1979. A partir dali o disco foi agendado, e as gravações terminaram em junho do mesmo ano. O álbum saiu pela Polydor.",
+    "Muitas canções vinham da juventude e dos anos em que Angela viveu em Londres, como \"Amor, Meu Grande Amor\", cuja melodia ela compôs lá e que ganhou letra em português de Ana Terra. Com arranjos de Antonio Adolfo, que buscou preservar o jeito de Angela tocar piano, o disco mistura blues, samba-canção, bolero e rhythm and blues.",
+    "A crítica destacou as letras confessionais e a abordagem afetiva incomum para o fim dos anos 1970. O disco chegou ao 10º lugar entre os mais vendidos no Brasil, segundo a Billboard."
+  ],
+  "trivia": [
+    "Vendeu cerca de 56 mil cópias até 1981.",
+    "O repertório inclui \"Tola Foi Você\", \"Gota de Sangue\", \"Agito e Uso\" e \"A Mim e a Mais Ninguém\"."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Angela_Ro_Ro_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
       "title": "Cheirando a Amor"
@@ -13,7 +26,8 @@
       "title": "Não Há Cabeça"
     },
     {
-      "title": "Amor Meu Grande Amor"
+      "title": "Amor Meu Grande Amor",
+      "note": "Melodia composta em Londres, com letra em português de Ana Terra."
     },
     {
       "title": "Me Acalmo Danando"

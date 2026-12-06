@@ -55,7 +55,7 @@ const MEDIA_VERSION = 3;
 const REPAIR = process.argv.includes('--repair');
 const NORMALIZE = process.argv.includes('--normalize');
 /** rank → store hints: other artist/title spelling, or the exact store edition (collectionId) when the store mislabels it. */
-const ALIASES: Record<string, { artist?: string; title?: string; collectionId?: number }> = JSON.parse(
+const ALIASES: Record<string, { artist?: string; title?: string; collectionId?: number; none?: boolean }> = JSON.parse(
   readFileSync(here(BR ? './data/store-aliases-br.json' : './data/store-aliases.json'), 'utf8'),
 );
 
@@ -137,6 +137,8 @@ function appendToTier(a: Album): void {
 async function resolve(row: Row) {
   const alias = ALIASES[String(row.rank)] ?? {};
   const like = { title: alias.title ?? row.title, artist: alias.artist ?? row.artist, year: row.year };
+  // "none": the album is not in the store (only compilations): better no tracks than another album's.
+  if (alias.none) return null;
   let candidates = alias.collectionId
     ? (await itunes({ id: String(alias.collectionId), entity: 'album' }, 'lookup')).filter((r) => r.wrapperType === 'collection')
     : rankCollections(await discography(like.artist), like);

@@ -1,7 +1,22 @@
 {
+  "history": [
+    "Lado B Lado A é o terceiro álbum do O Rappa, lançado pela Warner. Dez das doze faixas foram produzidas por Chico Neves, e duas, \"Lado B Lado A\" e \"Na Palma da Mão\", pelo baixista americano Bill Laswell.",
+    "Para Mauro Ferreira, do G1, o disco consolidou o discurso da banda sobre as injustiças nas periferias e a efervescência política do Rio no fim do século XX, \"um clássico da discografia brasileira que continua atual\", graças às letras de Marcelo Yuka. Tony Aiex, do Tenho Mais Discos Que Amigos, destacou um som experimental e pesado, mas com apelo popular."
+  ],
+  "trivia": [
+    "A capa é de Doze Green, um dos precursores do grafite e da Rock Steady Crew.",
+    "O encarte trazia uma ficha de depósito para a ONG Fase, e parte das vendas foi doada a ela.",
+    "\"Lado B Lado A\" está na trilha de Tropa de Elite, e \"Tribunal de Rua\", na de Tropa de Elite 2.",
+    "Ficou em 93º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Lado_B_Lado_A"
+  ],
   "tracks": [
     {
-      "title": "Tribunal de Rua"
+      "title": "Tribunal de Rua",
+      "note": "Está na trilha de Tropa de Elite 2."
     },
     {
       "title": "Me Deixa"
@@ -19,7 +34,8 @@
       "title": "Minha Alma ( A Paz Que Eu Não Quero )"
     },
     {
-      "title": "Lado B Lado A"
+      "title": "Lado B Lado A",
+      "note": "Produzida por Bill Laswell; está na trilha de Tropa de Elite."
     },
     {
       "title": "Favela"
@@ -34,7 +50,8 @@
       "title": "A Todas As Comunidades do Engenho Novo"
     },
     {
-      "title": "Na Palma da Mão"
+      "title": "Na Palma da Mão",
+      "note": "Produzida por Bill Laswell."
     }
   ]
 }

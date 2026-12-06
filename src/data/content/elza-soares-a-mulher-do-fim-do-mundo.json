@@ -1,4 +1,18 @@
 {
+  "history": [
+    "A ideia inicial era um disco de releituras de sambas clássicos cantados por Elza Soares, com arranjos de músicos de formação roqueira. O produtor Guilherme Kastrup reuniu artistas da cena paulistana contemporânea, como Kiko Dinucci, Marcelo Cabral, Rodrigo Campos, Cacá Machado, Celso Sim e Rômulo Fróes, e o projeto virou um álbum só de canções inéditas feitas para ela.",
+    "Gravado em São Paulo entre abril e maio de 2015 e lançado em outubro pelo selo Circus, com apoio do Natura Musical, A Mulher do Fim do Mundo mistura samba, rock, rap e eletrônica para falar de violência doméstica, sofrimento urbano, transexualidade e negritude. Os singles foram \"Maria da Vila Matilde\" e \"Luz Vermelha\".",
+    "A crítica falou em \"renascimento\" e no início de uma nova fase da carreira. Com o disco, Elza se apresentou pela primeira vez no Rock in Rio e ganhou o Grammy Latino de 2016 de Melhor Álbum de Música Popular Brasileira."
+  ],
+  "trivia": [
+    "O título vem da canção de Rômulo Fróes e Alice Coutinho, que faz referências à história de vida de Elza.",
+    "É o 32º álbum de estúdio da cantora.",
+    "\"Mulher do Fim do Mundo\" está na trilha da série 3%, da Netflix."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/A_Mulher_do_Fim_do_Mundo"
+  ],
   "tracks": [
     {
       "title": "Coração do Mar"
@@ -7,10 +21,12 @@
       "title": "Mulher do Fim do Mundo"
     },
     {
-      "title": "Maria da Vila Matilde"
+      "title": "Maria da Vila Matilde",
+      "note": "Primeiro single do disco, lançado em agosto de 2015."
     },
     {
-      "title": "Luz Vermelha"
+      "title": "Luz Vermelha",
+      "note": "Segundo single, lançado em setembro de 2015."
     },
     {
       "title": "Pra Fuder"

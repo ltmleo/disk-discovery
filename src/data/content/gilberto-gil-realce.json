@@ -1,7 +1,22 @@
 {
+  "history": [
+    "Num tempo em que os estúdios brasileiros ficavam atrás dos estrangeiros, o produtor Marco Mazzola convidou Gilberto Gil para gravar em Los Angeles, aproveitando uma turnê nos Estados Unidos. À banda de Gil se juntaram Steve Lukather (Toto) na guitarra, Rick Schlosser na bateria, Michael Boddicker nos teclados e Jerry Hey nos arranjos de metais.",
+    "A faixa-título, inspirada na disco music, foi gravada só com músicos estrangeiros, por sugestão de Mazzola, para ter uma \"pegada mais internacional\". Gil explicou que a letra fala do \"salário mínimo da cintilância a que têm direito todos os anônimos\", nos metrôs, nos estádios, nas discotecas.",
+    "Lançado em 1979, Realce fecha a trilogia Re, depois de Refazenda e Refavela."
+  ],
+  "trivia": [
+    "\"Super-Homem – A Canção\" nasceu depois que Caetano Veloso contou a Gil sobre o filme de 1978.",
+    "Gil verteu \"No Woman, No Cry\", de Bob Marley, como \"Não Chore Mais\", segundo ele por não entender o que o refrão original queria dizer.",
+    "No ano seguinte, Gil cantou \"Realce\" num show do Earth, Wind & Fire no Maracanãzinho, dividindo a voz com o percussionista Ralph Johnson."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Realce"
+  ],
   "tracks": [
     {
-      "title": "Realce"
+      "title": "Realce",
+      "note": "Só músicos americanos tocam na faixa, por sugestão de Mazzola."
     },
     {
       "title": "Sarará Miolo"
@@ -25,7 +40,8 @@
       "title": "Logunedé"
     },
     {
-      "title": "Não Chore Mais"
+      "title": "Não Chore Mais",
+      "note": "Versão de \"No Woman, No Cry\", de Bob Marley."
     }
   ]
 }

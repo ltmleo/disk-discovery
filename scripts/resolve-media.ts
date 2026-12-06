@@ -10,10 +10,18 @@
  *   npm run media -- --force           # re-resolve everything
  *   npm run media -- --check-previews  # HEAD every preview URL, re-resolve the dead ones
  */
+import { readFileSync } from 'node:fs';
 import { ALBUMS as RS_ALBUMS, ALBUMS_BR, ALL_ALBUMS } from '../src/data/albums';
 
 // Each list resolves in its own store: US for Rolling Stone, BR (ITUNES_COUNTRY=BR) for the Brazilian list.
 const ALBUMS = process.env.ITUNES_COUNTRY === 'BR' ? ALBUMS_BR : RS_ALBUMS;
+// Brazilian albums marked "none" in store-aliases-br.json are not in the store: their cover comes
+// from MusicBrainz (mbid) and must not be "found" again in the artist's discography.
+const NOT_IN_STORE = new Set(
+  Object.entries(JSON.parse(readFileSync(new URL('./data/store-aliases-br.json', import.meta.url), 'utf8')) as Record<string, { none?: boolean }>)
+    .filter(([, v]) => v.none)
+    .map(([rank]) => Number(rank)),
+);
 import type { MediaEntry } from '../src/data/media';
 import { artworkTemplate, pickArtwork, pickCollection, pickPreview, type ItunesItem } from '../src/net/match';
 import { discography, itunes, tracklist } from './lib/itunes';
@@ -83,6 +91,7 @@ async function main() {
   let consecutiveErrors = 0;
 
   for (const album of ALBUMS) {
+    if (album.list === 'br' && NOT_IN_STORE.has(album.rank)) continue;
     if (consecutiveErrors >= 3) {
       console.warn('media: APIs unreachable, leaving the rest to the runtime fallback');
       break;

@@ -1,4 +1,17 @@
 {
+  "history": [
+    "O título nasceu de um garoto chamado Rúbio, que juntou as primeiras sílabas do nome e do sobrenome do cantor e sugeriu como nome do próximo trabalho: MI-NAS.",
+    "Lançado pela EMI-Odeon em 1975, o sétimo álbum de estúdio de Milton Nascimento segue a fórmula dos anteriores, com produção de Ronaldo Bastos e direção musical e arranjos de Wagner Tiso. Traz \"Fé Cega, Faca Amolada\", \"Paula e Bebeto\", parceria com Caetano Veloso, \"Ponta de Areia\", \"Idolatrada\" e \"Saudade dos Aviões da Panair\"."
+  ],
+  "trivia": [
+    "Capa e contracapa trazem a mesma imagem: um close do rosto de Milton com o título.",
+    "O instrumental de \"Leila (Venha Ser Feliz)\" usa como base a faixa \"Milagre dos Peixes\", do disco de 1973.",
+    "A ficha técnica credita até o \"cafezinho\", a cargo de Seu Nonato."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Minas_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
       "title": "Minas"
@@ -25,10 +38,12 @@
       "title": "Idolatrada"
     },
     {
-      "title": "Leila (Venha Ser Feliz)"
+      "title": "Leila (Venha Ser Feliz)",
+      "note": "O instrumental tem como base \"Milagre dos Peixes\", de 1973."
     },
     {
-      "title": "Paula e Bebeto"
+      "title": "Paula e Bebeto",
+      "note": "Parceria com Caetano Veloso."
     },
     {
       "title": "Simples"

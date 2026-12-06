@@ -1,7 +1,21 @@
 {
+  "history": [
+    "Gal é o segundo álbum solo de Gal Costa, lançado em 1969, poucos meses depois do primeiro, Gal Costa. Para diferenciá-los, às vezes é chamado de Cinema Olympia, o nome da primeira faixa.",
+    "Produzido por Manoel Barenbein, com arranjos e direção musical de Rogério Duprat, é considerado por público e crítica o disco mais psicodélico e experimental de Gal. Um destaque é \"Meu Nome É Gal\", de Erasmo e Roberto Carlos, escrita em homenagem a ela e falando dos preconceitos nos relacionamentos da época.",
+    "Andy Beta, do Pitchfork Review, comparou o disco a \"Barbra Streisand gravando com o Boredoms\" e o colocou entre os \"arquivos mais pesados da Tropicália\"."
+  ],
+  "trivia": [
+    "Gal regravou \"Meu Nome É Gal\" dez anos depois, no disco Gal Tropical, de 1979.",
+    "Foi relançado em vinil pela Polysom junto com o disco anterior, também de 1969."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Gal_(%C3%A1lbum_de_1969)"
+  ],
   "tracks": [
     {
-      "title": "Cinema Olympia"
+      "title": "Cinema Olympia",
+      "note": "Abre o disco e às vezes empresta o nome ao álbum."
     },
     {
       "title": "Tuareg"
@@ -13,7 +27,8 @@
       "title": "País Tropical"
     },
     {
-      "title": "Meu Nome E Gal"
+      "title": "Meu Nome E Gal",
+      "note": "De Erasmo e Roberto Carlos, feita em homenagem a Gal."
     },
     {
       "title": "Como Medo, Com Pedro"

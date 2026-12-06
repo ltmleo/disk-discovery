@@ -1,7 +1,21 @@
 {
+  "history": [
+    "Depois do sucesso dos compactos \"Inútil\"/\"Mim Quer Tocar\" e \"Eu Me Amo\"/\"Rebelde Sem Causa\", o Ultraje a Rigor gravou seu primeiro LP no estúdio Nas Nuvens, lançado pela WEA em 1985. Para o produtor Pena Schmidt, o título era uma provocação das bandas de São Paulo aos grupos do Rio, berço do rock nacional dos anos 1980.",
+    "Nove das onze faixas tocaram muito nas rádios, entre elas \"Zoraide\", \"Ciúme\", \"Independente Futebol Clube\", gravada ao vivo, \"Eu Me Amo\" e \"Marylou\", com Herbert Vianna na guitarra solo. A faixa-título tem participações de Lobão, Leo Jaime, Ritchie e Selvagem Big Abreu, e ganhou clipe no Fantástico. O disco foi platina."
+  ],
+  "trivia": [
+    "É o único disco do Ultraje com o guitarrista Carlinhos Bartolini.",
+    "\"Jesse Go\" e \"Se Você Sabia\" foram as únicas faixas que não estouraram nas rádios.",
+    "\"Inútil\" e \"Mim Quer Tocar\" foram regravadas para o LP."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/N%C3%B3s_Vamos_Invadir_Sua_Praia"
+  ],
   "tracks": [
     {
-      "title": "Nós vamos invadir sua praia"
+      "title": "Nós vamos invadir sua praia",
+      "note": "Com Lobão, Leo Jaime, Ritchie e Selvagem Big Abreu; clipe exibido no Fantástico."
     },
     {
       "title": "Rebelde sem causa"
@@ -19,7 +33,8 @@
       "title": "Inútil"
     },
     {
-      "title": "Marylou"
+      "title": "Marylou",
+      "note": "Com Herbert Vianna, dos Paralamas, na guitarra solo."
     },
     {
       "title": "Jesse Go"
@@ -31,7 +46,8 @@
       "title": "Se você sabia"
     },
     {
-      "title": "Independente futebol clube"
+      "title": "Independente futebol clube",
+      "note": "Gravada ao vivo."
     },
     {
       "title": "Inútil"
@@ -43,7 +59,8 @@
       "title": "Hino dos cafajestes"
     },
     {
-      "title": "Marylou (Versão carnaval)"
+      "title": "Marylou (Versão carnaval)",
+      "note": "Com Herbert Vianna, dos Paralamas, na guitarra solo."
     },
     {
       "title": "Ricota"

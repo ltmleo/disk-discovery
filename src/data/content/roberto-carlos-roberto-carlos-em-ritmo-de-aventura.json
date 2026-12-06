@@ -1,40 +1,53 @@
 {
+  "history": [
+    "Roberto Carlos em Ritmo de Aventura é o sétimo álbum de estúdio de Roberto, lançado pela CBS em novembro de 1967, no auge da Jovem Guarda. Está associado ao filme homônimo de Roberto Farias, lançado em 1968, sua estreia como protagonista no cinema, num modelo inspirado nos filmes dos Beatles.",
+    "Gravado principalmente em agosto de 1967, com \"Eu Sou Terrível\" registrada em outubro, chegou às lojas antes do filme. Reúne sucessos como \"Eu Sou Terrível\", \"Como É Grande o Meu Amor por Você\", \"Por Isso Corro Demais\", \"Quando\" e \"Só Vou Gostar de Quem Gosta de Mim\", misturando o rock e o pop da Jovem Guarda com soul e arranjos orquestrais, já apontando para a fase romântica.",
+    "As faixas tocaram muito nas rádios, e o disco ficou em 24º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil."
+  ],
+  "trivia": [
+    "A base foi gravada por membros de Renato e seus Blue Caps, do RC-5 e da banda de Lafayette Coelho, com metais, quarteto de cordas, flauta e gaita."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Roberto_Carlos_em_Ritmo_de_Aventura"
+  ],
   "tracks": [
     {
-      "title": "Detalhes"
+      "title": "Eu Sou Terrível",
+      "note": "Gravada em outubro de 1967, depois do restante do disco."
     },
     {
-      "title": "Como Dois e Dois"
+      "title": "Como É Grande o Meu Amor Por Você"
     },
     {
-      "title": "A Namorada"
+      "title": "Por Isso Corro Demais"
     },
     {
-      "title": "Você Não Sabe o Que Vai Perder"
+      "title": "Você Deixou Alguém a Esperar"
     },
     {
-      "title": "Traumas"
+      "title": "De Que Vale Tudo Isso"
     },
     {
-      "title": "Eu Só Tenho um Caminho"
+      "title": "Folhas de Outono"
     },
     {
-      "title": "Todos Estão Surdos"
+      "title": "Quando"
     },
     {
-      "title": "Debaixo dos Caracóis dos Seus Cabelos"
+      "title": "É o Tempo de Amar"
     },
     {
-      "title": "Se Eu Partir"
+      "title": "Você Não Serve Pra Mim"
     },
     {
-      "title": "I Love You"
+      "title": "E Por Isso Estou Aqui"
     },
     {
-      "title": "De Tanto Amor"
+      "title": "O Sósia"
     },
     {
-      "title": "Amada, Amante"
+      "title": "Só Vou Gostar de Quem Gosta de Mim"
     }
   ]
 }

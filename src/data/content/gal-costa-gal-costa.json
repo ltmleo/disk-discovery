@@ -1,31 +1,16 @@
 {
-  "tracks": [
-    {
-      "title": "Cinema Olympia"
-    },
-    {
-      "title": "Tuareg"
-    },
-    {
-      "title": "Cultura E Civilizacao"
-    },
-    {
-      "title": "País Tropical"
-    },
-    {
-      "title": "Meu Nome E Gal"
-    },
-    {
-      "title": "Como Medo, Com Pedro"
-    },
-    {
-      "title": "The Empty Boat"
-    },
-    {
-      "title": "Objeto Sim, Objeto Nao"
-    },
-    {
-      "title": "Pulsars E Quasars"
-    }
-  ]
+  "history": [
+    "Gal Costa já tinha dividido o disco Domingo com Caetano Veloso e participado do Tropicália ou Panis et Circencis quando gravou seu primeiro álbum solo, em 1968. A Philips segurou o lançamento depois da prisão de Caetano e Gil pela ditadura, e o disco só saiu em março de 1969. É considerado o álbum que fechou a Tropicália.",
+    "No lugar da cantora bossa-novista de Domingo, surge uma Gal moderna, que busca referências em James Brown, Janis Joplin, Jorge Ben, Erasmo e Roberto Carlos. \"Não Identificado\", de Caetano, e \"Que Pena\", de Jorge Ben, cantada em dueto com Caetano, passaram mais de três meses nas paradas. Gil divide \"Sebastiana\" com ela, e o disco traz também \"Divino, Maravilhoso\" e \"Baby\".",
+    "Para a Rolling Stone Brasil, foi a partir deste disco que Gal \"se tornou a figura feminina mais importante da Tropicália\"."
+  ],
+  "trivia": [
+    "\"Divino, Maravilhoso\", de Caetano e Gil, foi cantada por Gal no Festival da Record.",
+    "Ficou em 80º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Gal_Costa_(%C3%A1lbum_de_1969)"
+  ],
+  "tracks": []
 }

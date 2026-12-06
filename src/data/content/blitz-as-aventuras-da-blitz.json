@@ -1,4 +1,17 @@
 {
+  "history": [
+    "As Aventuras da Blitz é o álbum de estreia da banda, lançado em 1982, com Evandro Mesquita na voz, Lobão na bateria e Fernanda Abreu e Márcia Bulcão nos vocais de apoio. O primeiro single, \"Você Não Soube Me Amar\", entrou na trilha da novela Sol de Verão, da Globo, e vendeu mais de 700 mil cópias. O álbum passou de 100 mil.",
+    "As duas últimas faixas, \"Cruel Cruel Esquizofrenético Blues\" e \"Ela Foi Morar Comigo na Lua\", foram proibidas pela censura por conter palavras consideradas vulgares. A gravadora inutilizou as duas no vinil riscando os discos à mão: elas só aparecem inteiras na versão em CD."
+  ],
+  "trivia": [
+    "A capa, de Gringo Cardia e Luiz Stein, imita um desenho: as roupas foram recortadas e coladas à mão sobre os corpos dos integrantes.",
+    "O nome da banda usa uma fonte inspirada nos gibis dos X-Men, e o título também é uma referência aos quadrinhos.",
+    "Em 1994, \"Mais Uma de Amor (Geme Geme)\" virou tema da novela A Viagem."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/As_Aventuras_da_Blitz_1"
+  ],
   "tracks": [
     {
       "title": "Blitz Cabeluda"
@@ -25,13 +38,15 @@
       "title": "Eu Só Ando A Mil"
     },
     {
-      "title": "Mais Uma De Amor (Geme Geme)"
+      "title": "Mais Uma De Amor (Geme Geme)",
+      "note": "Tema da novela A Viagem, em 1994."
     },
     {
       "title": "Volta Ao Mundo"
     },
     {
-      "title": "Você Não Soube Me Amar"
+      "title": "Você Não Soube Me Amar",
+      "note": "Trilha da novela Sol de Verão; mais de 700 mil cópias vendidas."
     },
     {
       "title": "Ela Quer Morar Comigo Na Lua"

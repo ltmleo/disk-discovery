@@ -1,7 +1,16 @@
 {
+  "history": [
+    "Caetano Veloso é o segundo álbum de estúdio de Caetano e o primeiro solo, gravado em 1967 e lançado pela Philips em janeiro de 1968, com arranjos de Júlio Medaglia, Damiano Cozzella e Sandino Hohagen.",
+    "A faixa de abertura, \"Tropicália\", daria nome ao disco coletivo lançado meses depois e ao movimento inteiro. O LP ficou em 37º lugar na lista dos maiores discos brasileiros da Rolling Stone Brasil e entrou para o Hall da Fama do Grammy Latino em 2001."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Caetano_Veloso_(%C3%A1lbum_de_1968)"
+  ],
   "tracks": [
     {
-      "title": "Tropicália"
+      "title": "Tropicália",
+      "note": "Abre o disco e daria nome ao álbum-manifesto e ao movimento."
     },
     {
       "title": "Clarice"
