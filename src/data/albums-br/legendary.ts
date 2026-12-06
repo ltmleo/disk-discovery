@@ -12,6 +12,7 @@ export const LEGENDARY_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Cravo e Canela (feat. Lô Borges)",
+    tagline: "Uma esquina de Belo Horizonte virou o maior disco brasileiro de todos os tempos.",
   },
   {
     id: "novos-baianos-acabou-chorare",
@@ -23,6 +24,7 @@ export const LEGENDARY_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Mistério do Planeta",
+    tagline: "Hendrix e João Gilberto no mesmo sítio em Jacarepaguá: o samba ganhou guitarra.",
   },
   {
     id: "secos-and-molhados-secos-and-molhados",
@@ -34,6 +36,7 @@ export const LEGENDARY_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Sangue Latino",
+    tagline: "Maquiagem, poesia e folclore: um milhão de discos no auge da ditadura.",
   },
   {
     id: "chico-buarque-construcao",
@@ -45,6 +48,7 @@ export const LEGENDARY_BR: Album[] = [
     label: "",
     genre: "Pop",
     previewTrack: "Construção",
+    tagline: "Chico volta do exílio e põe o operário, a censura e o país inteiro em dodecassílabos.",
   },
   {
     id: "joao-gilberto-chega-de-saudade",
@@ -56,5 +60,6 @@ export const LEGENDARY_BR: Album[] = [
     label: "",
     genre: "Bossa nova",
     previewTrack: "Chega de Saudade",
+    tagline: "O LP que apresentou a bossa nova ao mundo, com uma voz pequena e um violão novo.",
   },
 ];

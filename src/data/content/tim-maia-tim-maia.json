@@ -1,40 +1,58 @@
 {
+  "history": [
+    "De volta ao Brasil, Tim Maia tinha conseguido que amigos gravassem suas canções, como \"Não Vou Ficar\", sucesso com Roberto Carlos em 1969, mas seus próprios compactos venderam pouco. A sorte mudou quando foi contratado pela Polydor, da CBD-Philips, cujo diretor artístico Jairo Pires o conhecia dos tempos de técnico de som. Os Mutantes e Erasmo Carlos também tinham falado bem dele ao presidente da gravadora, André Midani.",
+    "Nelson Motta, então produzindo Elis Regina, ouviu a gravação de \"Primavera (Vai Chuva)\" e chamou Tim para mostrar canções a ela. Elis gravou \"These Are the Songs\" em dueto com ele, e a repercussão fez a gravadora acelerar o disco dele. As gravações foram em São Paulo e no Rio, entre agosto de 1969 e maio de 1970.",
+    "Lançado em junho de 1970, o álbum mistura soul, funk e baião e vendeu muito bem. Traz \"Coroné Antônio Bento\", de João do Vale e Luiz Wanderley, \"Eu Amo Você\" e \"Primavera (Vai Chuva)\", de Cassiano e Silvio Rochael, e \"Azul da Cor do Mar\"."
+  ],
+  "trivia": [
+    "Tim decidiu gravar \"Coroné Antônio Bento\" em cima da hora e não deu tempo de decorar a letra: quem canta a segunda parte é Camarão.",
+    "\"Cristina\", parceria com Carlos Imperial, foi inspirada pelos quadris da empregada de Maria Gladys, amiga de Tim.",
+    "\"Jurema\" e \"Primavera (Vai Chuva)\" foram as primeiras gravadas, em agosto de 1969, no estúdio Scatena.",
+    "O Discoteca Básica dedicou um episódio ao disco na primeira temporada."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Tim_Maia_(%C3%A1lbum_de_1970)"
+  ],
   "tracks": [
     {
-      "title": "A Festa Do Santo Reis"
+      "title": "Coroné Antonio Bento",
+      "note": "Soul com baião; a segunda parte é cantada por Camarão, porque Tim não teve tempo de aprender a letra."
     },
     {
-      "title": "Não Quero Dinheiro (Só Quero Amar)"
+      "title": "Cristina"
     },
     {
-      "title": "Salve Nossa Senhora"
+      "title": "Jurema"
     },
     {
-      "title": "Um Dia Eu Chego Lá"
+      "title": "Padre Cícero",
+      "note": "Soul e baião em clima épico, sobre o ícone religioso."
     },
     {
-      "title": "Não Vou Ficar"
+      "title": "Flamengo"
     },
     {
-      "title": "Broken Heart"
+      "title": "Você Fingiu"
     },
     {
-      "title": "Você"
+      "title": "Eu Amo Você"
     },
     {
-      "title": "Preciso Aprender A Ser Só"
+      "title": "Primavera (Vai Chuva)",
+      "note": "De Cassiano e Silvio Rochael; foi ouvindo esta gravação que Nelson Motta levou Tim até Elis Regina."
     },
     {
-      "title": "I Don't Know What to Do with Myself"
+      "title": "Risos"
     },
     {
-      "title": "É Por Você Que Vivo"
+      "title": "Azul Da Cor Do Mar"
     },
     {
-      "title": "Meu País"
+      "title": "Cristina Nº 2"
     },
     {
-      "title": "I Don't Care"
+      "title": "Tributo À Booker Pittman"
     }
   ]
 }

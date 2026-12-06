@@ -1,10 +1,25 @@
 {
+  "history": [
+    "Em meados dos anos 1960, Vinicius de Moraes ficou fascinado por um LP de samba de roda com influências do candomblé da Bahia. Baden Powell também tinha ido à Bahia e voltado encantado com os cantos do candomblé. Desse interesse em comum entre samba e religiosidade nasceu o projeto dos Afro-Sambas.",
+    "Gravado em 1966 por Baden, Vinicius e o Quarteto em Cy, o disco mistura instrumentos do candomblé e da umbanda, como atabaques e afoxés, a timbres mais comuns à música brasileira, como agogôs, saxofones e pandeiros. São oito canções, abertas pelo \"Canto de Ossanha\".",
+    "Em 1990, Baden regravou o álbum, de novo com o Quarteto em Cy, mantendo basicamente os arranjos e buscando melhor qualidade de som, como homenagem ao amigo Vinicius, que já tinha morrido."
+  ],
+  "trivia": [
+    "Não confundir com o disco de mesmo nome gravado ao vivo, com outra capa.",
+    "\"Canto de Ossanha\" está em 9º lugar na lista das 100 maiores músicas brasileiras da Rolling Stone Brasil.",
+    "Ficou em 13º lugar na votação dos 162 especialistas do Discoteca Básica."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Os_Afro-sambas_(1966)"
+  ],
   "tracks": [
     {
       "title": "ABERTURA"
     },
     {
-      "title": "CANTO de OSSANHA"
+      "title": "CANTO de OSSANHA",
+      "note": "Abre o disco; 9ª na lista das 100 maiores músicas brasileiras da Rolling Stone Brasil."
     },
     {
       "title": "LABAREDA"

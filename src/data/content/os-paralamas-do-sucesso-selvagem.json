@@ -1,4 +1,19 @@
 {
+  "history": [
+    "Selvagem? é o terceiro álbum de estúdio dos Paralamas do Sucesso, lançado em 24 de abril de 1986. Antes de qualquer música ser composta, a banda já tinha decidido a capa e o título, mesmo com a gravadora reticente: o objetivo, segundo o baixista Bi Ribeiro, era \"desafiar, provocar, mostrar independência\".",
+    "\"A Novidade\" é uma parceria com Gilberto Gil. Décadas depois, durante os protestos de 2013, Bi disse se impressionar com o fato de a faixa-título ainda estar em sintonia com o Brasil.",
+    "É o segundo disco mais vendido da banda, atrás só de Vamo Batê Lata, e em 2022 foi eleito por 25 especialistas, numa enquete do jornal O Globo, um dos melhores discos brasileiros dos últimos 40 anos."
+  ],
+  "trivia": [
+    "O \"selvagem\" da capa é Pedro Ribeiro, irmão de Bi, fotografado num acampamento no cerrado de Brasília depois de uma semana sem tomar banho.",
+    "Ele usava uma faixa de judô e segurava um arco ganho de um indígena, com o qual o grupo pretendia caçar aves.",
+    "A foto ficou pregada na parede da sala de ensaio, na casa da avó dos irmãos, entre pôsteres de Alceu Valença e Jimi Hendrix.",
+    "O Discoteca Básica dedicou um episódio ao disco na quarta temporada."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Selvagem%3F"
+  ],
   "tracks": [
     {
       "title": "Alagados"
@@ -7,7 +22,8 @@
       "title": "Teerã"
     },
     {
-      "title": "A Novidade"
+      "title": "A Novidade",
+      "note": "Parceria com Gilberto Gil."
     },
     {
       "title": "Melô do Marinheiro"
@@ -16,7 +32,8 @@
       "title": "Marujo Dub"
     },
     {
-      "title": "Selvagem"
+      "title": "Selvagem",
+      "note": "Em 2013, Bi Ribeiro disse se impressionar com o quanto a letra ainda servia ao Brasil."
     },
     {
       "title": "A Dama e o Vagabundo"

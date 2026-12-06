@@ -1,4 +1,18 @@
 {
+  "history": [
+    "Carlos, Erasmo é o sétimo álbum de estúdio de Erasmo Carlos e o primeiro pela Philips. Para o jornalista André Barcinski, o disco marca uma virada na carreira depois do sucesso na Jovem Guarda: Erasmo tinha saído da RGE em busca de novos caminhos.",
+    "Lançado em 1971, com a maior parte das faixas assinadas por Erasmo e Roberto Carlos, é considerado um dos discos mais importantes de sua carreira e um clássico do rock brasileiro.",
+    "Mais de cinquenta anos depois, \"É Preciso Dar um Jeito, Meu Amigo\" ganhou nova vida no filme Ainda Estou Aqui, de Walter Salles, sobre a luta de Eunice Paiva durante a ditadura, e voltou às paradas de streaming no Brasil."
+  ],
+  "trivia": [
+    "É o único disco de Erasmo na lista dos 100 maiores da Rolling Stone Brasil, em 31º lugar.",
+    "Foi relançado em vinil de 180 gramas pela Polysom em 2013 e saiu pela primeira vez nos EUA em 2017, pela Light In The Attic.",
+    "O Discoteca Básica dedicou um episódio ao disco na segunda temporada."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Carlos,_Erasmo"
+  ],
   "tracks": [
     {
       "title": "De Noite na Cama"
@@ -7,7 +21,8 @@
       "title": "Masculino, Feminino"
     },
     {
-      "title": "É Preciso Dar um Jeito, Meu Amigo"
+      "title": "É Preciso Dar um Jeito, Meu Amigo",
+      "note": "Voltou às paradas em 2024 por causa do filme Ainda Estou Aqui."
     },
     {
       "title": "Dois Animais na Selva Suja da Rua"

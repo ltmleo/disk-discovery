@@ -1,10 +1,27 @@
 {
+  "history": [
+    "Os Mutantes estrearam na TV Record, tocando no programa O Pequeno Mundo de Ronnie Von versões rock de peças eruditas e sucessos dos Beatles. Em 1967, por indicação do maestro Rogério Duprat, conheceram Gilberto Gil e com ele apresentaram \"Domingo no Parque\" no III Festival de Música Popular Brasileira, ficando em segundo lugar. A partir daí, mergulharam na Tropicália.",
+    "O disco de estreia foi gravado no início de 1968, com produção de Manoel Barenbein e arranjos de Duprat. É um laboratório: mudanças de ritmo, guitarras distorcidas, ruídos, sonoplastia e objetos fora do comum, como uma bomba de inseticida em \"Le Premier Bonheur du Jour\". A influência dos Beatles se mistura ao samba em \"A Minha Menina\", ao candomblé em \"Bat Macumba\" e ao baião em \"Maria Fulô\".",
+    "Lançado em junho de 1968, é considerado um dos discos mais importantes da música brasileira e ficou em 9º lugar na lista dos 100 maiores da Rolling Stone Brasil."
+  ],
+  "trivia": [
+    "Segundo Rita Lee, Gil e Caetano compuseram \"Panis et Circenses\" em quinze minutos.",
+    "\"A Minha Menina\" foi feita por Jorge Ben a pedido de Rita, que foi buscá-la no apartamento dele.",
+    "Rita diz que \"O Relógio\" é uma homenagem ao próprio relógio dela.",
+    "A banda recusou o convite do programa Jovem Guarda porque a emissora não aceitava a quantidade de equipamento que eles levavam."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Os_Mutantes_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
-      "title": "Panis et circenses"
+      "title": "Panis et circenses",
+      "note": "De Gil e Caetano, composta \"em apenas quinze minutos\", segundo Rita Lee."
     },
     {
-      "title": "A Minha Menina"
+      "title": "A Minha Menina",
+      "note": "Feita por Jorge Ben a pedido de Rita Lee."
     },
     {
       "title": "O Relógio"

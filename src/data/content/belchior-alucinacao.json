@@ -1,4 +1,19 @@
 {
+  "history": [
+    "Alucinação é o segundo álbum de estúdio de Belchior, lançado em 1976 pelo selo Philips. Traz as canções que o consagraram, como \"Apenas um Rapaz Latino-Americano\", \"Como Nossos Pais\" e \"Velha Roupa Colorida\". Vendeu trinta mil cópias no primeiro mês e mais de quinhentas mil no total, transformando o cantor num ídolo de massa.",
+    "A crítica se dividiu. Na Folha, Renato de Moraes elogiou as longas letras narrativas, ao estilo de Bob Dylan, sobre uma base que passeia por blues, country, baião e rock. No Globo, Sérgio Cabral chamou o disco de \"desperdício de talento\" e achou velho tudo o que nele se pretendia novo; seu colega Nelson Motta discordou e elogiou justamente essa busca pelo novo, além da produção de Marco Mazzola.",
+    "Com o tempo, virou clássico. Em dez faixas, Belchior fala da angústia do interiorano na cidade grande e do ocaso do sonho hippie, \"com ironia e um pouco de amargura\". \"Como Nossos Pais\" ganhou projeção ainda maior na voz de Elis Regina."
+  ],
+  "trivia": [
+    "Sobre o título, Belchior disse em 1977: \"Viver é mais importante que pensar sobre a vida. É uma forma de delírio absoluto, entende?\".",
+    "A foto da capa é de Januário Garcia; as cores e luzes vieram da técnica de solarização.",
+    "Para a pesquisadora Josely Teixeira Carlos, o disco \"resume o sentimento de toda uma geração brasileira, interiorana no meio da cidade grande\".",
+    "O Discoteca Básica dedicou um episódio ao álbum na quarta temporada."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Alucina%C3%A7%C3%A3o_(%C3%A1lbum_de_Belchior)"
+  ],
   "tracks": [
     {
       "title": "Apenas Um Rapaz Latino Americano"
@@ -7,7 +22,8 @@
       "title": "Velha Roupa Colorida"
     },
     {
-      "title": "Como Nossós Pais"
+      "title": "Como Nossós Pais",
+      "note": "Ganhou projeção ainda maior na voz de Elis Regina."
     },
     {
       "title": "Sujeito de Sórte"

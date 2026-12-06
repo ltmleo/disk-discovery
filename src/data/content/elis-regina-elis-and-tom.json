@@ -1,34 +1,63 @@
 {
+  "history": [
+    "Gravar um disco com Tom Jobim foi o presente que Elis Regina recebeu pelos seus dez anos de contrato com a Philips. As sessões aconteceram entre 22 de fevereiro e 9 de março de 1974, nos estúdios da MGM em Los Angeles.",
+    "Os arranjos são de César Camargo Mariano, pianista e então marido de Elis, que inovou ao levar instrumentos elétricos para a bossa nova. Elis canta de forma contida e suave clássicos como \"Corcovado\" e \"Inútil Paisagem\", às vezes em dueto com Tom, que em outros momentos só a acompanha ao violão ou ao piano. \"Águas de Março\" virou o maior sucesso do disco.",
+    "Lançado em agosto de 1974, Elis & Tom fez sucesso de vendas e de crítica. Ganhou relançamento especial nos 30 anos, em 2004, e foi escolhido em 2007 o 11º melhor disco brasileiro pela Rolling Stone Brasil."
+  ],
+  "trivia": [
+    "\"Modinha\" foi a única faixa arranjada inteiramente por Tom Jobim.",
+    "Antes do disco, o empresário Roberto de Oliveira dizia que Elis tinha \"talento, sucesso, mas não tinha prestígio\", e trabalhou para mudar isso.",
+    "Até 2013 o disco ainda aparecia entre os destaques de vendas do iTunes no Brasil.",
+    "O Discoteca Básica dedicou um episódio especial ao álbum."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Elis_%26_Tom"
+  ],
   "tracks": [
     {
-      "title": "Na Batucada da Vida"
+      "title": "Águas de Março",
+      "note": "O maior sucesso do disco."
     },
     {
-      "title": "Travessia"
+      "title": "Pois É"
     },
     {
-      "title": "Conversando no Bar"
+      "title": "Só Tinha de Ser Com Você"
     },
     {
-      "title": "Ponta de Areia"
+      "title": "Modinha",
+      "note": "A única faixa com arranjo inteiramente de Tom Jobim."
     },
     {
-      "title": "O Mestre Sala dos Mares"
+      "title": "Triste"
     },
     {
-      "title": "Amor Ate o Fim"
+      "title": "Corcovado"
     },
     {
-      "title": "Dois pra Lá, Dois pra Cá"
+      "title": "O Que Tinha de Ser"
     },
     {
-      "title": "Maria Rosa"
+      "title": "Retrato em Branco e Preto"
     },
     {
-      "title": "Caça á Raposa"
+      "title": "Brigas Nunca Mais"
     },
     {
-      "title": "O Compositor Me Disse"
+      "title": "Por Toda a Minha Vida"
+    },
+    {
+      "title": "Fotografia"
+    },
+    {
+      "title": "Soneto de Separação"
+    },
+    {
+      "title": "Chovendo na Roseira"
+    },
+    {
+      "title": "Inútil Paisagem"
     }
   ]
 }

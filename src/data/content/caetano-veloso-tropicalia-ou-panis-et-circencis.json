@@ -1,10 +1,28 @@
 {
+  "history": [
+    "Em 1967, Caetano Veloso e Gilberto Gil causaram impacto no III Festival de Música Popular da TV Record, lançando ali as bases do Tropicalismo: uma mistura das tradições brasileiras com vanguarda, pop, rock e concretismo. Em maio de 1968 começaram as gravações do disco que seria o manifesto musical do movimento.",
+    "Participaram Gal Costa, Nara Leão, Os Mutantes (então Arnaldo Baptista, Rita Lee e Sérgio Dias) e Tom Zé, com letras dos poetas Capinam e Torquato Neto e arranjos do maestro Rogério Duprat. O disco usa colagens e efeitos de sonoplastia e tinha como referência o Sgt. Pepper's, dos Beatles. Abre com \"Miserere Nobis\", de Gil e Capinam, e logo depois revisita \"Coração Materno\", canção até então considerada de mau gosto.",
+    "Lançado pela Philips em julho de 1968, o LP foi considerado pela crítica do Estadão um dos melhores do ano. Décadas depois, ficou em 2º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil."
+  ],
+  "trivia": [
+    "O título é latim para \"pão e circo\".",
+    "A capa, de Rubens Gerchman sobre foto de Olivier Perroy, tem Gil sentado no chão repetindo a pose de Oswald de Andrade num retrato dos modernistas de 1922.",
+    "Caetano aparece segurando um retrato de Nara, referência a fotos de grupo dos dadaístas; Tom Zé está vestido de \"homem da mala\".",
+    "Rita Lee e Guilherme Araújo sugeriram a maior parte das roupas, para que predominassem o verde e o amarelo.",
+    "\"Baby\", cantada por Gal Costa, foi o grande sucesso do disco."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Tropicalia_ou_Panis_et_Circencis"
+  ],
   "tracks": [
     {
-      "title": "Miserere Nobis"
+      "title": "Miserere Nobis",
+      "note": "De Gilberto Gil e Capinam, abre o disco."
     },
     {
-      "title": "Coração Materno"
+      "title": "Coração Materno",
+      "note": "Uma canção então considerada de mau gosto, recolocada no centro do manifesto."
     },
     {
       "title": "Panis Et Circenses"
@@ -19,7 +37,8 @@
       "title": "Geléia Geral"
     },
     {
-      "title": "Baby"
+      "title": "Baby",
+      "note": "Cantada por Gal Costa, o grande sucesso do álbum."
     },
     {
       "title": "Três Caravelas (Las Três Carabelas)"

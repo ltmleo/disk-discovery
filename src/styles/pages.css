@@ -1222,3 +1222,13 @@ html.is-inspecting .np {
   font: 0.75rem var(--f-type);
   color: var(--ink-soft);
 }
+
+/* AI-drafted story (content.aiDraft): visible until a human reviews the text. */
+.ai-note {
+  margin: -4px 0 14px;
+  padding: 8px 12px;
+  border: 2px dashed var(--ink-soft);
+  background: rgba(255, 255, 255, 0.45);
+  font: 0.82rem/1.45 var(--f-type);
+  color: var(--ink-soft);
+}

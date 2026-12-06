@@ -112,6 +112,14 @@ function storyBody(album: Album): HTMLElement {
         const story = content.history?.length
           ? [
               h('h2', { class: 'section-label' }, 'A história'),
+              content.aiDraft
+                ? h(
+                    'p',
+                    { class: 'ai-note', role: 'note' },
+                    '🤖 Texto gerado por IA a partir da Wikipédia e ainda não revisado: pode conter erros. ',
+                    ...(content.sources ?? []).slice(0, 1).map((u) => h('a', { href: u, target: '_blank', rel: 'noopener' }, 'Ver a fonte')),
+                  )
+                : null,
               h('div', { class: 'prose' }, content.history.map((p) => h('p', {}, p))),
             ]
           : [
@@ -132,7 +140,7 @@ function storyBody(album: Album): HTMLElement {
             ? trackList(album, content)
             : h('p', { class: 'track__note' }, 'Lista de faixas indisponível.'),
         ];
-        body.replaceChildren(...sections.filter((n): n is HTMLElement => n !== null));
+        body.replaceChildren(...sections.flat().filter((n): n is HTMLElement => n !== null));
       },
       () => {
         body.removeAttribute('aria-busy');

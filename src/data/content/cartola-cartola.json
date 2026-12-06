@@ -1,7 +1,21 @@
 {
+  "history": [
+    "Cartola, de 1976, é o segundo álbum de estúdio do sambista carioca, lançado de novo pelo selo Discos Marcus Pereira. A produção foi de Juarez Barroso, que morreu um mês antes do lançamento: foi o último trabalho dele como produtor.",
+    "O disco reúne sambas que viraram obras-primas da música popular brasileira, como \"As Rosas Não Falam\", \"Preciso Me Encontrar\" e \"O Mundo É um Moinho\", esta gravada com o violão do jovem Guinga. Completam o repertório \"Minha\", \"Aconteceu\", \"Sei Chorar\", \"Cordas de Aço\" e duas parcerias que incluem a filha de Cartola, Creusa: \"Sala de Recepção\" e \"Ensaboa\".",
+    "Foi um grande sucesso de crítica, lançado no auditório da Associação Brasileira de Imprensa, no centro do Rio. Anos depois, ficou em 8º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil."
+  ],
+  "trivia": [
+    "O lançamento aconteceu na ABI, a Associação Brasileira de Imprensa.",
+    "O Discoteca Básica dedicou um episódio ao disco na primeira temporada."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Cartola_II"
+  ],
   "tracks": [
     {
-      "title": "O Mundo É um Moinho"
+      "title": "O Mundo É um Moinho",
+      "note": "Gravada com o jovem Guinga ao violão."
     },
     {
       "title": "Minha"

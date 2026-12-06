@@ -1,13 +1,31 @@
 {
+  "history": [
+    "Depois do primeiro disco, É Ferro na Boneca (1970), os Novos Baianos se mudaram para o Rio e acabaram dividindo um sítio na estrada de Jacarepaguá, onde viviam juntos como uma comunidade. Um dia, um homem de terno e gravata tocou a campainha do apartamento em que o grupo ainda morava, em Botafogo. Dadi achou que era a Polícia Federal. Era João Gilberto.",
+    "João virou mentor da banda. Visitava o sítio com Miúcha e a pequena Bebel, ouvia o que eles estavam criando e apresentou a turma ao \"samba de verdade\" de Assis Valente, ao choro de Jacob do Bandolim e Waldir Azevedo. O conselho era olhar para dentro. Dessa mistura com a guitarra expressiva de Jimi Hendrix nasceu um disco que junta samba, baião, afoxé e rock psicodélico.",
+    "Lançado pela Som Livre em 1972, Acabou Chorare respondeu à tristeza que dominava a música brasileira com alegria e deboche, em plena ditadura. \"Preta Pretinha\" virou mania nacional, e \"Besta é Tu\" e \"Tinindo Trincando\" tomaram as rádios. Em 2007, a Rolling Stone Brasil o elegeu o melhor disco brasileiro de todos os tempos."
+  ],
+  "trivia": [
+    "\"Brasil Pandeiro\", sugerida por João Gilberto, foi escrita por Assis Valente para Carmen Miranda, que a recusou.",
+    "O título veio de uma história que João contou sobre a filha Bebel, ainda bebê, com seu jeito bossa-nova de falar.",
+    "Paulinho Boca de Cantor e Moraes Moreira chegaram a ser presos num armazém só por causa do cabelo comprido, e foram soltos logo depois.",
+    "Cantoras como Marisa Monte, Vanessa da Mata, Céu e Roberta Sá citam o disco como influência."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Acabou_Chorare"
+  ],
   "tracks": [
     {
-      "title": "Brasil Pandeiro"
+      "title": "Brasil Pandeiro",
+      "note": "O samba de Assis Valente que Carmen Miranda recusou, trazido para o grupo por João Gilberto."
     },
     {
-      "title": "Preta Pretinha"
+      "title": "Preta Pretinha",
+      "note": "Virou mania nacional em 1972."
     },
     {
-      "title": "Tinindo Trincando"
+      "title": "Tinindo Trincando",
+      "note": "Baião com rock psicodélico, um dos sucessos de rádio do disco."
     },
     {
       "title": "Swing de Campo Grande"

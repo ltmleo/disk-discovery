@@ -84,14 +84,17 @@ export function rankCollections(results: ItunesItem[], album: AlbumLike): Itunes
     if (!name) continue; // non-Latin names normalise to '' and would prefix-match anything
     let score = 0;
     if (name === record) score += 4;
-    else if (name.startsWith(record) || record.startsWith(name)) score += 2;
+    // Store name longer than the record ("Tim Maia 1970" for "Tim Maia"): likely the same album.
+    else if (name.startsWith(record)) score += 2;
+    // Store name is only the start of the record ("Elis" for "Elis & Tom"): usually ANOTHER album.
+    else if (record.startsWith(name)) score += 0.5;
     else continue;
     // Check the raw name: edition markers usually live in the parentheses norm() strips.
     const raw = r.collectionName.toLowerCase();
     if (NOT_ORIGINAL.test(raw) && !NOT_ORIGINAL.test(album.title.toLowerCase())) score -= 2;
     else score += 1;
     const released = Number(r.releaseDate?.slice(0, 4));
-    if (album.year && released && Math.abs(released - album.year) <= 1) score += 1;
+    if (album.year && released && Math.abs(released - album.year) <= 1) score += released === album.year ? 2 : 1;
     if (!/deluxe|anniversary|expanded|edition|remaster/.test(raw)) score += 1;
     if (/ - (single|ep)$/.test(raw) && !/ - (single|ep)$/i.test(album.title)) continue;
     // Censored editions and 1–3 track releases lose to a full edition when one exists.

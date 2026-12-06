@@ -1,10 +1,27 @@
 {
+  "history": [
+    "Luiz Melodia compôs a primeira música aos 14 anos e, entre 1967 e 1969, escreveu canções como \"Pérola Negra\". Em 1971 e 1972, Gal Costa gravou \"Pérola Negra\" e Maria Bethânia gravou \"Estácio, Holy Estácio\", e o sucesso das duas convenceu a Philips a contratá-lo.",
+    "O disco foi gravado entre dezembro de 1972 e o verão de 1973, todos os dias das 9h às 15h, por dois meses. A produção foi de Guilherme Araújo, com direção musical e arranjos de Perinho Albuquerque. São dez faixas, todas de Melodia, em exatos 28 minutos, misturando o samba de suas origens com blues, rock, soul, funk, choro e samba-canção.",
+    "Lançado em junho de 1973, Pérola Negra foi bem recebido pela crítica, mas vendeu pouco. Quando a Philips propôs um disco de samba sem músicas próprias, Melodia deixou a gravadora."
+  ],
+  "trivia": [
+    "A censura vetou \"Feras Que Virão\" e \"Feto, Poeta do Morro\"; a primeira só foi gravada em 1980, no disco Nós.",
+    "\"Vale Quanto Pesa\" foi dedicada à namorada argentina de Melodia, Deda.",
+    "O disco abre e segue homenageando o Estácio, o bairro onde ele nasceu.",
+    "A nona faixa tem arranjo de Arthur Verocai."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/P%C3%A9rola_Negra_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
-      "title": "Estácio, Eu e Você"
+      "title": "Estácio, Eu e Você",
+      "note": "Samba-choro que abre o disco em homenagem ao bairro onde Melodia nasceu."
     },
     {
-      "title": "Vale Quanto Pesa"
+      "title": "Vale Quanto Pesa",
+      "note": "Dedicada à namorada argentina, Deda."
     },
     {
       "title": "Estácio, Holly Estácio"
@@ -16,7 +33,8 @@
       "title": "Abundantemente Morte"
     },
     {
-      "title": "Pérola Negra"
+      "title": "Pérola Negra",
+      "note": "Antes de virar faixa-título, foi sucesso na voz de Gal Costa em 1971."
     },
     {
       "title": "Magrelinha"

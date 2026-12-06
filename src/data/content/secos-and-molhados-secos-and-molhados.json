@@ -1,4 +1,19 @@
 {
+  "history": [
+    "Secos & Molhados nasceu de um projeto de João Ricardo, que viu numa placa de armazém em Ubatuba o nome que queria: \"um nome que não determina coisa alguma\". Faltava a voz, e ela apareceu na figura de Ney Matogrosso, que vendia artesanato na Praça da República e mexia com teatro e pintura. O grupo começou a tocar na Casa da Badalação e Tédio, ao lado do Teatro Ruth Escobar, e logo chamou a atenção da gravadora Continental.",
+    "O disco de estreia, de agosto de 1973, musica poemas de Vinicius de Moraes, Manuel Bandeira e João Apolinário (pai de João Ricardo) e mistura danças do folclore português com tradições brasileiras, num som mais pesado que o habitual na MPB. A capa com maquiagem forte remetia ao glam rock, e as letras falavam de liberdade, racismo e guerra no momento mais violento do regime militar.",
+    "Foi um fenômeno: vendeu mais de um milhão de cópias no país. \"Sangue Latino\", \"O Vira\", \"Assim Assado\" e \"Rosa de Hiroshima\" se tornaram as músicas mais famosas do grupo."
+  ],
+  "trivia": [
+    "Ney Matogrosso foi apresentado ao grupo pela compositora Luhli, amiga em comum.",
+    "Nos primeiros shows, o trio tocava com Marcelo Frias na bateria, Willi Verdaguer no baixo e John Flavin na guitarra.",
+    "O relançamento em CD ganhou disco de platina em 1997.",
+    "Ficou em 5º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil, em 2007."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Secos_%26_Molhados_(%C3%A1lbum_de_1973)"
+  ],
   "tracks": [
     {
       "title": "Sangue Latino"
@@ -25,7 +40,8 @@
       "title": "El Rey"
     },
     {
-      "title": "Rosa de Hiroshima"
+      "title": "Rosa de Hiroshima",
+      "note": "Poema de Vinicius de Moraes sobre a bomba atômica, musicado pelo grupo."
     },
     {
       "title": "Prece Cósmica"

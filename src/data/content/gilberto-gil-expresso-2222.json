@@ -1,4 +1,15 @@
 {
+  "history": [
+    "Expresso 2222 é o quinto álbum de estúdio de Gilberto Gil, lançado pela Philips em julho de 1972. Marca a volta de Gil ao Brasil depois de três anos de exílio em Londres.",
+    "O título homenageia o trem que Gil pegava para sair da cidade natal rumo a Salvador. A faixa-título ficou tão conhecida que, a partir de 1998, deu nome ao trio elétrico comandado por ele no carnaval da Bahia."
+  ],
+  "trivia": [
+    "Ficou em 26º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil, em 2007."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Expresso_2222"
+  ],
   "tracks": [
     {
       "title": "Pipoca Moderna"

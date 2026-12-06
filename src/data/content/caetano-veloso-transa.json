@@ -1,7 +1,23 @@
 {
+  "history": [
+    "Exilado em Londres desde 1969, Caetano Veloso conseguiu permissão para passar um mês no Brasil em janeiro de 1971, para a missa dos 40 anos de casamento dos pais. No Rio, foi interrogado por militares, que pediram uma canção elogiando a rodovia Transamazônica, então em construção. Ele recusou.",
+    "De volta a Londres, gravou no fim daquele ano, no Chappell's Recording Studios, o disco que chamou de Transa. Chamou os amigos: os arranjos são de Jards Macalé, Tutty Moreno, Moacyr Albuquerque e Áureo de Sousa. Foi, nas palavras dele, \"meu primeiro disco de grupo, gravado quase como um show ao vivo\".",
+    "O LP saiu pela Philips em janeiro de 1972, quando Caetano voltou de vez ao Brasil. Sem referências abertas à política, ele traz ritmos de capoeira e ecos do reggae que tocava entre os imigrantes caribenhos de Londres, e é até hoje objeto de culto."
+  ],
+  "trivia": [
+    "Os arranjadores não apareceram na ficha técnica, e Caetano brigou com o amigo que fez a capa dobrável por causa disso.",
+    "Em 2016, a Pitchfork elegeu \"You Don't Know Me\" a 73ª melhor canção dos anos 70.",
+    "Foi eleito o 10º melhor disco brasileiro pela Rolling Stone Brasil em 2007, e o 8º pela votação do Discoteca Básica em 2022.",
+    "Ganhou prensagem em vinil no exterior em 2008, pelo selo Vinyl Lovers."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Transa_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
-      "title": "You Don't Know Me"
+      "title": "You Don't Know Me",
+      "note": "Para a Pitchfork, uma canção \"que só poderia ter sido escrita do ponto de vista de um exilado\"."
     },
     {
       "title": "Nine Out of Ten"

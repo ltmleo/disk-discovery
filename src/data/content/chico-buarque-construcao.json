@@ -1,7 +1,22 @@
 {
+  "history": [
+    "Chico Buarque deixou o Brasil em 1969, pressionado pela repressão do regime militar, e passou um período exilado na Itália. Ali compôs boa parte das canções que viriam a formar Construção. Quando voltou, em 1970, encontrou a fase mais dura da ditadura, com censura rígida e perseguição a artistas engajados.",
+    "O disco de 1971 marca o momento em que a crítica de Chico deixa de ser velada. \"Deus lhe Pague\" abre o LP agradecendo, com ironia, \"por esse pão pra comer, por esse chão pra dormir\"; \"Cordão\" fala da censura; \"Samba de Orly\", parceria com Toquinho e Vinicius, trata do exílio e foi parcialmente censurada. A faixa-título conta a vida de um operário que trabalha até morrer, em versos de doze sílabas que se repetem e trocam de lugar.",
+    "Os arranjos ficaram com Magro, do MPB-4, e com o maestro Rogério Duprat, que trouxe elementos de música erudita. Mas o lirismo continua lá, em \"Valsinha\" e \"Olha Maria\". Em 1972 a revista Realidade chamou Construção de \"o melhor disco feito nos últimos vinte anos no Brasil\"."
+  ],
+  "trivia": [
+    "É o oitavo álbum de estúdio de Chico Buarque.",
+    "Foi eleito o 3º melhor disco brasileiro pela Rolling Stone Brasil e aparece no livro 1001 Discos para Ouvir Antes de Morrer.",
+    "Em 2012, uma votação da Rádio Eldorado com o Estadão o colocou em 6º lugar entre os maiores discos brasileiros."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Constru%C3%A7%C3%A3o_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
-      "title": "Deus Lhe Pague"
+      "title": "Deus Lhe Pague",
+      "note": "Abre o disco com um agradecimento irônico ao \"pão pra comer\" e ao \"chão pra dormir\"."
     },
     {
       "title": "Cotidiano"
@@ -10,7 +25,8 @@
       "title": "Desalento"
     },
     {
-      "title": "Construção"
+      "title": "Construção",
+      "note": "A vida e a morte de um operário em versos de doze sílabas que se repetem e trocam de lugar."
     },
     {
       "title": "Cordao"
@@ -19,7 +35,8 @@
       "title": "Olha Maria"
     },
     {
-      "title": "Samba de Orly"
+      "title": "Samba de Orly",
+      "note": "Parceria com Toquinho e Vinicius sobre o exílio, parcialmente censurada."
     },
     {
       "title": "Valsinha"

@@ -1,10 +1,26 @@
 {
+  "history": [
+    "Em 1993 o manguebeat ganhava força a partir do Recife. Depois de shows na região e de apenas uma apresentação em São Paulo e outra em Belo Horizonte, Chico Science & Nação Zumbi assinaram com a Sony Music. Chico queria Arto Lindsay ou Bill Laswell como produtor, mas a gravadora indicou Liminha, que topou depois de ouvir uma demo em fita cassete.",
+    "No estúdio Nas Nuvens, no Rio, o grupo gravou em sessões de 12 horas, de segunda a sábado. Os percussionistas, muitos vindos do grupo Lamento Negro, não tinham baquetas e usaram as de João Barone. A inexperiência em estúdio e instrumentos pouco comuns na indústria, como as alfaias, tornaram a produção complexa.",
+    "Lançado em abril de 1994, durante o festival Abril Pro Rock, o disco fala de ficção científica, teoria do caos, urbanização e desigualdade no Recife, com forte influência de Josué de Castro, autor de Geografia da Fome e Homens e Caranguejos, citado na faixa-título."
+  ],
+  "trivia": [
+    "O encarte trazia o primeiro manifesto do manguebeat, \"Caranguejos com cérebro\".",
+    "A capa é uma colagem artesanal de fotocópias sobre uma foto de Fred 04; a primeira versão era em preto e branco, mas a gravadora exigiu cores.",
+    "A primeira faixa saúda Zapata, Sandino, Antônio Conselheiro, os Panteras Negras e Zumbi dos Palmares.",
+    "\"Rios, Pontes e Overdrives\", parceria de Chico com Fred 04, também saiu meses depois no disco do Mundo Livre S/A."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Da_Lama_ao_Caos"
+  ],
   "tracks": [
     {
       "title": "Monólogo Ao Pé do Ouvido (Vinheta) / Banditismo por Uma Questão de Classe [Vinheta]"
     },
     {
-      "title": "Rios, Pontes e Overdrives"
+      "title": "Rios, Pontes e Overdrives",
+      "note": "Parceria com Fred 04, também gravada pelo Mundo Livre S/A."
     },
     {
       "title": "A Cidade"
@@ -16,7 +32,8 @@
       "title": "Samba Makossa"
     },
     {
-      "title": "Da Lama ao Caos"
+      "title": "Da Lama ao Caos",
+      "note": "Cita nominalmente o geógrafo Josué de Castro."
     },
     {
       "title": "Maracatu de Tiro Certeiro"

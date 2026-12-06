@@ -12,6 +12,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Menina Mulher da Pele Preta",
+    tagline: "Jorge Ben, o violão e a alquimia: o disco mais místico do samba-rock.",
   },
   {
     id: "caetano-veloso-tropicalia-ou-panis-et-circencis",
@@ -23,6 +24,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Miserere Nobis",
+    tagline: "O manifesto da Tropicália num só LP: pão, circo, Mutantes e Coração Materno.",
   },
   {
     id: "caetano-veloso-transa",
@@ -34,6 +36,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "You Don't Know Me",
+    tagline: "Gravado no exílio em Londres, \"quase como um show ao vivo\", com os amigos.",
   },
   {
     id: "racionais-mc-s-sobrevivendo-no-inferno",
@@ -45,17 +48,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "Hip-hop",
     previewTrack: "Diário de um Detento",
-  },
-  {
-    id: "elis-regina-elis-and-tom",
-    list: "br",
-    rank: 10,
-    title: "Elis & Tom",
-    artist: "Elis Regina e Tom Jobim",
-    year: 1974,
-    label: "",
-    genre: "MPB",
-    previewTrack: "Travessia",
+    tagline: "Do Capão Redondo para o país inteiro: o disco de rap mais vendido do Brasil.",
   },
   {
     id: "cartola-cartola",
@@ -67,6 +60,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "Samba",
     previewTrack: "Preciso Me Encontrar",
+    tagline: "As Rosas Não Falam, O Mundo É um Moinho: o segundo disco de Cartola.",
   },
   {
     id: "titas-cabeca-dinossauro",
@@ -78,6 +72,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "Música do mundo",
     previewTrack: "Bichos Escrotos",
+    tagline: "Prisão, fracasso e um esboço de Da Vinci: os Titãs encontram o próprio grito.",
   },
   {
     id: "baden-powell-os-afro-sambas",
@@ -89,6 +84,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "CANTO de OSSANHA",
+    tagline: "Candomblé, samba e violão: Baden e Vinicius ouvem a Bahia.",
   },
   {
     id: "os-mutantes-os-mutantes",
@@ -100,6 +96,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Panis et circenses",
+    tagline: "Uma bomba de inseticida no estúdio: a estreia psicodélica dos Mutantes.",
   },
   {
     id: "rita-lee-fruto-proibido",
@@ -111,6 +108,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Ovelha Negra",
+    tagline: "Expulsa dos Mutantes, Rita vira a rainha do rock brasileiro com o Tutti Frutti.",
   },
   {
     id: "belchior-alucinacao",
@@ -122,6 +120,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Sujeito de Sórte",
+    tagline: "\"Apenas um rapaz latino-americano\": o cearense que cantou o fim do sonho hippie.",
   },
   {
     id: "chico-science-da-lama-ao-caos",
@@ -133,6 +132,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "A Praieira",
+    tagline: "Caranguejos com cérebro: o manguebeat sai do Recife e toma o país.",
   },
   {
     id: "raul-seixas-krig-ha-bandolo",
@@ -144,6 +144,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Ouro de Tolo",
+    tagline: "O grito de guerra do Tarzan e a estreia solo do maluco beleza.",
   },
   {
     id: "erasmo-carlos-carlos-erasmo",
@@ -155,17 +156,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "Pop",
     previewTrack: "É Preciso Dar um Jeito, Meu Amigo",
-  },
-  {
-    id: "tim-maia-tim-maia",
-    list: "br",
-    rank: 20,
-    title: "Tim Maia",
-    artist: "Tim Maia",
-    year: 1970,
-    label: "",
-    genre: "MPB",
-    previewTrack: "Não Quero Dinheiro (Só Quero Amar)",
+    tagline: "O Tremendão deixa a Jovem Guarda para trás e grava seu clássico.",
   },
   {
     id: "luiz-melodia-perola-negra",
@@ -177,6 +168,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Pérola Negra",
+    tagline: "O poeta do Estácio estreia: blues, rock e samba em 28 minutos.",
   },
   {
     id: "gilberto-gil-expresso-2222",
@@ -188,6 +180,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Back In Bahia",
+    tagline: "De volta do exílio, Gil embarca no trem que vai dar nome a um trio elétrico.",
   },
   {
     id: "os-paralamas-do-sucesso-selvagem",
@@ -199,6 +192,7 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Você",
+    tagline: "Uma foto de acampamento virou capa e pergunta: Selvagem?",
   },
   {
     id: "moacir-santos-coisas",
@@ -208,6 +202,7 @@ export const EPIC_BR: Album[] = [
     artist: "Moacir Santos",
     year: 1965,
     label: "",
+    tagline: "Dez \"coisas\" numeradas como opus: jazz e ritmos afro-brasileiros de um maestro pernambucano.",
   },
   {
     id: "gal-costa-gal-a-todo-vapor",
@@ -219,5 +214,30 @@ export const EPIC_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Coração Vagabundo (Live)",
+    tagline: "A musa do desbunde ao vivo, com ruídos, falhas e tudo.",
+  },
+  {
+    id: "elis-regina-elis-and-tom",
+    list: "br",
+    rank: 10,
+    title: "Elis & Tom",
+    artist: "Elis Regina e Tom Jobim",
+    year: 1974,
+    label: "",
+    genre: "Bossa nova",
+    previewTrack: "Pois É",
+    tagline: "Um presente de dez anos de contrato: Elis e Tom, juntos em Los Angeles.",
+  },
+  {
+    id: "tim-maia-tim-maia",
+    list: "br",
+    rank: 20,
+    title: "Tim Maia",
+    artist: "Tim Maia",
+    year: 1970,
+    label: "",
+    genre: "MPB",
+    previewTrack: "Azul Da Cor Do Mar",
+    tagline: "Soul com baião, metais da Motown e um dueto com Elis: nasce o síndico.",
   },
 ];

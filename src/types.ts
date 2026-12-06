@@ -41,5 +41,12 @@ export interface AlbumContent {
   /** Paragraphs. Editorial: absent until the album's story is written. */
   history?: string[];
   trivia?: string[];
+  /**
+   * Text drafted by AI from the listed sources, not reviewed yet: the album page shows a warning.
+   * Delete the flag after reviewing the text by hand.
+   */
+  aiDraft?: boolean;
+  /** Where the facts come from (e.g. the album's Wikipedia article). */
+  sources?: string[];
   tracks: Track[];
 }
