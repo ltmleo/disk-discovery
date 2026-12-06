@@ -1,10 +1,26 @@
 {
+  "history": [
+    "Em 1975, Elis Regina estreou Falso Brilhante, um espetáculo solo em clima circense que contava sua vida e carreira sem deixar de criticar a ditadura. Com direção cênica de Myriam Muniz e direção musical de Cesar Camargo Mariano, ficou praticamente dois anos em cartaz no Teatro Bandeirantes: foram 257 apresentações só em São Paulo, para cerca de 280 mil pessoas.",
+    "O sucesso levou a gravadora a pedir que parte do repertório fosse registrada em estúdio. O disco foi gravado em apenas dois dias, nas folgas entre os shows, e saiu pela Phonogram em 1976. No espetáculo e no disco, Elis cantou duas canções de Belchior: \"Como Nossos Pais\" e \"Velha Roupa Colorida\".",
+    "Na época, foi visto como uma produção tecnicamente menor. Ainda assim, vendeu cerca de 182 mil cópias até 1980, o disco mais vendido da carreira de Elis, e hoje é considerado um dos mais representativos da MPB dos anos 1970."
+  ],
+  "trivia": [
+    "O título saiu de um verso de \"Dois pra Lá, Dois pra Cá\", de João Bosco e Aldir Blanc, que Elis tinha gravado em 1974.",
+    "A produção foi de Mazzola, com direção musical e arranjos de César Camargo Mariano.",
+    "Ficou em 36º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Falso_Brilhante"
+  ],
   "tracks": [
     {
-      "title": "Como Nossos Pais"
+      "title": "Como Nossos Pais",
+      "note": "De Belchior, uma das canções que viraram marca do espetáculo."
     },
     {
-      "title": "Velha Roupa Colorida"
+      "title": "Velha Roupa Colorida",
+      "note": "Outra canção de Belchior no repertório do show."
     },
     {
       "title": "Los Hermanos"

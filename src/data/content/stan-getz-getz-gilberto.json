@@ -1,10 +1,26 @@
 {
+  "history": [
+    "Getz/Gilberto junta o violão de João Gilberto ao saxofone do americano Stan Getz, com Tom Jobim no piano e Astrud Gilberto cantando em algumas faixas. Foi gravado em dois dias de 1963, num momento em que o jazz buscava se reinventar e a bossa nova fervia no Brasil, ainda por ser descoberta lá fora.",
+    "Lançado em 1964, é considerado o disco que popularizou a bossa nova no mundo inteiro. \"Garota de Ipanema\", de Jobim e Vinicius, revelou a voz até então desconhecida de Astrud e virou um fenômeno global. \"Desafinado\" e \"Corcovado\" se tornaram clássicos, enquanto \"Doralice\", de Dorival Caymmi e Antônio Almeida, e \"Para Machucar Meu Coração\", de Ary Barroso, mostram o respeito de João e Tom pelo samba anterior à bossa.",
+    "Vendeu mais de dois milhões de cópias só em 1964, tornou-se um dos discos de jazz mais vendidos de todos os tempos e foi unanimidade entre os críticos."
+  ],
+  "trivia": [
+    "Foi o primeiro álbum de jazz a ganhar o Grammy de Disco do Ano, em 1965.",
+    "\"Garota de Ipanema\" também levou o Grammy de Gravação do Ano.",
+    "A bossa nova costuma ser datada de 1958, com \"Chega de Saudade\" no disco Canção do Amor Demais, de Elizeth Cardoso, com o violão de João."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Getz/Gilberto"
+  ],
   "tracks": [
     {
-      "title": "The Girl from Ipanema"
+      "title": "The Girl from Ipanema",
+      "note": "Revelou a voz de Astrud Gilberto e ganhou o Grammy de Gravação do Ano."
     },
     {
-      "title": "Doralice"
+      "title": "Doralice",
+      "note": "De Dorival Caymmi e Antônio Almeida: samba anterior à bossa nova, relido por João."
     },
     {
       "title": "Para Machuchar Meu Coração"

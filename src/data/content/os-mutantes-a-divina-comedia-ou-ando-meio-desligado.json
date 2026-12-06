@@ -1,7 +1,22 @@
 {
+  "history": [
+    "A Divina Comédia ou Ando Meio Desligado é o terceiro álbum dos Mutantes, gravado em outubro de 1969 no estúdio Scatena, em São Paulo, e lançado pela Polydor em março de 1970. Foi o primeiro com Dinho Leme na bateria, ainda creditado como músico acompanhante. O futuro baixista Liminha toca em duas faixas, e Naná Vasconcelos faz percussão em \"Ando Meio Desligado\" e \"Desculpe, Babe\".",
+    "A faixa-título tinha sido apresentada no Festival Internacional da Canção de 1969, da TV Globo, e foi a 75ª música mais tocada no Brasil em 1970. Em \"Desculpe, Babe\", Cláudio César, irmão mais velho de Arnaldo e Sérgio, distorce a voz de Sérgio com um talkbox.",
+    "A capa recria uma gravura de Gustave Doré para A Divina Comédia, de Dante. Os irmãos cavaram um buraco no jardim de casa, acenderam uma pequena fogueira e fizeram a lápide de isopor: Arnaldo é o morto saindo da sepultura, e Sérgio e Rita observam de manto e coroa de louros."
+  ],
+  "trivia": [
+    "Na contracapa, o trio aparece numa cama, coberto só por um cobertor, e Dinho Leme está ao lado vestido de oficial nazista.",
+    "A ideia da capa foi de Cláudio César, irmão mais velho de Arnaldo e Sérgio.",
+    "Ficou em 22º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/A_Divina_Com%C3%A9dia_ou_Ando_Meio_Desligado"
+  ],
   "tracks": [
     {
-      "title": "Ando Meio Desligado"
+      "title": "Ando Meio Desligado",
+      "note": "Apresentada no FIC de 1969; com Naná Vasconcelos na percussão."
     },
     {
       "title": "Quem Tem Medo de Brincar de Amor"
@@ -10,7 +25,8 @@
       "title": "Ave, Lúcifer"
     },
     {
-      "title": "Desculpe, Babe"
+      "title": "Desculpe, Babe",
+      "note": "A voz de Sérgio passa por um talkbox operado pelo irmão Cláudio César."
     },
     {
       "title": "Meu Refrigerador Não Funciona"

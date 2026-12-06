@@ -1,4 +1,19 @@
 {
+  "history": [
+    "Depois do sucesso do primeiro disco, que já tinha passado de 100 mil cópias, Renato Russo pensou em fazer o segundo como álbum duplo, chamado Mitologia e Intuição. A gravadora não se animou, e o repertório de 20 faixas foi reduzido a 12. Dado Villa-Lobos disse que Renato sofria da \"síndrome do segundo disco\"; Marcelo Bonfá lembrou que havia prazo e muita expectativa.",
+    "Produzido por Mayrton Bahia e lançado pela EMI em 20 de julho de 1986, Dois virou o disco mais vendido da história da Legião Urbana, com mais de 1,5 milhão de cópias. Boa parte do empurrão veio de \"Eduardo e Mônica\", uma faixa considerada difícil por não ter refrão. \"Tempo Perdido\" virou um clássico da banda, e \"Índios\" e \"Quase sem Querer\" também fizeram sucesso.",
+    "A crítica do Estadão elogiou: \"Você morde e vê que ali tem carne. Sangrando.\" O texto notava o \"gostinho de Smiths\" do lado A preparando o terreno para a \"paulada\" do lado B, com \"Metrópole\" e \"Fábrica\"."
+  ],
+  "trivia": [
+    "A foto do encarte, um casal abraçado de frente para o mar, é de Ico Ouro Preto, ex-guitarrista da banda que virou fotógrafo.",
+    "Ficou em 21º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil.",
+    "Em 2012, o público da Rádio Eldorado e do Estadão o elegeu o 3º melhor disco brasileiro da história.",
+    "O Discoteca Básica abriu a segunda temporada com um episódio sobre o disco."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Dois_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
       "title": "Daniel Na Cova dos Leões"
@@ -10,13 +25,15 @@
       "title": "Acrilic On Canvas"
     },
     {
-      "title": "Eduardo e Mônica"
+      "title": "Eduardo e Mônica",
+      "note": "Considerada difícil por não ter refrão, puxou as vendas do disco."
     },
     {
       "title": "Central do Brasil"
     },
     {
-      "title": "Tempo Perdido"
+      "title": "Tempo Perdido",
+      "note": "Virou um dos clássicos da Legião."
     },
     {
       "title": "Metrópole"

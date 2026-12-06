@@ -1,7 +1,21 @@
 {
+  "history": [
+    "No fim de 1976, o grupo Senzala virou Banda Black Rio e assinou com a WEA, recém-chegada ao Brasil. Durante três meses, os músicos receberam salário fixo para ensaiar e lapidar um novo estilo. A gravadora bancou uma apresentação num baile do subúrbio carioca, na quadra do Olaria Atlético Clube, e a recepção foi fria: o público estava acostumado a dançar ao som de discos, não de banda ao vivo. Mesmo assim, André Midani gostou e seguiu com o projeto.",
+    "Gravado em 1977 nos estúdios Level e Haway e lançado pelo selo Atlantic, usado pela WEA para a música negra no Brasil, Maria Fumaça ganhou força quando a faixa-título virou tema de abertura e encerramento da novela Locomotivas, da Globo. Hoje é considerado um dos grandes clássicos da música brasileira."
+  ],
+  "trivia": [
+    "A capa sobrepõe duas fotos dos sete integrantes em círculo: na segunda, a câmera caiu no rosto de Barrosinho e deixou um galo na testa que aparece na imagem.",
+    "O fotógrafo Sebastião Barbosa queria um efeito de caleidoscópio, mas só deu tempo de fazer duas fotos.",
+    "A contracapa usa uma lente olho de peixe."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Maria_Fuma%C3%A7a_(%C3%A1lbum)"
+  ],
   "tracks": [
     {
-      "title": "Maria Fumaça"
+      "title": "Maria Fumaça",
+      "note": "Tema de abertura e encerramento da novela Locomotivas."
     },
     {
       "title": "Na Baixa do Sapateiro"

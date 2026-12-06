@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 drafts = json.load(open(sys.argv[1], encoding="utf-8"))
-key = lambda t: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", t.lower()).encode("ascii", "ignore").decode())
+key = lambda t: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", re.sub(r"\s*[\(\[].*?[\)\]]", "", t).lower()).encode("ascii", "ignore").decode())
 cards = {f: open(f, encoding="utf-8").read() for f in glob.glob(str(ROOT / "src/data/albums*/*.ts")) if not f.endswith("index.ts")}
 done = 0
 for aid, d in drafts.items():

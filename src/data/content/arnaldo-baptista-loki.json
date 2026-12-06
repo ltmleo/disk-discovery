@@ -1,10 +1,25 @@
 {
+  "history": [
+    "Lóki? saiu em 1975, depois que Arnaldo Baptista deixou Os Mutantes e terminou o casamento com Rita Lee, com quem dividia o núcleo criativo da banda. Ele vivia recluso e deprimido num sítio em São Paulo, e o disco só aconteceu porque a Polygram apostou nele como artista criativo, mesmo achando o sucesso incerto.",
+    "As faixas vão do Arnaldo bossanovista de \"Cê Tá Pensando que Eu Sou Lóki?\" ao roqueiro de \"Será que Eu Vou Virar Bolor?\" e ao jazzístico-progressivo de \"Honky Tonky\". Rita Lee, Liminha e Dinho Leme participam, e Rogério Duprat arranja duas faixas. Curiosamente, é um disco de rock que ignora a guitarra: Sérgio Dias, irmão de Arnaldo, foi o único mutante que não tocou.",
+    "Elogiado pela crítica, vendeu pouco. Só a partir dos anos 1990, quando Kurt Cobain e Sean Lennon ajudaram a redescobrir Os Mutantes, o álbum ganhou o lugar que tem hoje entre os mais importantes do rock brasileiro."
+  ],
+  "trivia": [
+    "Inspirou o título do documentário Loki – Arnaldo Baptista, de 2008.",
+    "Ficou em 34º lugar na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil, em 2007."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/L%C3%B3ki%3F"
+  ],
   "tracks": [
     {
-      "title": "Será Que Eu Vou Virar Bolor?"
+      "title": "Será Que Eu Vou Virar Bolor?",
+      "note": "O lado roqueiro do disco."
     },
     {
-      "title": "Uma Pessoa Só"
+      "title": "Uma Pessoa Só",
+      "note": "Com arranjo de Rogério Duprat."
     },
     {
       "title": "Não Estou Nem Aí"
@@ -16,7 +31,8 @@
       "title": "Honky, Tonky (Patrulha do Espaço)"
     },
     {
-      "title": "Cê Tá Pensando Que Eu Sou Loki?"
+      "title": "Cê Tá Pensando Que Eu Sou Loki?",
+      "note": "O lado bossanovista de Arnaldo, com arranjo de Rogério Duprat."
     },
     {
       "title": "Desculpe"

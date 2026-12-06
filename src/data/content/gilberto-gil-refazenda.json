@@ -1,4 +1,17 @@
 {
+  "history": [
+    "Depois do experimentalismo da Tropicália e da primeira metade dos anos 1970, Gilberto Gil surpreendeu público e crítica em 1975 com a sonoridade mais simples de Refazenda, inspirada no baião e nos ritmos nordestinos. Para Ana Maria Bahiana, era uma falsa simplicidade: um \"despojamento voluntário\" para retomar e transformar a tradição. José Miguel Wisnik viu nos arranjos um \"jogo sutil de imprevistos\".",
+    "Apoiado no neologismo do título e na influência hippie, o disco fala de meio ambiente e de aproximação com a natureza. \"Pai e Mãe\", o único chorinho do álbum, tem acompanhamento de regional tradicional e uma letra que desafia os valores conservadores, falando abertamente de \"beijar outros homens\".",
+    "O sucesso levou Gil a estender a ideia na chamada Trilogia Re, completada por Refavela (1977) e Realce (1979), com o ao vivo Refestança, ao lado de Rita Lee, no meio do caminho."
+  ],
+  "trivia": [
+    "Para Antônio Risério, o abacateiro com quem Gil conversa na faixa-título representa a Árvore da Vida.",
+    "Zizi Possi regravou \"Meditação\" no disco Valsa Brasileira, de 1993."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Refazenda"
+  ],
   "tracks": [
     {
       "title": "Ela"
@@ -7,10 +20,12 @@
       "title": "Tenho sede"
     },
     {
-      "title": "Refazenda"
+      "title": "Refazenda",
+      "note": "Gil dialoga com um abacateiro; para Antônio Risério, uma representação da Árvore da Vida."
     },
     {
-      "title": "Pai e mãe"
+      "title": "Pai e mãe",
+      "note": "O único chorinho do disco, com uma letra que desafia os valores conservadores."
     },
     {
       "title": "Jeca total"

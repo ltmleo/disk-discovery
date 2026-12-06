@@ -1,4 +1,17 @@
 {
+  "history": [
+    "Em 1977, Gilberto Gil participou do 2º Festival Mundial de Arte e Cultura Negra, o FESTAC 77, em Lagos, na Nigéria, que reuniu 50 mil artistas da diáspora negra. Lá conheceu Fela Kuti, que o influenciou com o afrobeat e o juju.",
+    "Se Refazenda tinha revisitado as raízes nordestinas, Refavela, lançado pela Phonogram no mesmo ano, volta às raízes africanas. Além do que ouviu na Nigéria, o disco bebe do funk americano, do reggae, dos blocos Ilê Aiyê e Filhos de Gandhy, que propunham a reafricanização do carnaval baiano, e do movimento Black Rio.",
+    "É o segundo disco da trilogia Re, entre Refazenda (1975) e Realce (1979)."
+  ],
+  "trivia": [
+    "\"Babá Alapalá\" reúne os orixás num canto sobre ancestralidade africana.",
+    "\"Balafon\" é sobre o instrumento de mesmo nome que Gil ganhou de presente na Nigéria, e tem estrutura polirrítmica em compasso 3/4."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Refavela"
+  ],
   "tracks": [
     {
       "title": "Refavela"
@@ -13,7 +26,8 @@
       "title": "No norte da saudade"
     },
     {
-      "title": "Babá alapalá"
+      "title": "Babá alapalá",
+      "note": "Reúne os orixás num canto sobre ancestralidade africana."
     },
     {
       "title": "Sandra"
@@ -25,7 +39,8 @@
       "title": "Era nova"
     },
     {
-      "title": "Balafon"
+      "title": "Balafon",
+      "note": "Sobre o instrumento que Gil ganhou na Nigéria; polirrítmica, em 3/4."
     },
     {
       "title": "Patuscada de Gandhi (Afoxé filhos de Gandhi)"

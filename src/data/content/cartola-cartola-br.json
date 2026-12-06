@@ -1,4 +1,15 @@
 {
+  "history": [
+    "Cartola só gravou seu primeiro álbum em 1974, aos 65 anos. O disco saiu pelo selo Marcus Pereira, com produção de João Carlos Botezelli, o Pelão, direção artística de Aluizio Falcão e arranjos de Dino 7 Cordas.",
+    "Ali estão alguns dos seus maiores clássicos, como \"Tive Sim\", \"Alvorada\", parceria com Carlos Cachaça e Hermínio Bello de Carvalho, e \"O Sol Nascerá\", com Elton Medeiros. Em 2007, a Rolling Stone Brasil o colocou em 52º lugar na lista dos 100 maiores discos brasileiros."
+  ],
+  "trivia": [
+    "Dois anos depois, em 1976, Cartola lançou outro disco com o mesmo título, que aparece ainda mais alto na lista do Discoteca Básica."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Cartola_(%C3%A1lbum_de_1974)"
+  ],
   "tracks": [
     {
       "title": "Disfarça e Chora"
@@ -16,10 +27,12 @@
       "title": "Tive Sim"
     },
     {
-      "title": "O Sol Nascerá (A Sorrir)"
+      "title": "O Sol Nascerá (A Sorrir)",
+      "note": "Parceria com Elton Medeiros."
     },
     {
-      "title": "Alvorada"
+      "title": "Alvorada",
+      "note": "Parceria de Cartola com Carlos Cachaça e Hermínio Bello de Carvalho."
     },
     {
       "title": "Festa da Vinda"

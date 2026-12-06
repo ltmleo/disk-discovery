@@ -1,7 +1,22 @@
 {
+  "history": [
+    "Lançado pela CBS em dezembro de 1971, este é o décimo primeiro álbum de estúdio de Roberto Carlos e um disco de transição. Aos 30 anos, o ídolo do público conquista também a crítica como um dos grandes compositores da música brasileira, em parceria com Erasmo Carlos, e assume de vez a veia romântica.",
+    "O marco é \"Detalhes\": em vez da dor de cotovelo de sempre, o eu lírico provoca a pessoa amada com lembranças da relação que terminou. A mesma precisão de letrista aparece em \"Amada Amante\" e em \"Debaixo dos Caracóis dos Seus Cabelos\", cantada por 21 anos como balada romântica até que, em 1992, Caetano Veloso revelou que Roberto e Erasmo a compuseram para ele, no exílio em Londres.",
+    "A crítica do Estadão escreveu na época que Roberto \"pode ser colocado, sem favor, entre os melhores intérpretes da música brasileira\". O disco consagrou o maior ídolo romântico do país."
+  ],
+  "trivia": [
+    "É a única capa da discografia de Roberto sem foto dele: é um desenho do ilustrador Carlos E. Lacerda.",
+    "Ficou em 28º lugar na lista da Rolling Stone Brasil e foi eleito o 10º melhor disco brasileiro pelo público da Rádio Eldorado e do Estadão, em 2012.",
+    "O Discoteca Básica dedicou ao disco o último episódio da terceira temporada."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Roberto_Carlos_(%C3%A1lbum_de_1971)"
+  ],
   "tracks": [
     {
-      "title": "Detalhes"
+      "title": "Detalhes",
+      "note": "Em vez de ressentimento, o eu lírico provoca a ex com lembranças: o marco zero do Roberto romântico."
     },
     {
       "title": "Como Dois e Dois"
@@ -22,7 +37,8 @@
       "title": "Todos Estão Surdos"
     },
     {
-      "title": "Debaixo dos Caracóis dos Seus Cabelos"
+      "title": "Debaixo dos Caracóis dos Seus Cabelos",
+      "note": "Composta para Caetano Veloso exilado em Londres, segredo revelado só em 1992."
     },
     {
       "title": "Se Eu Partir"

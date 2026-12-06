@@ -12,6 +12,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Tempo Perdido",
+    tagline: "Era para ser duplo; virou o disco mais vendido da Legião, com uma música sem refrão.",
   },
   {
     id: "tim-maia-tim-maia-racional-vol-1",
@@ -23,6 +24,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Nobody Can Live Forever",
+    tagline: "O disco que o próprio Tim Maia tentou apagar virou objeto de culto.",
   },
   {
     id: "dorival-caymmi-cancoes-praieiras",
@@ -34,6 +36,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "O Mar",
+    tagline: "O mar da Bahia num LP de 1954: a estreia de Dorival Caymmi em álbum.",
   },
   {
     id: "arnaldo-baptista-loki",
@@ -45,6 +48,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Cê Tá Pensando Que Eu Sou Loki?",
+    tagline: "Rock sem guitarra, depois dos Mutantes e de Rita: o lampejo genial de Arnaldo Baptista.",
   },
   {
     id: "jorge-ben-jor-samba-esquema-novo",
@@ -56,6 +60,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Chove Chuva",
+    tagline: "A estreia de Jorge Ben: um samba novo que a crítica achou que ia sumir das lojas.",
   },
   {
     id: "roberto-carlos-roberto-carlos",
@@ -67,6 +72,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Pop",
     previewTrack: "Detalhes",
+    tagline: "\"Detalhes\" e uma canção secreta para Caetano: o rei vira o maior romântico do país.",
   },
   {
     id: "elis-regina-falso-brilhante",
@@ -78,6 +84,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Como Nossos Pais",
+    tagline: "Dois anos em cartaz, 257 apresentações e o disco mais vendido de Elis.",
   },
   {
     id: "os-mutantes-a-divina-comedia-ou-ando-meio-desligado",
@@ -89,6 +96,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Ando Meio Desligado",
+    tagline: "Uma cova no jardim, uma gravura de Doré e um talkbox: os Mutantes em 1970.",
   },
   {
     id: "gilberto-gil-refazenda",
@@ -100,6 +108,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Refazenda",
+    tagline: "Depois do experimentalismo, Gil volta ao baião e conversa com um abacateiro.",
   },
   {
     id: "cartola-cartola-br",
@@ -111,6 +120,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Samba",
     previewTrack: "O Sol Nascerá (A Sorrir)",
+    tagline: "A estreia em disco de Cartola, aos 65 anos: Alvorada, O Sol Nascerá, Tive Sim.",
   },
   {
     id: "tom-ze-estudando-o-samba",
@@ -122,6 +132,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Tô",
+    tagline: "Ignorado no Brasil, achado por David Byrne numa loja do Rio dez anos depois.",
   },
   {
     id: "sepultura-roots",
@@ -133,6 +144,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Metal",
     previewTrack: "Ratamahatta",
+    tagline: "Heavy metal gravado numa aldeia xavante: o disco mais vendido do Sepultura.",
   },
   {
     id: "banda-black-rio-maria-fumaca",
@@ -144,6 +156,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "MPB",
     previewTrack: "Maria Fumaça",
+    tagline: "O baile black do subúrbio carioca vira disco, com um galo na testa na capa.",
   },
   {
     id: "os-mutantes-mutantes",
@@ -155,6 +168,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Dois Mil e Um",
+    tagline: "Profissionalismo, humor e inteligência: o segundo disco dos Mutantes.",
   },
   {
     id: "luiz-gonzaga-a-historia-do-nordeste-na-voz-de-luiz-go",
@@ -164,6 +178,7 @@ export const RARE_BR: Album[] = [
     artist: "Luiz Gonzaga",
     year: 1955,
     label: "",
+    tagline: "Asa Branca, Paraíba, Respeita Januário: o Nordeste inteiro num LP de 1955.",
   },
   {
     id: "stan-getz-getz-gilberto",
@@ -175,6 +190,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Jazz",
     previewTrack: "Doralice",
+    tagline: "O disco que levou a bossa nova ao mundo e revelou a voz de Astrud Gilberto.",
   },
   {
     id: "jorge-ben-jor-africa-brasil",
@@ -186,6 +202,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Pop",
     previewTrack: "Taj Mahal",
+    tagline: "Jorge Ben troca de vez o violão pela guitarra e leva o samba-rock ao auge.",
   },
   {
     id: "itamar-assumpcao-beleleu-leleu-eu",
@@ -195,6 +212,7 @@ export const RARE_BR: Album[] = [
     artist: "Itamar Assumpção",
     year: 1980,
     label: "",
+    tagline: "A estreia independente de Itamar Assumpção, marco da Vanguarda Paulistana.",
   },
   {
     id: "gilberto-gil-refavela",
@@ -206,6 +224,7 @@ export const RARE_BR: Album[] = [
     label: "",
     genre: "Brasileira",
     previewTrack: "Refavela",
+    tagline: "De Lagos para a Bahia: Gil revisita as raízes africanas depois de conhecer Fela Kuti.",
   },
   {
     id: "elza-soares-a-mulher-do-fim-do-mundo",

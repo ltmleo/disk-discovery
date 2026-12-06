@@ -1,4 +1,15 @@
 {
+  "history": [
+    "Canções Praieiras é o primeiro álbum de Dorival Caymmi, gravado pela Odeon e lançado em 1954.",
+    "O disco ficou em 77º lugar na lista dos maiores discos brasileiros da Rolling Stone Brasil e em 28º na votação de 162 especialistas do Discoteca Básica, que tem cinco discos de Caymmi entre os 500."
+  ],
+  "trivia": [
+    "O Discoteca Básica dedicou um episódio ao disco na terceira temporada."
+  ],
+  "aiDraft": true,
+  "sources": [
+    "https://pt.wikipedia.org/wiki/Can%C3%A7%C3%B5es_Praieiras"
+  ],
   "tracks": [
     {
       "title": "Quem Vem Pra Beira Do Mar"
