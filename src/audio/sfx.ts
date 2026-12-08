@@ -250,7 +250,7 @@ export const impact = (rarity: RarityId) =>
 /** One detent of the rating turntable (ui/rating.ts): a short dry click. */
 export const tick = () =>
   play((c) => {
-    tone(c, { freq: 2200, to: 1500, type: 'triangle', dur: 0.03, vol: 0.05, attack: 0.002 });
+    tone(c, { freq: 2200, to: 1500, type: 'triangle', dur: 0.03, vol: 0.035, attack: 0.002 });
   });
 
 /** Stamp landing ("NOVO!"). */
@@ -575,6 +575,71 @@ export function scratchEnd(): void {
   live.fwd.stop(t + 0.15);
   live.rev.stop(t + 0.15);
   live = null;
+}
+
+/*
+ * Record turning under the hand (rating turntable, ui/rating.ts): stylus-in-the-groove sound
+ * rather than the vocal scratch. Surface crackle + groove hiss + motor rumble, all riding the
+ * platter speed, so a slow turn crackles softly and a fast spin roars.
+ */
+let spin: { out: GainNode; hiss: BiquadFilterNode; crackle: AudioBufferSourceNode | null; srcs: AudioScheduledSourceNode[] } | null = null;
+
+export function spinStart(): void {
+  spinEnd();
+  const c = ac();
+  if (!c || !master || isMuted()) return;
+  const outGain = c.createGain();
+  outGain.gain.value = 0;
+  out(c, outGain, 0.06);
+  const srcs: AudioScheduledSourceNode[] = [];
+  const loop = (buf: AudioBuffer, vol: number, ...chain: AudioNode[]) => {
+    const src = c.createBufferSource();
+    src.buffer = buf;
+    src.loop = true;
+    const g = c.createGain();
+    g.gain.value = vol;
+    let node: AudioNode = src;
+    for (const n of chain) node = node.connect(n);
+    node.connect(g).connect(outGain);
+    src.start(0, Math.random() * 1.5);
+    srcs.push(src);
+    return src;
+  };
+  const hiss = c.createBiquadFilter();
+  hiss.type = 'bandpass';
+  hiss.frequency.value = 2500;
+  hiss.Q.value = 0.8;
+  loop(noise(c), 0.09, hiss);
+  const rumble = c.createBiquadFilter();
+  rumble.type = 'lowpass';
+  rumble.frequency.value = 140;
+  loop(noise(c), 0.5, rumble);
+  const crackle = record ? loop(record.crackle, 0.7) : null;
+  spin = { out: outGain, hiss, crackle, srcs };
+}
+
+/** `degPerMs`: angular speed of the record, signed (clockwise = positive). */
+export function spinMove(degPerMs: number): void {
+  const c = ctx;
+  if (!c || !spin) return;
+  const t = c.currentTime;
+  const k = Math.min(1, Math.abs(degPerMs) / 0.5);
+  spin.out.gain.cancelScheduledValues(t);
+  spin.out.gain.setTargetAtTime(0.15 + k * 0.85, t, 0.015);
+  // A record the hand stops turning goes quiet unless the next move comes.
+  spin.out.gain.setTargetAtTime(0, t + 0.09, 0.05);
+  spin.hiss.frequency.setTargetAtTime(1600 + k * 3400, t, 0.02);
+  spin.crackle?.playbackRate.setTargetAtTime(0.4 + k * 1.4, t, 0.02);
+}
+
+export function spinEnd(): void {
+  const c = ctx;
+  if (!c || !spin) return;
+  const t = c.currentTime;
+  spin.out.gain.cancelScheduledValues(t);
+  spin.out.gain.setTargetAtTime(0, t, 0.03);
+  for (const s of spin.srcs) s.stop(t + 0.2);
+  spin = null;
 }
 
 /** The strip comes off: a quick scratch combo (forward, back, chirp) landing on a kick. */

@@ -80,7 +80,7 @@ export function renderRateView(id: string, collection: Collection, ratings: Rati
   let angle = angleOf(score ?? 5);
 
   const leave = () => {
-    sfx.scratchEnd();
+    sfx.spinEnd();
     if (fromAlbum) history.back();
     else navigate(href.album(album.id), { replace: true });
   };
@@ -175,17 +175,17 @@ export function renderRateView(id: string, collection: Collection, ratings: Rati
   });
 
   /* --- turning by hand --- */
-  let drag: { id: number; last: number; t: number; cx: number; cy: number; r: number } | null = null;
+  let drag: { id: number; last: number; t: number; cx: number; cy: number } | null = null;
   vinyl.addEventListener('pointerdown', (e) => {
     if (drag || (e.pointerType === 'mouse' && e.button !== 0)) return;
     const box = vinyl.getBoundingClientRect();
     const cx = box.left + box.width / 2;
     const cy = box.top + box.height / 2;
-    drag = { id: e.pointerId, last: pointerAngle(cx, cy, e.clientX, e.clientY), t: e.timeStamp, cx, cy, r: Math.hypot(e.clientX - cx, e.clientY - cy) };
+    drag = { id: e.pointerId, last: pointerAngle(cx, cy, e.clientX, e.clientY), t: e.timeStamp, cx, cy };
     vinyl.setPointerCapture(e.pointerId);
     vinyl.classList.add('is-held');
     sfx.unlock();
-    sfx.scratchStart();
+    sfx.spinStart();
     e.preventDefault();
   });
   vinyl.addEventListener('pointermove', (e) => {
@@ -197,7 +197,7 @@ export function renderRateView(id: string, collection: Collection, ratings: Rati
     drag.t = e.timeStamp;
     const next = Math.min(MAX_ANGLE, Math.max(0, angle + d));
     // Against the stop (0 or 10) the record holds still and goes quiet.
-    sfx.scratchMove(next === angle ? 0 : ((d * Math.PI) / 180) * Math.max(40, drag.r) / dt);
+    sfx.spinMove(next === angle ? 0 : d / dt);
     setAngle(next, false);
     change(scoreAt(next));
   });
@@ -205,7 +205,7 @@ export function renderRateView(id: string, collection: Collection, ratings: Rati
     if (!drag || e.pointerId !== drag.id) return;
     drag = null;
     vinyl.classList.remove('is-held');
-    sfx.scratchEnd();
+    sfx.spinEnd();
     setAngle(angleOf(score ?? 5), true); // settle into the detent
   };
   vinyl.addEventListener('pointerup', release);
