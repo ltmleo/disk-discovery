@@ -11,6 +11,7 @@ describe('router', () => {
     expect(parse(href.app())).toEqual({ name: 'app' });
     const u = new URL(href.album('nirvana-nevermind', true), 'https://x.test');
     expect(parse(u.pathname, u.search)).toEqual({ name: 'album', id: 'nirvana-nevermind', spy: true });
+    expect(parse(href.rate('caetano-veloso-transa'))).toEqual({ name: 'rate', id: 'caetano-veloso-transa' });
     expect(parse(`${BASE}qualquer/coisa`)).toEqual({ name: 'pack' });
   });
 

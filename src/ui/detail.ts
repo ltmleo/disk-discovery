@@ -12,7 +12,7 @@ import { href, takeSource } from '../router';
 import { track } from '../analytics';
 import { shareButton, SITE_URL } from './share';
 import type { Ratings } from '../ratings';
-import { ratingPanel, ratingShareLine } from './rating';
+import { ratingSummary, ratingShareLine } from './rating';
 import { podcastBox } from './podcast';
 import { LISTS } from '../lists';
 
@@ -88,7 +88,7 @@ export function renderDetail(id: string, collection: Collection, ratings: Rating
         h('p', { class: 'kicker' }, [album.artist, album.year, album.genre].filter(Boolean).join(' · ')),
         h('h1', { class: 'detail__title' }, album.title),
         album.tagline ? h('p', { class: 'detail__dek' }, album.tagline) : null,
-        entry ? ratingPanel(album, ratings, card) : null,
+        entry ? ratingSummary(album, ratings) : null,
         podcastBox(album),
         storyBody(album),
         h('p', { class: 'source' }, LISTS[listOf(album)].source),

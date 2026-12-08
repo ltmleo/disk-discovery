@@ -17,6 +17,7 @@ export type Route =
   | { name: 'pack' }
   | { name: 'gallery'; spy: boolean; list: ListId | null }
   | { name: 'album'; id: string; spy: boolean }
+  | { name: 'rate'; id: string }
   | { name: 'roadmap' }
   | { name: 'app' };
 
@@ -30,18 +31,21 @@ export const href = {
   },
   // Trailing slash: these paths are real static pages (scripts/static-pages.ts); without it
   // GitHub Pages answers a 301 first.
+  /** Rating screen of an owned album (ui/rating.ts); no static page, 404.html boots the app. */
+  rate: (id: string) => `${BASE}disco/${encodeURIComponent(id)}/nota/`,
   album: (id: string, spy = false) => `${BASE}disco/${encodeURIComponent(id)}/${spy ? `?${SPY_PARAM}` : ''}`,
 };
 
 export function parse(pathname: string, search = ''): Route {
   const rest = pathname.startsWith(BASE) ? pathname.slice(BASE.length) : pathname.replace(/^\//, '');
-  const [section, param] = rest.split('/').filter(Boolean);
+  const [section, param, sub] = rest.split('/').filter(Boolean);
   const params = new URLSearchParams(search);
   const spy = params.has(SPY_PARAM);
   const list = params.get(LIST_PARAM);
   if (section === 'galeria') return { name: 'gallery', spy, list: list === 'br' ? 'br' : list === 'rs' ? 'rs' : null };
   if (section === 'em-breve') return { name: 'roadmap' };
   if (section === 'app') return { name: 'app' };
+  if (section === 'disco' && param && sub === 'nota') return { name: 'rate', id: decodeURIComponent(param) };
   if (section === 'disco' && param) return { name: 'album', id: decodeURIComponent(param), spy };
   return { name: 'pack' };
 }

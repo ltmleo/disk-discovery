@@ -11,6 +11,7 @@ import { renderPackView } from './ui/pack';
 import { renderGallery } from './ui/gallery';
 import { renderRoadmap } from './ui/roadmap';
 import { renderDetail } from './ui/detail';
+import { renderRateView } from './ui/rating';
 import { renderAppPage } from './ui/app-page';
 import { Ratings } from './ratings';
 import { initPwa } from './pwa';
@@ -116,6 +117,11 @@ function titleFor(route: Route): string {
   if (route.name === 'gallery') return `Galeria · ${SITE}`;
   if (route.name === 'roadmap') return `Em breve · ${SITE}`;
   if (route.name === 'app') return `App e backup · ${SITE}`;
+  if (route.name === 'rate') {
+    const album = ALBUM_BY_ID.get(route.id);
+    if (album && collection.has(album.id)) return `Sua nota · ${album.title} · ${SITE}`;
+    return `Disco bloqueado · ${SITE}`;
+  }
   if (route.name === 'album') {
     const album = ALBUM_BY_ID.get(route.id);
     // Not-yet-pulled albums keep a neutral title (no spoilers in tabs/history) unless spying.
@@ -133,6 +139,9 @@ function render(route: Route) {
     active = 'gallery';
   } else if (route.name === 'album') {
     view = renderDetail(route.id, collection, ratings, route.spy);
+    active = 'gallery';
+  } else if (route.name === 'rate') {
+    view = renderRateView(route.id, collection, ratings);
     active = 'gallery';
   } else if (route.name === 'app') {
     view = renderAppPage(collection, ratings, updateCounter);

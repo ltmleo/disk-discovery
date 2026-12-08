@@ -247,6 +247,12 @@ export const impact = (rarity: RarityId) =>
     hiss(c, { dur: 0.25 + k * 0.3, vol: 0.3 * k, freq: 1800, to: 300, q: 0.6, wet: 0.5 });
   });
 
+/** One detent of the rating turntable (ui/rating.ts): a short dry click. */
+export const tick = () =>
+  play((c) => {
+    tone(c, { freq: 2200, to: 1500, type: 'triangle', dur: 0.03, vol: 0.05, attack: 0.002 });
+  });
+
 /** Stamp landing ("NOVO!"). */
 export const stamp = () =>
   play((c) => {
