@@ -31,7 +31,7 @@ export function openInspect(album: Album, from: HTMLElement, opts: { href: strin
       'div',
       { class: 'inspect__actions' },
       opts.spied ? h('p', { class: 'inspect__note' }, '👀 Espiando: este disco ainda não é seu.') : null,
-      h('a', { class: 'btn btn--primary', href: opts.href, 'data-source': 'inspect' }, 'Ler a história'),
+      h('a', { class: 'btn btn--primary', href: opts.href, 'data-source': 'inspect' }, opts.spied ? 'Ler a história' : 'Ler a história e avaliar'),
       close,
     ),
   );

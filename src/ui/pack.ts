@@ -173,7 +173,7 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
     stopPreview(300);
 
     const { album, art } = next!;
-    // Likely next step is "Ler a história": fetch its text while the card is revealed.
+    // Likely next step is "Ler a história e avaliar": fetch its text while the card is revealed.
     prefetchContent(album.id);
     const rarity = rarityForRank(album.rank);
     const uniqueBefore = collection.uniqueCount;
@@ -295,7 +295,7 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
 
     status.textContent = `${rarity.label}! ${album.title}, de ${album.artist} (#${album.rank}).`;
     actions.replaceChildren(
-      h('a', { class: 'btn btn--primary', href: href.album(album.id), 'data-source': 'reveal' }, 'Ler a história'),
+      h('a', { class: 'btn btn--primary', href: href.album(album.id), 'data-source': 'reveal' }, 'Ler a história e avaliar'),
       shareButton({
         title: `${album.title} · ${album.artist}`,
         text: `Tirei ${stars(rarity.stars)} ${rarity.label} no Disk Discovery: ${album.title}, de ${album.artist} (#${album.rank} ${album.list === 'br' ? 'dos 500 maiores álbuns brasileiros' : 'dos 500 da Rolling Stone'})!`,
