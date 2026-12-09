@@ -80,7 +80,7 @@ export function renderRateView(id: string, collection: Collection, ratings: Rati
   let angle = angleOf(score ?? 5);
 
   const leave = () => {
-    sfx.spinEnd();
+    sfx.scratchEnd();
     if (fromAlbum) history.back();
     else navigate(href.album(album.id), { replace: true });
   };
@@ -158,6 +158,7 @@ export function renderRateView(id: string, collection: Collection, ratings: Rati
   const stepBy = (d: number) => {
     sfx.unlock();
     const next = Math.min(10, Math.max(0, (score ?? 5) + d));
+    if (next !== score) sfx.scratchStroke(d > 0 ? 1 : -1);
     change(next);
     setAngle(angleOf(next), true);
   };
@@ -175,17 +176,17 @@ export function renderRateView(id: string, collection: Collection, ratings: Rati
   });
 
   /* --- turning by hand --- */
-  let drag: { id: number; last: number; t: number; cx: number; cy: number } | null = null;
+  let drag: { id: number; last: number; t: number; cx: number; cy: number; r: number } | null = null;
   vinyl.addEventListener('pointerdown', (e) => {
     if (drag || (e.pointerType === 'mouse' && e.button !== 0)) return;
     const box = vinyl.getBoundingClientRect();
     const cx = box.left + box.width / 2;
     const cy = box.top + box.height / 2;
-    drag = { id: e.pointerId, last: pointerAngle(cx, cy, e.clientX, e.clientY), t: e.timeStamp, cx, cy };
+    drag = { id: e.pointerId, last: pointerAngle(cx, cy, e.clientX, e.clientY), t: e.timeStamp, cx, cy, r: Math.hypot(e.clientX - cx, e.clientY - cy) };
     vinyl.setPointerCapture(e.pointerId);
     vinyl.classList.add('is-held');
     sfx.unlock();
-    sfx.spinStart();
+    sfx.scratchStart();
     e.preventDefault();
   });
   vinyl.addEventListener('pointermove', (e) => {
@@ -197,7 +198,10 @@ export function renderRateView(id: string, collection: Collection, ratings: Rati
     drag.t = e.timeStamp;
     const next = Math.min(MAX_ANGLE, Math.max(0, angle + d));
     // Against the stop (0 or 10) the record holds still and goes quiet.
-    sfx.spinMove(next === angle ? 0 : d / dt);
+    // Scratch like a DJ's hand on the record: clockwise plays forward, back plays reversed,
+    // faster turns pitch up. Linear speed at the finger (px/ms), boosted: turning a dial is
+    // slower than yanking the pack strip, and the scratch only gets bright above ~1 px/ms.
+    sfx.scratchMove(next === angle ? 0 : (2.5 * (((d * Math.PI) / 180) * Math.max(60, drag.r))) / dt);
     setAngle(next, false);
     change(scoreAt(next));
   });
@@ -205,7 +209,7 @@ export function renderRateView(id: string, collection: Collection, ratings: Rati
     if (!drag || e.pointerId !== drag.id) return;
     drag = null;
     vinyl.classList.remove('is-held');
-    sfx.spinEnd();
+    sfx.scratchEnd();
     setAngle(angleOf(score ?? 5), true); // settle into the detent
   };
   vinyl.addEventListener('pointerup', release);
