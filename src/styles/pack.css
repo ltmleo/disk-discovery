@@ -490,26 +490,80 @@
   92% { transform: translateY(-1px) rotate(0); }
 }
 
-/* ---------- Charge sparks (rare and up) ---------- */
-.fx.fx--charge { z-index: 3; }
+/* ---------- Charge FX (rare and up): focus lines + glints ---------- */
+/*
+ * No stacking context of its own (z-index: auto), so its layers interleave with the card
+ * slot (z 2): lines behind the card, glints over its edges.
+ */
+.stage > .fx--charge { z-index: auto; }
+.fx--rare { --fxs: #3c78ff; }
+.fx--epic { --fxs: #b23cf0; }
+.fx--legendary { --fxs: #f2b632; }
 
-/* While waiting, the sparks keep coming, but slower. */
-.fx--charge.is-calm .fx__spark { animation-duration: calc(var(--t) * 2.4); }
-
-.fx__spark {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: #fff;
-  box-shadow: 0 0 12px 5px var(--fx), 0 0 26px 8px var(--fx);
-  opacity: 0;
-  animation: spark-in var(--t) var(--d) cubic-bezier(0.55, 0, 0.9, 0.5) infinite;
+.fx__focus,
+.fx__glints {
+  position: relative;
 }
 
-@keyframes spark-in {
-  0% { transform: translate(var(--sx), var(--sy)) scale(0.6); opacity: 0; }
-  20% { opacity: 1; }
-  100% { transform: translate(0, 0) scale(1.4); opacity: 0; }
+.fx__focus { width: 0; height: 0; }
+
+.fx__line {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--w);
+  height: var(--len);
+  margin-left: calc(var(--w) / -2);
+  background: var(--fxs);
+  /* narrow end towards the card */
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  transform-origin: 50% 0;
+  opacity: 0;
+  animation: focus-in var(--t) var(--d) cubic-bezier(0.5, 0, 0.9, 0.6) infinite;
+}
+
+.fx__line--ink { background: var(--ink); }
+
+@keyframes focus-in {
+  0% { transform: rotate(var(--a)) translateY(calc(var(--r) + 90px)) scaleY(0.6); opacity: 0; }
+  25% { opacity: 1; }
+  100% { transform: rotate(var(--a)) translateY(calc(var(--r) - 30px)) scaleY(1.15); opacity: 0; }
+}
+
+/* Waiting for the tap: same lines, slower breathing. */
+.fx--charge.is-calm .fx__line { animation-duration: calc(var(--t) * 2.6); }
+.fx--charge.is-calm .fx__glint { animation-duration: 2.6s; }
+
+.fx__focus { z-index: 1; }
+.fx__glints { z-index: 3; }
+
+.fx__glint {
+  position: absolute;
+  width: var(--s);
+  height: var(--s);
+  margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2);
+  transform: scale(0);
+  animation: glint 1.4s var(--d) ease-in-out infinite;
+}
+
+.fx__glint svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.fx__glint path {
+  fill: var(--fxs);
+  stroke: var(--ink);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+@keyframes glint {
+  0%, 55%, 100% { transform: scale(0) rotate(0); }
+  70% { transform: scale(1.15) rotate(45deg); }
+  85% { transform: scale(0.9) rotate(80deg); }
 }
 
 /* ---------- Screen shake (epic / legendary reveal) ---------- */
@@ -562,7 +616,10 @@
   position: absolute;
   inset: 0;
   display: grid;
-  place-items: center;
+  /* One track the size of the stage: FX wider than a phone (rays, burst) overflow evenly on both
+     sides instead of stretching an auto track and drifting off to the right. */
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: unsafe center;
   pointer-events: none;
   z-index: 1;
 }
@@ -576,17 +633,36 @@
 .fx--epic { --fx: rgba(210, 70, 255, 0.85); }
 .fx--legendary { --fx: rgba(255, 205, 60, 0.95); }
 
-.fx__ring {
-  width: 120px;
+.fx--uncommon { --fxs: #2aa876; }
+
+.fx__pow {
+  position: relative;
+  /* Wider than the card (~330×480): the jagged tips frame it from behind. */
+  width: 540px;
   aspect-ratio: 1;
-  border-radius: 50%;
-  border: 10px solid var(--fx);
-  animation: ring 0.9s ease-out forwards;
+  animation: pow 0.75s cubic-bezier(0.2, 1.4, 0.4, 1) forwards;
 }
 
-@keyframes ring {
-  from { transform: scale(0.3); opacity: 1; }
-  to { transform: scale(5); opacity: 0; }
+.fx--uncommon .fx__pow { width: 460px; }
+.fx--legendary .fx__pow { width: 640px; }
+
+.fx__pow > span {
+  position: absolute;
+  inset: 0;
+  clip-path: var(--shape);
+}
+
+.fx__pow-ink { background: var(--ink); }
+
+.fx__pow-fill {
+  background: radial-gradient(circle, #fff7d6 0 18%, var(--fxs) 46%);
+  transform: scale(0.93);
+}
+
+@keyframes pow {
+  0% { transform: scale(0.2) rotate(-25deg); opacity: 1; }
+  55% { transform: scale(1.1) rotate(4deg); opacity: 1; }
+  100% { transform: scale(1.35) rotate(8deg); opacity: 0; }
 }
 
 .fx__rays {

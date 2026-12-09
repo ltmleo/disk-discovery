@@ -227,7 +227,7 @@ export function renderPackView(collection: Collection, onChange: () => void): HT
     card.classList.add('is-charging');
     const suspense = reduced ? 0 : SUSPENSE_MS[rarity.id] ?? 300;
     sfx.charge(rarity.id, suspense || 200);
-    const sparks = reduced ? null : converge(stage, rarity.id, suspense);
+    const sparks = reduced ? null : converge(stage, rarity.id, suspense, card);
     if (rarity.id === 'epic' || rarity.id === 'legendary') haptic([20, 120, 20, 90, 20, 60, 20]);
     await wait(suspense);
     card.classList.remove('is-charging');
@@ -512,29 +512,88 @@ function tearBits(pack: HTMLElement) {
   setTimeout(() => bits.remove(), 1600);
 }
 
-/** Sparks drawn in towards the face-down card while it charges (rare and up). */
-function converge(stage: HTMLElement, rarity: string, ms: number): HTMLElement | null {
-  const count = { rare: 10, epic: 18, legendary: 28 }[rarity];
-  if (!count || ms <= 0) return null;
+/**
+ * Charge FX while the face-down card builds up (rare and up), comic/collage style:
+ *  - focus lines: tapered streaks behind the card, pulled in towards it like manga speed lines;
+ *  - glints: four-point cut-paper sparkles popping on the card's edges.
+ * Returned as one node so the caller can calm it down (is-calm) or remove it.
+ */
+function converge(stage: HTMLElement, rarity: string, ms: number, card: HTMLElement): HTMLElement | null {
+  const lines = { rare: 18, epic: 28, legendary: 40 }[rarity];
+  const glints = { rare: 4, epic: 6, legendary: 9 }[rarity] ?? 0;
+  if (!lines || ms <= 0) return null;
   const fx = h('div', { class: `fx fx--${rarity} fx--charge`, 'aria-hidden': 'true' });
-  for (let i = 0; i < count; i++) {
-    const angle = (i / count) * Math.PI * 2 + Math.random() * 0.4;
-    // Within reach of a phone screen: the card itself is ~330px wide.
-    const dist = 150 + Math.random() * 110;
-    fx.append(
+  const focus = h('div', { class: 'fx__focus' });
+  for (let i = 0; i < lines; i++) {
+    const angle = (i / lines) * 360 + Math.random() * (300 / lines);
+    focus.append(
       h('span', {
-        class: 'fx__spark',
+        class: `fx__line${i % 3 === 0 ? ' fx__line--ink' : ''}`,
         style: [
-          `--sx:${Math.cos(angle) * dist}px`,
-          `--sy:${Math.sin(angle) * dist}px`,
-          `--d:${((Math.random() * Math.min(ms, 900)) / 1000) * 0.4}s`,
-          `--t:${0.35 + Math.random() * 0.3}s`,
+          `--a:${angle}deg`,
+          // Starts just outside the card's corners, so the streaks frame it instead of covering it.
+          `--r:${200 + Math.random() * 60}px`,
+          `--len:${70 + Math.random() * 110}px`,
+          `--w:${4 + Math.random() * 7}px`,
+          `--d:${(-Math.random() * 0.9).toFixed(2)}s`,
+          `--t:${(0.55 + Math.random() * 0.35).toFixed(2)}s`,
         ].join(';'),
       }),
     );
   }
+  const sparkle = h('div', {
+    class: 'fx__glints',
+    style: `width:${card.offsetWidth}px;height:${card.offsetHeight}px`,
+  });
+  for (let i = 0; i < glints; i++) {
+    // A random point on the card's border (perimeter walk), slightly outside it.
+    const [x, y] = perimeterPoint(Math.random());
+    sparkle.append(
+      h(
+        'span',
+        {
+          class: 'fx__glint',
+          style: [`left:${x}%`, `top:${y}%`, `--s:${18 + Math.random() * 18}px`, `--d:${((i / glints) * 1.4).toFixed(2)}s`].join(';'),
+        },
+        glintSvg(),
+      ),
+    );
+  }
+  fx.append(focus, sparkle);
   stage.append(fx);
   return fx;
+}
+
+/** u in [0,1) → point on a rectangle's outline, in % of its box (a little outside the edge). */
+function perimeterPoint(u: number): [number, number] {
+  const t = u * 4;
+  const k = t % 1;
+  const out = -3;
+  if (t < 1) return [k * 100, out];
+  if (t < 2) return [100 - out, k * 100];
+  if (t < 3) return [(1 - k) * 100, 100 - out];
+  return [out, (1 - k) * 100];
+}
+
+const SVG_NS = 'http://www.w3.org/2000/svg';
+function glintSvg(): SVGSVGElement {
+  const svg = document.createElementNS(SVG_NS, 'svg');
+  svg.setAttribute('viewBox', '-2 -2 28 28');
+  const path = document.createElementNS(SVG_NS, 'path');
+  path.setAttribute('d', 'M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z');
+  svg.append(path);
+  return svg;
+}
+
+/** Jagged comic "POW" outline (clip-path polygon), a little irregular so it looks hand-cut. */
+function powShape(points = 18): string {
+  const pts: string[] = [];
+  for (let i = 0; i < points * 2; i++) {
+    const a = (i / (points * 2)) * Math.PI * 2;
+    const r = i % 2 ? 31 + Math.random() * 5 : 45 + Math.random() * 5;
+    pts.push(`${(50 + r * Math.sin(a)).toFixed(1)}% ${(50 - r * Math.cos(a)).toFixed(1)}%`);
+  }
+  return `polygon(${pts.join(',')})`;
 }
 
 /** Screen shake on the biggest pulls. */
@@ -549,7 +608,11 @@ function quake(view: HTMLElement, rarity: string) {
 /** Rarity-scaled celebration: light rays from rare up, paper scraps from epic, flash for legendary. */
 function burst(stage: HTMLElement, rarity: string) {
   const fx = h('div', { class: `fx fx--${rarity}`, 'aria-hidden': 'true' });
-  if (rarity !== 'common') fx.append(h('div', { class: 'fx__ring' }));
+  if (rarity !== 'common') {
+    // Comic burst behind the card: ink outline + rarity colour, same hand-cut shape.
+    const shape = powShape();
+    fx.append(h('div', { class: 'fx__pow', style: `--shape:${shape}` }, h('span', { class: 'fx__pow-ink' }), h('span', { class: 'fx__pow-fill' })));
+  }
   if (['rare', 'epic', 'legendary'].includes(rarity)) fx.append(h('div', { class: 'fx__rays' }));
   if (rarity === 'legendary') fx.append(h('div', { class: 'fx__flash' }));
 
